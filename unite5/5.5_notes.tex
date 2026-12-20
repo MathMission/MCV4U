@@ -1,0 +1,36 @@
+\documentclass{mmebernatchez}
+\lecon{5.5}\titrelecon{Dérivée de $\tan x$}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{La règle}
+
+\begin{exemple}[Démonstration]
+Utilise $\tan x=\dfrac{\sin x}{\cos x}$ et la règle du quotient pour dériver $\tan x$.
+\rep{80pt}{$\dfrac{d}{dx}\tan x=\dfrac{\cos x\cdot\cos x-\sin x\cdot(-\sin x)}{\cos^2x}=\dfrac{\cos^2x+\sin^2x}{\cos^2x}=\dfrac{1}{\cos^2x}=\sec^2x$}
+\end{exemple}
+
+\begin{aretenir}
+\[\frac{d}{dx}\tan x=\sec^2x=\frac{1}{\cos^2x}\qquad\qquad\frac{d}{dx}\tan\big(g(x)\big)=g'(x)\sec^2\big(g(x)\big)\]
+Comme $\sec^2x>0$, la fonction $\tan x$ est croissante sur chaque intervalle de son domaine.
+\end{aretenir}
+
+\begin{exemple}[Dériver]
+Dérive. \quad a) $y=\tan(4x)$ \qquad b) $y=\tan^2x$ \qquad c) $y=x\tan x$
+\rep{65pt}{a) $y'=4\sec^2(4x)$ \qquad b) $y'=2\tan x\sec^2x$ \qquad c) $y'=\tan x+x\sec^2x$}
+\end{exemple}
+
+\partie{B}{Applications}
+
+\begin{exemple}[Tangente]
+Détermine l'équation de la tangente à $y=\tan x$ en $x=\frac{\pi}{4}$.
+\rep{55pt}{$m=\sec^2\frac\pi4=\dfrac{1}{(\sqrt2/2)^2}=2$ ; point $\left(\frac\pi4,1\right)$ : \ $y=2x+1-\frac{\pi}{2}$}
+\end{exemple}
+
+\begin{exemple}[Extremums]
+Détermine les extremums locaux de $f(x)=2x-\tan x$ sur $\left(-\frac\pi2\,;\,\frac\pi2\right)$.
+\rep{100pt}{$f'(x)=2-\sec^2x=0\Rightarrow\cos^2x=\tfrac12\Rightarrow x=\pm\tfrac\pi4$ \qquad $f''(x)=-2\sec^2x\tan x$\par
+$f''\!\left(\tfrac\pi4\right)=-4<0$ : max local $\left(\tfrac\pi4,\ \tfrac\pi2-1\right)\approx(0{,}79\,;\,0{,}57)$\par
+$f''\!\left(-\tfrac\pi4\right)=4>0$ : min local $\left(-\tfrac\pi4,\ 1-\tfrac\pi2\right)\approx(-0{,}79\,;\,-0{,}57)$}
+\end{exemple}
+
+\end{document}

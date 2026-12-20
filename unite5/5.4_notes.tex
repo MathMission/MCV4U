@@ -1,0 +1,48 @@
+\documentclass{mmebernatchez}
+\lecon{5.4}\titrelecon{Dérivées de $\sin x$ et de $\cos x$}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{Les règles}
+
+\begin{aretenir}
+Les angles sont toujours en \textbf{radians}.
+\[\frac{d}{dx}\sin x=\cos x\qquad\qquad\frac{d}{dx}\cos x=-\sin x\]
+\[\frac{d}{dx}\sin\big(g(x)\big)=g'(x)\cos\big(g(x)\big)\qquad\frac{d}{dx}\cos\big(g(x)\big)=-g'(x)\sin\big(g(x)\big)\]
+\end{aretenir}
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,width=11cm,height=4.8cm,xmin=-0.3,xmax=6.6,ymin=-1.4,ymax=1.6,xtick={1.5708,3.1416,4.7124,6.2832},xticklabels={$\frac{\pi}{2}$,$\pi$,$\frac{3\pi}{2}$,$2\pi$},ytick={-1,1},legend columns=2,legend style={font=\small,draw=none,fill=none,at={(0.5,-0.22)},anchor=north,/tikz/every even column/.append style={column sep=12pt}}]
+\addplot[domain=0:6.3,samples=80]{sin(deg(x))};\addlegendentry{$y=\sin x$}
+\addplot[domain=0:6.3,samples=80,dashed]{cos(deg(x))};\addlegendentry{$y=\cos x$}
+\end{axis}
+\end{tikzpicture}\par
+{\small Là où $\sin x$ atteint un maximum ou un minimum (pente nulle), $\cos x=0$.}
+\end{center}
+
+\begin{exemple}[Dériver]
+Dérive. \quad a) $y=\sin(3x)$ \qquad b) $y=\cos(x^2)$ \qquad c) $y=\sin^2x$
+\rep{65pt}{a) $y'=3\cos(3x)$ \qquad b) $y'=-2x\sin(x^2)$ \qquad c) $y'=2\sin x\cos x$ \ $(=\sin2x)$}
+\end{exemple}
+
+\begin{exemple}[Règle du produit et tangente]
+a) Dérive $y=x\sin x$. \qquad b) Détermine l'équation de la tangente à $y=\cos x$ en $x=\frac{\pi}{2}$.
+\rep{70pt}{a) $y'=\sin x+x\cos x$\par\vspace{4pt}
+b) $y'=-\sin x$, $m=-1$ ; point $\left(\frac\pi2,0\right)$ : \ $y=-x+\frac{\pi}{2}$}
+\end{exemple}
+
+\partie{B}{Applications}
+
+\begin{exemple}[Extremums]
+Détermine les extremums locaux de $f(x)=x+2\cos x$ sur $[0\,;\,2\pi]$.
+\rep{100pt}{$f'(x)=1-2\sin x=0\Rightarrow\sin x=\tfrac12\Rightarrow x=\tfrac{\pi}{6}$ ou $x=\tfrac{5\pi}{6}$ \qquad $f''(x)=-2\cos x$\par
+$f''\!\left(\tfrac\pi6\right)=-\sqrt3<0$ : max local $\left(\tfrac\pi6,\ \tfrac\pi6+\sqrt3\right)\approx(0{,}52\,;\,2{,}26)$\par
+$f''\!\left(\tfrac{5\pi}6\right)=\sqrt3>0$ : min local $\left(\tfrac{5\pi}6,\ \tfrac{5\pi}6-\sqrt3\right)\approx(2{,}62\,;\,0{,}89)$}
+\end{exemple}
+
+\begin{exemple}[Grande roue]
+La hauteur d'une nacelle est $h(t)=20-18\cos\left(\frac{\pi t}{30}\right)$ mètres, où $t$ est en secondes. Quelle est sa vitesse verticale à $t=15$ s ?
+\rep{60pt}{$h'(t)=18\cdot\tfrac{\pi}{30}\sin\left(\tfrac{\pi t}{30}\right)=0{,}6\pi\sin\left(\tfrac{\pi t}{30}\right)$ \quad $h'(15)=0{,}6\pi\approx1{,}88$ m/s (elle monte)}
+\end{exemple}
+
+\end{document}

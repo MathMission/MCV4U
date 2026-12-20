@@ -1,0 +1,38 @@
+\documentclass{mmebernatchez}
+\lecon{5.5}\titrelecon{Dérivée de $\tan x$}\typedoc{Devoir}
+\begin{document}
+
+\begin{question}Dérive.\par
+\makebox[0.5\linewidth][l]{a) $y=3\tan x$}\makebox[0.5\linewidth][l]{b) $y=\tan(x^2)$}
+\makebox[0.5\linewidth][l]{c) $y=\tan(5x-1)$}\makebox[0.5\linewidth][l]{d) $y=\tan^3x$}
+\rep{70pt}{a) $3\sec^2x$ \qquad b) $2x\sec^2(x^2)$ \qquad c) $5\sec^2(5x-1)$ \qquad d) $3\tan^2x\sec^2x$}
+\end{question}
+
+\begin{question}Dérive.\par
+\makebox[0.33\linewidth][l]{a) $y=x^2\tan x$}\makebox[0.33\linewidth][l]{b) $y=\dfrac{\tan x}{x}$}\makebox[0.33\linewidth][l]{c) $y=\sin x\tan x$}
+\rep{80pt}{a) $2x\tan x+x^2\sec^2x$ \qquad b) $\dfrac{x\sec^2x-\tan x}{x^2}$ \qquad c) $\cos x\tan x+\sin x\sec^2x=\sin x+\sin x\sec^2x$}
+\end{question}
+
+\begin{question}Détermine l'équation de la tangente à $y=\tan x$ à l'origine.
+\rep{45pt}{$m=\sec^20=1$ ; point $(0,0)$ : \ $y=x$}
+\end{question}
+
+\begin{question}Montre que $f(x)=x-\tan x$ est décroissante sur $\left(-\frac\pi2\,;\,\frac\pi2\right)$.
+\rep{60pt}{$f'(x)=1-\sec^2x=-\tan^2x\le0$ (car $1+\tan^2x=\sec^2x$). \ $f'$ ne s'annule qu'en $x=0$ : $f$ est décroissante.}
+\end{question}
+
+\begin{question}On observe une fusée à $50$ m de sa rampe. Sa hauteur est $h=50\tan\theta$, où $\theta$ est l'angle d'élévation (en radians).\par
+a) Détermine $\dfrac{dh}{d\theta}$. \quad b) Évalue-la quand $\theta=\frac{\pi}{3}$ et interprète le résultat.
+\rep{80pt}{a) $\dfrac{dh}{d\theta}=50\sec^2\theta$\par\vspace{4pt}
+b) $50\sec^2\frac\pi3=50\cdot4=200$ m/rad : à cet angle, la hauteur augmente d'environ $200$ m par radian d'élévation.}
+\end{question}
+
+\begin{reponses}
+\item a) $3\sec^2x$ \ b) $2x\sec^2(x^2)$ \ c) $5\sec^2(5x-1)$ \ d) $3\tan^2x\sec^2x$
+\item a) $2x\tan x+x^2\sec^2x$ \ b) $\frac{x\sec^2x-\tan x}{x^2}$ \ c) $\sin x+\sin x\sec^2x$
+\item $y=x$
+\item $f'(x)=-\tan^2x\le0$
+\item a) $50\sec^2\theta$ \ b) $200$ m/rad
+\end{reponses}
+
+\end{document}

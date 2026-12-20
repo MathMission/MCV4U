@@ -1,0 +1,38 @@
+\documentclass{mmebernatchez}
+\lecon{5.2}\titrelecon{Dérivée de $b^x$}\typedoc{Devoir}
+\begin{document}
+
+\begin{question}Dérive.\par
+\makebox[0.25\linewidth][l]{a) $y=4^x$}\makebox[0.25\linewidth][l]{b) $y=3^{2x}$}\makebox[0.25\linewidth][l]{c) $y=2^{x^2+1}$}\makebox[0.25\linewidth][l]{d) $y=7^{-x}$}
+\rep{70pt}{a) $4^x\ln4$ \qquad b) $2\cdot3^{2x}\ln3$ \qquad c) $2x\cdot2^{x^2+1}\ln2$ \qquad d) $-7^{-x}\ln7$}
+\end{question}
+
+\begin{question}Dérive et simplifie.\par
+\makebox[0.5\linewidth][l]{a) $y=x^2\cdot2^x$}\makebox[0.5\linewidth][l]{b) $y=\dfrac{3^x}{x}$}
+\rep{80pt}{a) $2x\cdot2^x+x^2\cdot2^x\ln2=x\cdot2^x(2+x\ln2)$ \qquad b) $\dfrac{x\cdot3^x\ln3-3^x}{x^2}=\dfrac{3^x(x\ln3-1)}{x^2}$}
+\end{question}
+
+\begin{question}Détermine l'équation de la tangente à $y=2^x$ au point où $x=0$.
+\rep{50pt}{$y'=2^x\ln2$ ; $m=\ln2$ \quad Point $(0,1)$ \quad $y=(\ln2)\,x+1$}
+\end{question}
+
+\begin{question}Un placement de $1000$ \$ vaut $V(t)=1000(1{,}05)^t$ dollars après $t$ années. À quel taux sa valeur augmente-t-elle après $5$ ans ?
+\rep{55pt}{$V'(t)=1000(1{,}05)^t\ln1{,}05$ \quad $V'(5)\approx62{,}27$ \$/an}
+\end{question}
+
+\begin{question}Une substance a une demi-vie de $3$ heures. Au départ, il y en a $200$ g.\par
+a) Écris l'équation $A(t)$ de la masse restante après $t$ heures.\par
+b) À quel taux la masse diminue-t-elle après $6$ heures ?
+\rep{85pt}{a) $A(t)=200(0{,}5)^{t/3}$\par\vspace{4pt}
+b) $A'(t)=200(0{,}5)^{t/3}\cdot\tfrac13\ln0{,}5$ \quad $A'(6)=50\cdot\tfrac13\ln0{,}5\approx-11{,}55$ g/h}
+\end{question}
+
+\begin{reponses}
+\item a) $4^x\ln4$ \ b) $2\cdot3^{2x}\ln3$ \ c) $2x\cdot2^{x^2+1}\ln2$ \ d) $-7^{-x}\ln7$
+\item a) $x\cdot2^x(2+x\ln2)$ \ b) $\frac{3^x(x\ln3-1)}{x^2}$
+\item $y=(\ln2)\,x+1$
+\item $\approx62{,}27$ \$/an
+\item a) $A(t)=200(0{,}5)^{t/3}$ \ b) $\approx-11{,}55$ g/h
+\end{reponses}
+
+\end{document}

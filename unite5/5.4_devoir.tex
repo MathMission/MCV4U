@@ -1,0 +1,44 @@
+\documentclass{mmebernatchez}
+\lecon{5.4}\titrelecon{Dérivées de $\sin x$ et de $\cos x$}\typedoc{Devoir}
+\begin{document}
+
+\begin{question}Dérive.\par
+\makebox[0.5\linewidth][l]{a) $y=4\sin x$}\makebox[0.5\linewidth][l]{b) $y=\cos(5x)$}
+\makebox[0.5\linewidth][l]{c) $y=\sin(x^2+1)$}\makebox[0.5\linewidth][l]{d) $y=3\cos(2x-\pi)$}
+\rep{70pt}{a) $4\cos x$ \qquad b) $-5\sin(5x)$ \qquad c) $2x\cos(x^2+1)$ \qquad d) $-6\sin(2x-\pi)$}
+\end{question}
+
+\begin{question}Dérive et simplifie.\par
+\makebox[0.5\linewidth][l]{a) $y=x^2\cos x$}\makebox[0.5\linewidth][l]{b) $y=\sin x\cos x$}
+\rep{70pt}{a) $2x\cos x-x^2\sin x$ \qquad b) $\cos^2x-\sin^2x=\cos2x$}
+\makebox[0.5\linewidth][l]{c) $y=\dfrac{\sin x}{x}$}\makebox[0.5\linewidth][l]{d) $y=\cos^3x$}
+\rep{70pt}{c) $\dfrac{x\cos x-\sin x}{x^2}$ \qquad d) $-3\cos^2x\sin x$}
+\end{question}
+
+\begin{question}Détermine l'équation de la tangente à $y=\sin x$ en $x=\frac{\pi}{6}$.
+\rep{55pt}{$m=\cos\frac\pi6=\frac{\sqrt3}{2}$ ; point $\left(\frac\pi6,\frac12\right)$ : \ $y-\frac12=\frac{\sqrt3}{2}\left(x-\frac\pi6\right)$}
+\end{question}
+
+\begin{question}Détermine les extremums locaux de $f(x)=x-2\sin x$ sur $[0\,;\,2\pi]$.
+\rep{95pt}{$f'(x)=1-2\cos x=0\Rightarrow x=\frac\pi3$ ou $x=\frac{5\pi}3$ \qquad $f''(x)=2\sin x$\par
+$f''\!\left(\frac\pi3\right)>0$ : min local $\left(\frac\pi3,\ \frac\pi3-\sqrt3\right)\approx(1{,}05\,;\,-0{,}68)$\par
+$f''\!\left(\frac{5\pi}3\right)<0$ : max local $\left(\frac{5\pi}3,\ \frac{5\pi}3+\sqrt3\right)\approx(5{,}24\,;\,6{,}97)$}
+\end{question}
+
+\begin{question}La hauteur d'une nacelle de grande roue est $h(t)=25-23\cos\left(\frac{\pi t}{45}\right)$ mètres, où $t$ est en secondes.\par
+a) Détermine $h'(t)$. \quad b) Quelle est la vitesse verticale à $t=15$ s ?\par
+c) Quand la vitesse verticale est-elle maximale pendant le premier tour ? Quelle est-elle ?
+\rep{100pt}{a) $h'(t)=\frac{23\pi}{45}\sin\left(\frac{\pi t}{45}\right)$\par
+b) $h'(15)=\frac{23\pi}{45}\sin\frac\pi3\approx1{,}39$ m/s\par
+c) Quand $\sin\left(\frac{\pi t}{45}\right)=1$ : $t=22{,}5$ s ; $\frac{23\pi}{45}\approx1{,}61$ m/s}
+\end{question}
+
+\begin{reponses}
+\item a) $4\cos x$ \ b) $-5\sin5x$ \ c) $2x\cos(x^2+1)$ \ d) $-6\sin(2x-\pi)$
+\item a) $2x\cos x-x^2\sin x$ \ b) $\cos2x$ \ c) $\frac{x\cos x-\sin x}{x^2}$ \ d) $-3\cos^2x\sin x$
+\item $y=\frac{\sqrt3}{2}\left(x-\frac\pi6\right)+\frac12$
+\item min $\left(\frac\pi3,\frac\pi3-\sqrt3\right)$ ; max $\left(\frac{5\pi}3,\frac{5\pi}3+\sqrt3\right)$
+\item b) $\approx1{,}39$ m/s \ c) $t=22{,}5$ s ; $\approx1{,}61$ m/s
+\end{reponses}
+
+\end{document}

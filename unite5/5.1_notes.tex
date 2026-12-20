@@ -1,0 +1,51 @@
+\documentclass{mmebernatchez}
+\lecon{5.1}\titrelecon{Dérivée de $e^x$}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{Le nombre $e$}
+
+\begin{aretenir}
+Le nombre $e\approx2{,}718$ est l'unique base pour laquelle la pente de la tangente à $y=e^x$ est égale à la valeur de la fonction en tout point.\par\vspace{4pt}
+\[\frac{d}{dx}\,e^x=e^x\qquad\qquad \frac{d}{dx}\,e^{g(x)}=g'(x)\,e^{g(x)}\ \ \text{(règle de dérivation en chaîne)}\]
+\end{aretenir}
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,width=7cm,height=5.5cm,xmin=-3,xmax=2.5,ymin=-0.5,ymax=6,xtick={-2,...,2},ytick={1,...,5}]
+\addplot[domain=-3:1.75,samples=60]{exp(x)};
+\addplot[domain=-1:2.5,dashed]{exp(1)*(x-1)+exp(1)};
+\pointplein{(axis cs:1,2.718)}
+\node[font=\small,anchor=west] at (axis cs:1.1,2.3) {pente $=e^1$};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+
+\begin{exemple}[Règle de dérivation en chaîne]
+Dérive. \quad a) $y=3e^x$ \qquad b) $y=e^{4x}$ \qquad c) $y=e^{x^2-3x}$
+\rep{70pt}{a) $y'=3e^x$ \qquad b) $y'=4e^{4x}$ \qquad c) $y'=(2x-3)\,e^{x^2-3x}$}
+\end{exemple}
+
+\begin{exemple}[Règles du produit et du quotient]
+Dérive. \quad a) $y=x^2e^x$ \qquad b) $y=\dfrac{e^x}{x}$
+\rep{80pt}{a) $y'=2xe^x+x^2e^x=xe^x(x+2)$\par\vspace{6pt}
+b) $y'=\dfrac{xe^x-e^x}{x^2}=\dfrac{e^x(x-1)}{x^2}$}
+\end{exemple}
+
+\partie{B}{Applications}
+
+\begin{exemple}[Équation de la tangente]
+Détermine l'équation de la tangente à $y=e^{2x}$ au point où $x=0$.
+\rep{60pt}{$y'=2e^{2x}$, donc $m=2e^0=2$. \quad Point : $(0,1)$. \quad Tangente : $y=2x+1$}
+\end{exemple}
+
+\begin{exemple}[Extremum]
+Détermine l'extremum local de $f(x)=xe^{-x}$.
+\rep{80pt}{$f'(x)=e^{-x}-xe^{-x}=e^{-x}(1-x)$. \ Comme $e^{-x}>0$ pour tout $x$, $f'(x)=0\Rightarrow x=1$.\par
+$f'>0$ pour $x<1$ et $f'<0$ pour $x>1$ : maximum local $\left(1,\tfrac1e\right)\approx(1\,;\,0{,}37)$}
+\end{exemple}
+
+\begin{aretenir}[Astuce]
+$e^{g(x)}$ n'est jamais nul : pour résoudre $f'(x)=0$, mets l'exponentielle en évidence et résous l'autre facteur.
+\end{aretenir}
+
+\end{document}

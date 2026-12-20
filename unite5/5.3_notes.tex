@@ -1,0 +1,34 @@
+\documentclass{mmebernatchez}
+\lecon{5.3}\titrelecon{Optimisation avec des fonctions exponentielles}\typedoc{Notes de cours}
+\begin{document}
+
+\begin{aretenir}[Démarche]
+\begin{enumerate}[leftmargin=18pt]
+\item Définis la fonction à optimiser et son domaine.
+\item Dérive, mets l'exponentielle en évidence et résous $f'(x)=0$ (l'exponentielle n'est jamais nulle).
+\item Vérifie qu'il s'agit d'un maximum ou d'un minimum (test de la dérivée première ou seconde, ou extrémités de l'intervalle).
+\item Réponds à la question par une phrase, avec les unités.
+\end{enumerate}
+\end{aretenir}
+
+\begin{exemple}[Popularité d'une vidéo]
+Le nombre de visionnements par heure d'une vidéo est modélisé par $N(t)=200t\,e^{-0{,}25t}$, où $t$ est le temps en heures après sa publication. À quel moment la vidéo est-elle la plus populaire ? Combien de visionnements par heure obtient-elle à ce moment ?
+\rep{110pt}{$N'(t)=200e^{-0{,}25t}+200t(-0{,}25)e^{-0{,}25t}=200e^{-0{,}25t}(1-0{,}25t)=0\Rightarrow t=4$\par
+$N'>0$ pour $t<4$ et $N'<0$ pour $t>4$ : c'est un maximum.\par
+$N(4)=800e^{-1}\approx294$. \ La vidéo est la plus populaire $4$ h après sa publication, avec environ $294$ visionnements par heure.}
+\end{exemple}
+
+\begin{exemple}[Revenu maximal]
+Une entreprise estime qu'au prix de $p$ dollars, elle vendra $q=1000e^{-0{,}02p}$ articles. Quel prix maximise le revenu ?
+\rep{110pt}{$R(p)=p\cdot q=1000p\,e^{-0{,}02p}$\par
+$R'(p)=1000e^{-0{,}02p}(1-0{,}02p)=0\Rightarrow p=50$ \ ($R'$ passe de $+$ à $-$ : maximum)\par
+$R(50)=50\,000e^{-1}\approx18\,394$ \$. \ Le prix optimal est $50$ \$, pour un revenu d'environ $18\,394$ \$.}
+\end{exemple}
+
+\begin{exemple}[Refroidissement]
+La température d'un café est $T(t)=20+70e^{-0{,}1t}$ (en °C), où $t$ est en minutes. À quel moment le café refroidit-il à un taux de $3$ °C/min ?
+\rep{80pt}{$T'(t)=-7e^{-0{,}1t}=-3\Rightarrow e^{-0{,}1t}=\tfrac37\Rightarrow t=-10\ln\tfrac37=10\ln\tfrac73\approx8{,}47$\par
+Après environ $8{,}5$ minutes.}
+\end{exemple}
+
+\end{document}

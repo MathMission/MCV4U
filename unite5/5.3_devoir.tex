@@ -1,0 +1,41 @@
+\documentclass{mmebernatchez}
+\lecon{5.3}\titrelecon{Optimisation avec des fonctions exponentielles}\typedoc{Devoir}
+\begin{document}
+
+\begin{question}Détermine les valeurs maximale et minimale de $f(x)=xe^{-x/3}$ sur l'intervalle $[0\,;\,10]$.
+\rep{100pt}{$f'(x)=e^{-x/3}\left(1-\tfrac{x}{3}\right)=0\Rightarrow x=3$\par
+$f(0)=0$ \quad $f(3)=3e^{-1}\approx1{,}10$ \quad $f(10)=10e^{-10/3}\approx0{,}36$\par
+Maximum : $3e^{-1}\approx1{,}10$ en $x=3$ \quad Minimum : $0$ en $x=0$}
+\end{question}
+
+\begin{question}Le nombre d'écoutes hebdomadaires d'une chanson (en milliers) est $P(t)=50t\,e^{-0{,}2t}$, où $t$ est en semaines après sa sortie. Quand la chanson atteint-elle sa popularité maximale ? Combien d'écoutes a-t-elle cette semaine-là ?
+\rep{100pt}{$P'(t)=50e^{-0{,}2t}(1-0{,}2t)=0\Rightarrow t=5$ ($P'$ passe de $+$ à $-$)\par
+$P(5)=250e^{-1}\approx91{,}97$ : environ $92\,000$ écoutes à la 5\textsuperscript{e} semaine.}
+\end{question}
+
+\begin{question}Au prix de $p$ dollars, un club vend $q=500e^{-0{,}04p}$ billets. Quel prix maximise le revenu ? Quel est ce revenu ?
+\rep{95pt}{$R(p)=500p\,e^{-0{,}04p}$ \quad $R'(p)=500e^{-0{,}04p}(1-0{,}04p)=0\Rightarrow p=25$\par
+$R(25)=12\,500e^{-1}\approx4598{,}49$ \$. \ Prix : $25$ \$ ; revenu maximal d'environ $4598{,}49$ \$.}
+\end{question}
+
+\begin{question}Détermine la valeur minimale de $f(x)=e^x-2x$.
+\rep{70pt}{$f'(x)=e^x-2=0\Rightarrow x=\ln2$ \quad $f''(x)=e^x>0$ : minimum\par
+$f(\ln2)=2-2\ln2\approx0{,}61$}
+\end{question}
+
+\begin{question}La température d'une soupe est $T(t)=22+68e^{-0{,}05t}$ (en °C), où $t$ est en minutes.\par
+a) À quel taux la soupe refroidit-elle après $10$ minutes ?\par
+b) À quel moment refroidit-elle à un taux de $1$ °C/min ?
+\rep{95pt}{a) $T'(t)=-3{,}4e^{-0{,}05t}$ \quad $T'(10)=-3{,}4e^{-0{,}5}\approx-2{,}06$ °C/min\par\vspace{4pt}
+b) $3{,}4e^{-0{,}05t}=1\Rightarrow t=20\ln3{,}4\approx24{,}5$ min}
+\end{question}
+
+\begin{reponses}
+\item max $3e^{-1}\approx1{,}10$ ($x=3$) ; min $0$ ($x=0$)
+\item $5$ semaines ; $\approx92\,000$ écoutes
+\item $25$ \$ ; $\approx4598{,}49$ \$
+\item $2-2\ln2\approx0{,}61$
+\item a) $\approx-2{,}06$ °C/min \ b) $\approx24{,}5$ min
+\end{reponses}
+
+\end{document}

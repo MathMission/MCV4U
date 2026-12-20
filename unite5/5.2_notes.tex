@@ -1,0 +1,39 @@
+\documentclass{mmebernatchez}
+\lecon{5.2}\titrelecon{Dérivée de $b^x$}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{La règle}
+
+\begin{aretenir}
+Comme $b=e^{\ln b}$, on a $b^x=e^{x\ln b}$. Donc :
+\[\frac{d}{dx}\,b^x=b^x\ln b\qquad\qquad\frac{d}{dx}\,b^{g(x)}=g'(x)\,b^{g(x)}\ln b\]
+Vérification : si $b=e$, alors $\ln e=1$ et on retrouve $\frac{d}{dx}e^x=e^x$.
+\end{aretenir}
+
+\begin{exemple}[Dériver]
+Dérive. \quad a) $y=2^x$ \qquad b) $y=10^{3x}$ \qquad c) $y=5^{x^2}$
+\rep{60pt}{a) $y'=2^x\ln2$ \qquad b) $y'=3\cdot10^{3x}\ln10$ \qquad c) $y'=2x\cdot5^{x^2}\ln5$}
+\end{exemple}
+
+\begin{exemple}[Règle du produit]
+Dérive $y=x\cdot3^x$.
+\rep{45pt}{$y'=3^x+x\cdot3^x\ln3=3^x(1+x\ln3)$}
+\end{exemple}
+
+\partie{B}{Taux de variation}
+
+\begin{exemple}[Croissance d'une population]
+Une population de bactéries est modélisée par $P(t)=500(1{,}04)^t$, où $t$ est le temps en heures.\par
+a) À quel taux la population augmente-t-elle après $10$ h ?\par
+b) Que remarques-tu au sujet du rapport $\dfrac{P'(t)}{P(t)}$ ?
+\rep{90pt}{a) $P'(t)=500(1{,}04)^t\ln1{,}04$ \quad $P'(10)\approx29{,}0$ bactéries/h\par\vspace{6pt}
+b) $\dfrac{P'(t)}{P(t)}=\ln1{,}04\approx0{,}039$ : le taux de croissance est proportionnel à la taille de la population.}
+\end{exemple}
+
+\begin{exemple}[Décroissance]
+Une substance radioactive a une demi-vie de $5$ jours. Il en reste $A(t)=80(0{,}5)^{t/5}$ mg après $t$ jours. À quel taux diminue-t-elle au jour $10$ ?
+\rep{70pt}{$A'(t)=80(0{,}5)^{t/5}\cdot\tfrac15\ln0{,}5$\par
+$A'(10)=80(0{,}25)\cdot\tfrac15\ln0{,}5\approx-2{,}77$ mg/jour (elle diminue de $2{,}77$ mg par jour)}
+\end{exemple}
+
+\end{document}

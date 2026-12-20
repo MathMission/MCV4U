@@ -1,0 +1,38 @@
+\documentclass{mmebernatchez}
+\lecon{5.1}\titrelecon{Dérivée de $e^x$}\typedoc{Devoir}
+\begin{document}
+
+\begin{question}Dérive.\par
+\makebox[0.25\linewidth][l]{a) $y=5e^x$}\makebox[0.25\linewidth][l]{b) $y=e^{-3x}$}\makebox[0.25\linewidth][l]{c) $y=e^{x^3}$}\makebox[0.25\linewidth][l]{d) $y=4e^{2x+1}$}
+\rep{70pt}{a) $5e^x$ \qquad b) $-3e^{-3x}$ \qquad c) $3x^2e^{x^3}$ \qquad d) $8e^{2x+1}$}
+\end{question}
+
+\begin{question}Dérive et simplifie.\par
+\makebox[0.5\linewidth][l]{a) $y=x^3e^x$}\makebox[0.5\linewidth][l]{b) $y=(x+1)e^{-x}$}
+\rep{75pt}{a) $3x^2e^x+x^3e^x=x^2e^x(x+3)$ \qquad b) $e^{-x}-(x+1)e^{-x}=-xe^{-x}$}
+\makebox[0.5\linewidth][l]{c) $y=\dfrac{e^x}{x+1}$}\makebox[0.5\linewidth][l]{d) $y=e^{\sqrt{x}}$}
+\rep{75pt}{c) $\dfrac{(x+1)e^x-e^x}{(x+1)^2}=\dfrac{xe^x}{(x+1)^2}$ \qquad d) $\dfrac{e^{\sqrt x}}{2\sqrt x}$}
+\end{question}
+
+\begin{question}Détermine l'équation de la tangente à $y=xe^x$ au point où $x=1$.
+\rep{60pt}{$y'=e^x(1+x)$ ; $m=2e$ \quad Point : $(1,e)$ \quad $y-e=2e(x-1)\Rightarrow y=2ex-e$}
+\end{question}
+
+\begin{question}Détermine les extremums locaux de $f(x)=x^2e^{-x}$.
+\rep{90pt}{$f'(x)=2xe^{-x}-x^2e^{-x}=xe^{-x}(2-x)=0\Rightarrow x=0$ ou $x=2$\par
+Signe de $f'$ : $-$, $+$, $-$. \quad min local $(0,0)$ \quad max local $\left(2,\tfrac{4}{e^2}\right)\approx(2\,;\,0{,}54)$}
+\end{question}
+
+\begin{question}Montre que $y=e^{-2x}$ satisfait l'équation $y''+y'-2y=0$.
+\rep{60pt}{$y'=-2e^{-2x}$ \quad $y''=4e^{-2x}$ \quad $4e^{-2x}-2e^{-2x}-2e^{-2x}=0$ \ \checkmark}
+\end{question}
+
+\begin{reponses}
+\item a) $5e^x$ \ b) $-3e^{-3x}$ \ c) $3x^2e^{x^3}$ \ d) $8e^{2x+1}$
+\item a) $x^2e^x(x+3)$ \ b) $-xe^{-x}$ \ c) $\frac{xe^x}{(x+1)^2}$ \ d) $\frac{e^{\sqrt x}}{2\sqrt x}$
+\item $y=2ex-e$
+\item min $(0,0)$ ; max $\left(2,\frac{4}{e^2}\right)$
+\item Vérification
+\end{reponses}
+
+\end{document}
