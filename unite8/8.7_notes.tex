@@ -1,0 +1,38 @@
+\documentclass{mmebernatchez}
+\lecon{8.7}\titrelecon{Intersections de plans}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{Deux plans}
+
+\begin{aretenir}
+Deux plans peuvent être \textbf{sécants} (leur intersection est une droite), \textbf{parallèles distincts} (aucun point) ou \textbf{confondus}.\par
+Si les plans sont sécants, le vecteur directeur de la droite d'intersection est $\vec n_1\times\vec n_2$.
+\end{aretenir}
+
+\begin{exemple}[Droite d'intersection]
+Détermine l'intersection des plans $x+y+z=6$ et $x-y+z=2$.
+\rep{85pt}{En soustrayant : $2y=4\Rightarrow y=2$. Puis $x+z=4$. \ Pose $z=t$ : $x=4-t$.\par
+Droite : $x=4-t$, \ $y=2$, \ $z=t$ \qquad c.-à-d. $[x,y,z]=[4,2,0]+t[-1,0,1]$\par
+Vérification : $\vec n_1\times\vec n_2=[1,1,1]\times[1,-1,1]=[2,0,-2]$, colinéaire à $[-1,0,1]$ \checkmark}
+\end{exemple}
+
+\begin{exemple}[Plans parallèles]
+$x+2y-z=3$ et $2x+4y-2z=1$.
+\rep{40pt}{Normales colinéaires. En divisant la deuxième par $2$ : $x+2y-z=\frac12\ne3$ : parallèles distincts, aucun point commun.}
+\end{exemple}
+
+\partie{B}{Trois plans}
+
+\begin{aretenir}
+Trois plans peuvent se couper en \textbf{un point}, en \textbf{une droite}, ou n'avoir \textbf{aucun point} commun (par exemple si deux sont parallèles, ou s'ils forment un « prisme »).\par
+Méthode : élimination, comme pour un système de trois équations à trois inconnues.
+\end{aretenir}
+
+\begin{exemple}[Un point]
+Résous : \quad $x+y+z=6$ \quad $2x-y+z=3$ \quad $x+2y-z=2$
+\rep{100pt}{(1)$+$(3) : $2x+3y=8$ \qquad (2)$+$(3) : $3x+y=5\Rightarrow y=5-3x$\par
+$2x+15-9x=8\Rightarrow x=1$, $y=2$, puis $z=6-1-2=3$\par
+Les trois plans se coupent au point $(1,2,3)$.}
+\end{exemple}
+
+\end{document}

@@ -153,6 +153,7 @@
 % Graphique-réponse : grille vide (élève) ; courbe en rouge (enseignante)
 \newcommand{\grillegraphe}[2]{\begin{center}\begin{tikzpicture}\begin{axis}[mmeb,clip=true,clip mode=individual,#1]\ifenseignant #2\fi\end{axis}\end{tikzpicture}\end{center}}
 \newcommand{\pointrep}[1]{\fill[reponse] #1 circle (2.4pt);}
+\AtBeginDocument{\providecommand{\checkmark}{}\renewcommand{\checkmark}{\ensuremath{\,}\tikz[baseline=-0.15ex,x=1ex,y=1ex]\draw[line width=0.7pt,line cap=round,line join=round] (0,0.55)--(0.35,0.15)--(1,1.05);}}
 \newcommand{\pointplein}[1]{\fill[bleu] #1 circle (2.6pt);}
 \newcommand{\pointvide}[1]{\filldraw[draw=bleu,fill=white,line width=1pt] #1 circle (2.6pt);}
 

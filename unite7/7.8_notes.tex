@@ -1,0 +1,41 @@
+\documentclass{mmebernatchez}
+\lecon{7.8}\titrelecon{Applications du produit vectoriel}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{Aires}
+
+\begin{aretenir}
+L'aire du \textbf{parallélogramme} construit sur $\vec u$ et $\vec v$ est $|\vec u\times\vec v|$.\par
+L'aire du \textbf{triangle} construit sur $\vec u$ et $\vec v$ est $\frac12|\vec u\times\vec v|$.
+\end{aretenir}
+
+\begin{exemple}[Parallélogramme]
+Détermine l'aire du parallélogramme construit sur $\vec u=[2,1,0]$ et $\vec v=[1,3,0]$.
+\rep{40pt}{$\vec u\times\vec v=[0,0,6-1]=[0,0,5]$ \qquad Aire $=5$ unités²}
+\end{exemple}
+
+\begin{exemple}[Triangle]
+Détermine l'aire du triangle $A(1,0,0)$, $B(0,2,0)$, $C(0,0,3)$.
+\rep{55pt}{$\overrightarrow{AB}=[-1,2,0]$, $\overrightarrow{AC}=[-1,0,3]$ \qquad $\overrightarrow{AB}\times\overrightarrow{AC}=[6,3,2]$\par
+$|[6,3,2]|=\sqrt{49}=7$ \qquad Aire $=\frac72=3{,}5$ unités²}
+\end{exemple}
+
+\partie{B}{Moment de force (torque)}
+
+\begin{aretenir}
+Une force $\vec F$ appliquée au bout d'un bras de levier $\vec r$ produit un \textbf{moment de force} $\vec\tau=\vec r\times\vec F$.\par
+$|\vec\tau|=|\vec r|\,|\vec F|\sin\theta$ \qquad (en N$\cdot$m). Il est maximal quand la force est perpendiculaire au bras.
+\end{aretenir}
+
+\begin{exemple}[Clé]
+On applique une force de $50$ N au bout d'une clé de $0{,}3$ m. Calcule le moment de force si l'angle entre la clé et la force est de $90°$, puis de $60°$.
+\rep{40pt}{$0{,}3\cdot50\sin90°=15$ N$\cdot$m \qquad $0{,}3\cdot50\sin60°\approx12{,}99$ N$\cdot$m}
+\end{exemple}
+
+\partie{C}{Enrichissement : volume}
+
+\begin{aretenir}
+Le volume du parallélépipède construit sur $\vec u$, $\vec v$ et $\vec w$ est $|(\vec u\times\vec v)\cdot\vec w|$ (produit mixte).
+\end{aretenir}
+
+\end{document}

@@ -1,0 +1,52 @@
+\documentclass{mmebernatchez}
+\lecon{6.2}\titrelecon{Addition et soustraction de vecteurs}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{Additionner}
+
+\begin{aretenir}
+\textbf{Méthode du triangle} : place la queue de $\vec v$ sur la pointe de $\vec u$. La \textbf{résultante} $\vec u+\vec v$ va de la queue de $\vec u$ à la pointe de $\vec v$.\par
+\textbf{Méthode du parallélogramme} : place $\vec u$ et $\vec v$ queue à queue ; $\vec u+\vec v$ est la diagonale.\par\vspace{3pt}
+Relation de Chasles : $\overrightarrow{AB}+\overrightarrow{BC}=\overrightarrow{AC}$
+\end{aretenir}
+
+\begin{center}
+\begin{tikzpicture}[scale=0.9,>=stealth]
+\draw[->,very thick,bleu] (0,0)--(3,0) node[midway,below]{$\vec u$};
+\draw[->,very thick,bleu] (3,0)--(4.2,2) node[midway,right]{$\vec v$};
+\draw[->,very thick,sarcelle] (0,0)--(4.2,2) node[midway,above left]{$\vec u+\vec v$};
+\begin{scope}[xshift=6.5cm]
+\draw[->,very thick,bleu] (0,0)--(3,0) node[midway,below]{$\vec u$};
+\draw[->,very thick,bleu] (0,0)--(1.2,2) node[midway,left]{$\vec v$};
+\draw[dashed,gray] (3,0)--(4.2,2)--(1.2,2);
+\draw[->,very thick,sarcelle] (0,0)--(4.2,2) node[pos=0.6,below right]{$\vec u+\vec v$};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+
+\begin{exemple}[Vecteurs perpendiculaires]
+Une coureuse parcourt $5$ km [N], puis $8$ km [E]. Détermine son déplacement total.
+\rep{80pt}{$|\vec R|=\sqrt{5^2+8^2}=\sqrt{89}\approx9{,}43$ km \qquad $\tan\theta=\frac85\Rightarrow\theta\approx58{,}0°$\par
+Déplacement : $9{,}43$ km [N $58{,}0°$ E]}
+\end{exemple}
+
+\partie{B}{Soustraire}
+
+\begin{aretenir}
+$\vec u-\vec v=\vec u+(-\vec v)$. \ Placés queue à queue, $\vec u-\vec v$ va de la pointe de $\vec v$ à la pointe de $\vec u$.\par
+Pour la norme d'une résultante non perpendiculaire, utilise la \textbf{loi des cosinus}, puis la \textbf{loi des sinus} pour l'orientation.
+\end{aretenir}
+
+\begin{exemple}[Loi des cosinus]
+$|\vec u|=6$, $|\vec v|=10$ et l'angle entre $\vec u$ et $\vec v$ (queue à queue) est de $60°$. Détermine $|\vec u+\vec v|$ et $|\vec u-\vec v|$.
+\rep{100pt}{Dans le triangle de $\vec u+\vec v$, l'angle opposé est $180°-60°=120°$ :\par
+$|\vec u+\vec v|^2=36+100-2(6)(10)\cos120°=196\Rightarrow|\vec u+\vec v|=14$\par
+Pour $\vec u-\vec v$, l'angle opposé est $60°$ : \ $|\vec u-\vec v|^2=136-120\cos60°=76\Rightarrow|\vec u-\vec v|\approx8{,}72$}
+\end{exemple}
+
+\begin{exemple}[Simplifier]
+Simplifie. \quad a) $\overrightarrow{AB}+\overrightarrow{BC}+\overrightarrow{CD}$ \qquad b) $\overrightarrow{AB}-\overrightarrow{AC}$
+\rep{45pt}{a) $\overrightarrow{AD}$ \qquad b) $\overrightarrow{AB}+\overrightarrow{CA}=\overrightarrow{CA}+\overrightarrow{AB}=\overrightarrow{CB}$}
+\end{exemple}
+
+\end{document}

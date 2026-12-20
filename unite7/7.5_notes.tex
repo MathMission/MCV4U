@@ -1,0 +1,43 @@
+\documentclass{mmebernatchez}
+\lecon{7.5}\titrelecon{Projections scalaires et vectorielles}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{Définitions}
+
+\begin{aretenir}
+La projection de $\vec u$ sur $\vec v$ est l'« ombre » de $\vec u$ sur la droite de $\vec v$.\par\vspace{3pt}
+\textbf{Projection scalaire} (un nombre) : \ $\dfrac{\vec u\cdot\vec v}{|\vec v|}=|\vec u|\cos\theta$\qquad
+\textbf{Projection vectorielle} (un vecteur) : \ $\text{proj}_{\vec v}\vec u=\left(\dfrac{\vec u\cdot\vec v}{|\vec v|^2}\right)\vec v$\par\vspace{3pt}
+Si la projection scalaire est négative, l'angle est obtus et la projection vectorielle est de sens opposé à $\vec v$.
+\end{aretenir}
+
+\begin{center}
+\begin{tikzpicture}[scale=1,>=stealth]
+\draw[->,very thick,bleu] (0,0)--(6,0) node[right]{$\vec v$};
+\draw[->,very thick,bleu] (0,0)--(3.2,2.2) node[above]{$\vec u$};
+\draw[dashed] (3.2,2.2)--(3.2,0);\draw (3.2,0.2)--(3,0.2)--(3,0);
+\draw[->,ultra thick,sarcelle] (0,-0.25)--(3.2,-0.25) node[midway,below]{$\text{proj}_{\vec v}\vec u$};
+\draw (0.7,0) arc (0:34.5:0.7);\node[font=\small] at (1,0.3){$\theta$};
+\end{tikzpicture}
+\end{center}
+
+\begin{exemple}[Dans le plan]
+$\vec u=[3,4]$ et $\vec v=[5,0]$. Détermine la projection scalaire et la projection vectorielle de $\vec u$ sur $\vec v$.
+\rep{45pt}{$\vec u\cdot\vec v=15$, $|\vec v|=5$ \qquad scalaire : $3$ \qquad vectorielle : $\frac{15}{25}[5,0]=[3,0]$}
+\end{exemple}
+
+\begin{exemple}[Dans l'espace]
+$\vec u=[2,3,-1]$ et $\vec v=[1,2,2]$. Détermine les deux projections de $\vec u$ sur $\vec v$.
+\rep{55pt}{$\vec u\cdot\vec v=2+6-2=6$, $|\vec v|=3$ \qquad scalaire : $\frac63=2$\par
+vectorielle : $\frac69[1,2,2]=\left[\frac23,\frac43,\frac43\right]$}
+\end{exemple}
+
+\partie{B}{Décomposition}
+
+\begin{exemple}[Composantes parallèle et perpendiculaire]
+Avec les vecteurs de l'exemple 2, écris $\vec u$ comme la somme d'un vecteur parallèle à $\vec v$ et d'un vecteur perpendiculaire à $\vec v$.
+\rep{70pt}{Parallèle : $\left[\frac23,\frac43,\frac43\right]$ \qquad Perpendiculaire : $\vec u-\text{proj}_{\vec v}\vec u=\left[\frac43,\frac53,-\frac73\right]$\par
+Vérification : $\left[\frac43,\frac53,-\frac73\right]\cdot[1,2,2]=\frac{4+10-14}{3}=0$ \checkmark}
+\end{exemple}
+
+\end{document}

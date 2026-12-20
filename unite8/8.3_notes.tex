@@ -1,0 +1,36 @@
+\documentclass{mmebernatchez}
+\lecon{8.3}\titrelecon{Équations vectorielle et paramétriques d'un plan}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{Les équations}
+
+\begin{aretenir}
+Un plan est déterminé par un point $P_0$ et deux vecteurs directeurs \textbf{non colinéaires} $\vec a$ et $\vec b$.\par
+\textbf{Vectorielle} : \ $[x,y,z]=[x_0,y_0,z_0]+s[a_1,a_2,a_3]+t[b_1,b_2,b_3]$, \ $s,t\in\mathbb R$\par
+\textbf{Paramétriques} : \ $x=x_0+sa_1+tb_1$ \quad $y=y_0+sa_2+tb_2$ \quad $z=z_0+sa_3+tb_3$\par
+Il faut \textbf{deux} paramètres, car un plan a deux dimensions.
+\end{aretenir}
+
+\begin{exemple}[Point et deux vecteurs]
+Écris les équations vectorielle et paramétriques du plan qui passe par $A(1,2,3)$ avec $\vec a=[1,0,2]$ et $\vec b=[2,-1,1]$.
+\rep{50pt}{$[x,y,z]=[1,2,3]+s[1,0,2]+t[2,-1,1]$ \qquad $x=1+s+2t$, \ $y=2-t$, \ $z=3+2s+t$}
+\end{exemple}
+
+\begin{exemple}[Trois points]
+Écris une équation vectorielle du plan qui passe par $P(1,0,2)$, $Q(3,1,0)$ et $R(2,4,1)$.
+\rep{45pt}{$\overrightarrow{PQ}=[2,1,-2]$, $\overrightarrow{PR}=[1,4,-1]$ (non colinéaires) \qquad $[x,y,z]=[1,0,2]+s[2,1,-2]+t[1,4,-1]$}
+\end{exemple}
+
+\partie{B}{Point dans le plan ?}
+
+\begin{exemple}[Vérifier]
+Le point $(4,1,6)$ est-il dans le plan de l'exemple 1 ? et le point $(4,-1,6)$ ?
+\rep{90pt}{$(4,1,6)$ : $y$ : $2-t=1\Rightarrow t=1$ ; \ $x$ : $1+s+2=4\Rightarrow s=1$ ; \ $z$ : $3+2+1=6$ \checkmark \ oui\par
+$(4,-1,6)$ : $t=3$, $s=-3$ ; \ $z=3-6+3=0\ne6$ \ non}
+\end{exemple}
+
+\begin{aretenir}[Attention]
+Trois points \textbf{colinéaires} ne déterminent pas un plan unique (une infinité de plans contiennent une droite).
+\end{aretenir}
+
+\end{document}

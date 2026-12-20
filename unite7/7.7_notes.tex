@@ -1,0 +1,45 @@
+\documentclass{mmebernatchez}
+\lecon{7.7}\titrelecon{Produit vectoriel}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{Définition}
+
+\begin{aretenir}
+Le \textbf{produit vectoriel} de $\vec u=[u_1,u_2,u_3]$ et $\vec v=[v_1,v_2,v_3]$ est un \textbf{vecteur} (seulement dans $\mathbb R^3$) :
+\[\vec u\times\vec v=[\,u_2v_3-u_3v_2,\ \ u_3v_1-u_1v_3,\ \ u_1v_2-u_2v_1\,]\]
+\begin{itemize}[leftmargin=14pt,itemsep=1pt]
+\item $\vec u\times\vec v$ est \textbf{perpendiculaire} à $\vec u$ et à $\vec v$ ; son orientation suit la règle de la main droite.
+\item $|\vec u\times\vec v|=|\vec u|\,|\vec v|\sin\theta$
+\item $\vec v\times\vec u=-(\vec u\times\vec v)$ \quad (le produit vectoriel n'est pas commutatif)
+\item Si $\vec u$ et $\vec v$ sont colinéaires, $\vec u\times\vec v=\vec 0$.
+\end{itemize}
+\end{aretenir}
+
+\begin{aretenir}[Astuce de calcul]
+Écris les composantes deux fois, l'une sous l'autre, barre la première colonne, puis fais les « produits en croix » :\par
+\begin{center}
+$\begin{array}{ccccc} u_1 & u_2 & u_3 & u_1 & u_2\\ v_1 & v_2 & v_3 & v_1 & v_2\end{array}$
+\qquad$\Rightarrow$\qquad $x : u_2v_3-u_3v_2$ \quad $y : u_3v_1-u_1v_3$ \quad $z : u_1v_2-u_2v_1$
+\end{center}
+\end{aretenir}
+
+\begin{exemple}[Calculer et vérifier]
+$\vec u=[1,2,3]$ et $\vec v=[4,5,6]$. Calcule $\vec u\times\vec v$ et vérifie qu'il est perpendiculaire à $\vec u$ et à $\vec v$.
+\rep{60pt}{$\vec u\times\vec v=[12-15,\ 12-6,\ 5-8]=[-3,6,-3]$\par
+$[-3,6,-3]\cdot[1,2,3]=-3+12-9=0$ \checkmark \qquad $[-3,6,-3]\cdot[4,5,6]=-12+30-18=0$ \checkmark}
+\end{exemple}
+
+\partie{B}{Vecteurs unitaires et vecteurs perpendiculaires}
+
+\begin{exemple}[Vecteurs de base]
+Calcule $\vec\imath\times\vec\jmath$ et $\vec\jmath\times\vec\imath$.
+\rep{40pt}{$[1,0,0]\times[0,1,0]=[0,0,1]=\vec k$ \qquad $\vec\jmath\times\vec\imath=-\vec k$}
+\end{exemple}
+
+\begin{exemple}[Vecteur unitaire perpendiculaire]
+Détermine un vecteur unitaire perpendiculaire à $[2,-1,1]$ et à $[1,3,-2]$.
+\rep{50pt}{$[2,-1,1]\times[1,3,-2]=[2-3,\ 1+4,\ 6+1]=[-1,5,7]$ \qquad $|[-1,5,7]|=\sqrt{75}=5\sqrt3$\par
+Vecteur unitaire : $\dfrac{1}{5\sqrt3}[-1,5,7]$}
+\end{exemple}
+
+\end{document}

@@ -1,0 +1,42 @@
+\documentclass{mmebernatchez}
+\lecon{8.4}\titrelecon{Équation cartésienne d'un plan}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{Vecteur normal}
+
+\begin{aretenir}
+\textbf{Équation cartésienne} d'un plan : $Ax+By+Cz+D=0$, où $\vec n=[A,B,C]$ est un \textbf{vecteur normal} (perpendiculaire au plan).\par
+Si $\vec a$ et $\vec b$ sont des vecteurs directeurs du plan, alors $\vec n=\vec a\times\vec b$.
+\end{aretenir}
+
+\begin{exemple}[Point et normale]
+Détermine l'équation cartésienne du plan qui passe par $(1,-2,3)$ et dont la normale est $[2,-1,4]$.
+\rep{40pt}{$2x-y+4z+D=0$ \qquad $2+2+12+D=0\Rightarrow D=-16$ \qquad $2x-y+4z-16=0$}
+\end{exemple}
+
+\begin{exemple}[Trois points]
+Détermine l'équation cartésienne du plan qui passe par $P(1,0,2)$, $Q(3,1,0)$ et $R(2,4,1)$.
+\rep{80pt}{$\overrightarrow{PQ}=[2,1,-2]$, $\overrightarrow{PR}=[1,4,-1]$ \qquad $\vec n=\overrightarrow{PQ}\times\overrightarrow{PR}=[7,0,7]$, on prend $[1,0,1]$\par
+$x+z+D=0$ \quad $1+2+D=0\Rightarrow D=-3$ \qquad $x+z-3=0$\par
+Vérification : $Q$ : $3+0-3=0$ \checkmark \quad $R$ : $2+1-3=0$ \checkmark}
+\end{exemple}
+
+\partie{B}{Plans parallèles et perpendiculaires}
+
+\begin{aretenir}
+Deux plans sont \textbf{parallèles} si leurs normales sont colinéaires ; \textbf{perpendiculaires} si $\vec n_1\cdot\vec n_2=0$.\par
+L'angle entre deux plans est l'angle entre leurs normales : $\cos\theta=\dfrac{|\vec n_1\cdot\vec n_2|}{|\vec n_1|\,|\vec n_2|}$
+\end{aretenir}
+
+\begin{exemple}[Classer]
+a) $2x-y+3z=4$ et $-4x+2y-6z+1=0$ \qquad b) $x+2y+z=0$ et $3x-y-z=5$ \qquad c) $x+y=1$ et $y+z=2$
+\rep{60pt}{a) $[-4,2,-6]=-2[2,-1,3]$ : parallèles \qquad b) $3-2-1=0$ : perpendiculaires\par
+c) $\cos\theta=\frac{1}{\sqrt2\sqrt2}=\frac12$ : angle de $60°$}
+\end{exemple}
+
+\begin{exemple}[Intersections avec les axes]
+Où le plan $3x+2y+6z-12=0$ coupe-t-il les axes ?
+\rep{35pt}{Axe des $x$ ($y=z=0$) : $x=4$ \qquad axe des $y$ : $y=6$ \qquad axe des $z$ : $z=2$}
+\end{exemple}
+
+\end{document}

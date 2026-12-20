@@ -1,0 +1,40 @@
+\documentclass{mmebernatchez}
+\lecon{7.2}\titrelecon{Vecteurs dans $\mathbb{R}^3$}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{L'espace à trois dimensions}
+
+\begin{aretenir}
+Un point de l'espace s'écrit $P(x,y,z)$. Un vecteur s'écrit $\vec u=[a,b,c]=a\vec\imath+b\vec\jmath+c\vec k$.\par
+$\overrightarrow{AB}=[x_2-x_1,\ y_2-y_1,\ z_2-z_1]$ \qquad $|\vec u|=\sqrt{a^2+b^2+c^2}$\par
+Les opérations (addition, soustraction, multiplication par un scalaire) se font composante par composante.
+\end{aretenir}
+
+\begin{center}
+\begin{tikzpicture}[scale=0.9,>=stealth,x={(-0.6cm,-0.45cm)},y={(1cm,0cm)},z={(0cm,1cm)}]
+\draw[->,gray] (0,0,0)--(3.5,0,0) node[below left,black]{$x$};
+\draw[->,gray] (0,0,0)--(0,4,0) node[right,black]{$y$};
+\draw[->,gray] (0,0,0)--(0,0,3) node[above,black]{$z$};
+\draw[dashed,gray] (2,0,0)--(2,3,0)--(0,3,0) (2,3,0)--(2,3,2);
+\draw[->,very thick,bleu] (0,0,0)--(2,3,2);\fill[bleu] (2,3,2) circle (2pt) node[above right]{$P(2,3,2)$};
+\end{tikzpicture}
+\end{center}
+
+\begin{exemple}[Vecteur entre deux points]
+$P(2,-1,3)$ et $Q(5,3,-9)$. Détermine $\overrightarrow{PQ}$ et $|\overrightarrow{PQ}|$.
+\rep{40pt}{$\overrightarrow{PQ}=[3,4,-12]$ \qquad $|\overrightarrow{PQ}|=\sqrt{9+16+144}=13$}
+\end{exemple}
+
+\begin{exemple}[Opérations]
+$\vec u=[1,-2,3]$ et $\vec v=[4,0,-1]$. Détermine $2\vec u+\vec v$ et $|\vec u-\vec v|$.
+\rep{40pt}{$2\vec u+\vec v=[6,-4,5]$ \qquad $\vec u-\vec v=[-3,-2,4]$, \ $|\vec u-\vec v|=\sqrt{29}$}
+\end{exemple}
+
+\partie{B}{Points colinéaires}
+
+\begin{exemple}[Colinéarité]
+Les points $A(1,2,3)$, $B(3,6,7)$ et $C(4,8,9)$ sont-ils colinéaires ?
+\rep{50pt}{$\overrightarrow{AB}=[2,4,4]$ et $\overrightarrow{AC}=[3,6,6]=\frac32\overrightarrow{AB}$. Les vecteurs sont colinéaires et ont le point $A$ en commun : oui.}
+\end{exemple}
+
+\end{document}

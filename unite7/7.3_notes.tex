@@ -1,0 +1,40 @@
+\documentclass{mmebernatchez}
+\lecon{7.3}\titrelecon{Produit scalaire de vecteurs géométriques}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{Définition}
+
+\begin{aretenir}
+Si $\theta$ est l'angle entre $\vec u$ et $\vec v$ (placés queue à queue, $0°\le\theta\le180°$) :
+\[\vec u\cdot\vec v=|\vec u|\,|\vec v|\cos\theta\]
+Le produit scalaire est un \textbf{nombre} (un scalaire), pas un vecteur.\par
+$\vec u\cdot\vec v>0$ : angle aigu \qquad $\vec u\cdot\vec v=0$ : vecteurs perpendiculaires \qquad $\vec u\cdot\vec v<0$ : angle obtus
+\end{aretenir}
+
+\begin{exemple}[Calculer]
+$|\vec u|=5$ et $|\vec v|=8$. Calcule $\vec u\cdot\vec v$ si $\theta=60°$, $\theta=90°$ et $\theta=120°$.
+\rep{40pt}{$40\cos60°=20$ \qquad $40\cos90°=0$ \qquad $40\cos120°=-20$}
+\end{exemple}
+
+\begin{exemple}[Angle]
+$|\vec u|=4$, $|\vec v|=6$ et $\vec u\cdot\vec v=12$. Détermine l'angle entre les vecteurs.
+\rep{40pt}{$\cos\theta=\dfrac{12}{4\cdot6}=\dfrac12\Rightarrow\theta=60°$}
+\end{exemple}
+
+\partie{B}{Propriétés}
+
+\begin{aretenir}
+$\vec u\cdot\vec v=\vec v\cdot\vec u$ \qquad $\vec u\cdot(\vec v+\vec w)=\vec u\cdot\vec v+\vec u\cdot\vec w$ \qquad $(k\vec u)\cdot\vec v=k(\vec u\cdot\vec v)$ \qquad $\vec u\cdot\vec u=|\vec u|^2$
+\end{aretenir}
+
+\begin{exemple}[Développer]
+$|\vec u|=3$, $|\vec v|=2$ et $\vec u\cdot\vec v=1$. Calcule $(2\vec u+\vec v)\cdot(\vec u-3\vec v)$.
+\rep{55pt}{$2\vec u\cdot\vec u-6\vec u\cdot\vec v+\vec v\cdot\vec u-3\vec v\cdot\vec v=2|\vec u|^2-5\vec u\cdot\vec v-3|\vec v|^2=18-5-12=1$}
+\end{exemple}
+
+\begin{exemple}[Norme d'une somme]
+Montre que $|\vec u+\vec v|^2=|\vec u|^2+2\,\vec u\cdot\vec v+|\vec v|^2$.
+\rep{45pt}{$|\vec u+\vec v|^2=(\vec u+\vec v)\cdot(\vec u+\vec v)=\vec u\cdot\vec u+2\,\vec u\cdot\vec v+\vec v\cdot\vec v$}
+\end{exemple}
+
+\end{document}

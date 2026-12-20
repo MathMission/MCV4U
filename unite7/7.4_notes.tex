@@ -1,0 +1,39 @@
+\documentclass{mmebernatchez}
+\lecon{7.4}\titrelecon{Produit scalaire de vecteurs algébriques}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{La formule}
+
+\begin{aretenir}
+\[[a_1,a_2,a_3]\cdot[b_1,b_2,b_3]=a_1b_1+a_2b_2+a_3b_3\qquad(\text{dans }\mathbb R^2\ :\ a_1b_1+a_2b_2)\]
+Angle entre deux vecteurs : \ $\cos\theta=\dfrac{\vec u\cdot\vec v}{|\vec u|\,|\vec v|}$ \qquad $\vec u\perp\vec v\iff\vec u\cdot\vec v=0$
+\end{aretenir}
+
+\begin{exemple}[Perpendiculaires ?]
+$\vec u=[2,-1,3]$ et $\vec v=[4,5,-1]$. Les vecteurs sont-ils perpendiculaires ?
+\rep{35pt}{$\vec u\cdot\vec v=8-5-3=0$ : oui, ils sont perpendiculaires.}
+\end{exemple}
+
+\begin{exemple}[Angle]
+Détermine l'angle entre $\vec u=[1,2,2]$ et $\vec v=[3,0,4]$.
+\rep{45pt}{$\vec u\cdot\vec v=3+0+8=11$ \quad $|\vec u|=3$, $|\vec v|=5$ \quad $\cos\theta=\frac{11}{15}\Rightarrow\theta\approx42{,}8°$}
+\end{exemple}
+
+\begin{exemple}[Trouver une composante]
+Détermine $k$ pour que $[k,3,-1]$ et $[2,-k,4]$ soient perpendiculaires.
+\rep{35pt}{$2k-3k-4=0\Rightarrow k=-4$}
+\end{exemple}
+
+\partie{B}{Angles directeurs}
+
+\begin{aretenir}
+Les \textbf{angles directeurs} $\alpha$, $\beta$, $\gamma$ de $\vec v=[a,b,c]$ sont les angles entre $\vec v$ et les axes des $x$, $y$ et $z$ :
+\[\cos\alpha=\frac{a}{|\vec v|}\qquad\cos\beta=\frac{b}{|\vec v|}\qquad\cos\gamma=\frac{c}{|\vec v|}\qquad\cos^2\alpha+\cos^2\beta+\cos^2\gamma=1\]
+\end{aretenir}
+
+\begin{exemple}[Angles directeurs]
+Détermine les angles directeurs de $\vec v=[2,-1,2]$.
+\rep{45pt}{$|\vec v|=3$ \qquad $\alpha=\cos^{-1}\frac23\approx48{,}2°$ \qquad $\beta=\cos^{-1}\left(-\frac13\right)\approx109{,}5°$ \qquad $\gamma\approx48{,}2°$}
+\end{exemple}
+
+\end{document}

@@ -1,0 +1,44 @@
+\documentclass{mmebernatchez}
+\lecon{8.1}\titrelecon{Équations d'une droite dans $\mathbb R^2$}\typedoc{Devoir}
+\begin{document}
+
+\begin{question}Une droite passe par $(-1,3)$ et son vecteur directeur est $[2,5]$. Écris ses équations vectorielle, paramétriques et cartésienne.
+\rep{60pt}{$[x,y]=[-1,3]+t[2,5]$ \qquad $x=-1+2t$, $y=3+5t$\par
+$\vec n=[5,-2]$ : $5x-2y+C=0$, \ $-5-6+C=0\Rightarrow C=11$ \qquad $5x-2y+11=0$}
+\end{question}
+
+\begin{question}Écris une équation vectorielle et l'équation cartésienne de la droite qui passe par $A(3,-2)$ et $B(-1,4)$.
+\rep{60pt}{$\overrightarrow{AB}=[-4,6]$, on prend $\vec m=[-2,3]$ : \ $[x,y]=[3,-2]+t[-2,3]$\par
+$\vec n=[3,2]$ : $3x+2y+C=0$, \ $9-4+C=0\Rightarrow3x+2y-5=0$}
+\end{question}
+
+\begin{question}Les points sont-ils sur la droite $[x,y]=[3,-2]+t[-2,3]$ ?\par
+a) $(-5,10)$ \qquad b) $(1,2)$
+\rep{50pt}{a) $-5=3-2t\Rightarrow t=4$ ; $y=-2+12=10$ \checkmark \ oui\par
+b) $1=3-2t\Rightarrow t=1$ ; $y=-2+3=1\ne2$ \ non}
+\end{question}
+
+\begin{question}Écris une équation vectorielle de la droite $4x-y+3=0$.
+\rep{40pt}{$\vec n=[4,-1]\Rightarrow\vec m=[1,4]$ ; point $(0,3)$ : \ $[x,y]=[0,3]+t[1,4]$}
+\end{question}
+
+\begin{question}Détermine l'équation vectorielle et l'équation cartésienne de la droite qui passe par $(2,1)$ et qui est perpendiculaire à $3x-y+4=0$.
+\rep{55pt}{Le vecteur normal $[3,-1]$ de la droite donnée devient le vecteur directeur : $[x,y]=[2,1]+t[3,-1]$\par
+$\vec n=[1,3]$ : $x+3y+C=0$, \ $2+3+C=0$ \qquad $x+3y-5=0$}
+\end{question}
+
+\begin{question}Les droites $L_1$ : $[x,y]=[1,2]+t[2,-3]$ et $L_2$ : $3x+2y=1$ sont-elles parallèles ? confondues ?
+\rep{55pt}{$\vec m_1\cdot\vec n_2=[2,-3]\cdot[3,2]=0$ : $L_1$ est perpendiculaire à la normale de $L_2$, donc parallèle à $L_2$.\par
+$(1,2)$ : $3+4=7\ne1$ : les droites sont parallèles et distinctes.}
+\end{question}
+
+\begin{reponses}
+\item $[x,y]=[-1,3]+t[2,5]$ ; $5x-2y+11=0$
+\item $[x,y]=[3,-2]+t[-2,3]$ ; $3x+2y-5=0$
+\item a) oui ($t=4$) \ b) non
+\item $[x,y]=[0,3]+t[1,4]$
+\item $[x,y]=[2,1]+t[3,-1]$ ; $x+3y-5=0$
+\item parallèles et distinctes
+\end{reponses}
+
+\end{document}

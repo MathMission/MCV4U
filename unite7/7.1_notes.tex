@@ -1,0 +1,47 @@
+\documentclass{mmebernatchez}
+\lecon{7.1}\titrelecon{Vecteurs cartésiens dans $\mathbb{R}^2$}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{Composantes}
+
+\begin{aretenir}
+Un vecteur du plan s'écrit avec ses composantes : $\vec u=[a, b]=a\vec\imath+b\vec\jmath$, où $\vec\imath=[1,0]$ et $\vec\jmath=[0,1]$.\par
+Pour $A(x_1,y_1)$ et $B(x_2,y_2)$ : \quad $\overrightarrow{AB}=[x_2-x_1,\ y_2-y_1]$ \qquad $|\vec u|=\sqrt{a^2+b^2}$\par
+Opérations : $[a,b]+[c,d]=[a+c,\ b+d]$ \qquad $k[a,b]=[ka,\ kb]$
+\end{aretenir}
+
+\begin{exemple}[Vecteur entre deux points]
+$A(2,-1)$ et $B(5,3)$. Détermine $\overrightarrow{AB}$ et $|\overrightarrow{AB}|$.
+\rep{40pt}{$\overrightarrow{AB}=[5-2,\ 3-(-1)]=[3,4]$ \qquad $|\overrightarrow{AB}|=\sqrt{9+16}=5$}
+\end{exemple}
+
+\begin{exemple}[Opérations]
+$\vec u=[2,-3]$ et $\vec v=[-1,4]$. Détermine $2\vec u-3\vec v$ et $|\vec u+\vec v|$.
+\rep{45pt}{$2\vec u-3\vec v=[4,-6]-[-3,12]=[7,-18]$ \qquad $\vec u+\vec v=[1,1]$, \ $|\vec u+\vec v|=\sqrt2$}
+\end{exemple}
+
+\partie{B}{Vecteur unitaire et orientation}
+
+\begin{exemple}[Vecteur unitaire]
+Écris $\vec v=[3,-4]$ avec $\vec\imath$ et $\vec\jmath$, puis détermine le vecteur unitaire dans son orientation.
+\rep{45pt}{$\vec v=3\vec\imath-4\vec\jmath$ \qquad $|\vec v|=5$ \qquad $\dfrac{1}{5}\vec v=\left[\dfrac35,-\dfrac45\right]$}
+\end{exemple}
+
+\begin{exemple}[De la forme géométrique aux composantes]
+Écris $\vec F$ : $10$ N [N $30°$ E] sous forme de composantes ($x$ vers l'est, $y$ vers le nord).
+\begin{center}
+\begin{tikzpicture}[scale=0.55,>=stealth]
+\draw[->,gray] (-0.5,0)--(6,0) node[right,black,font=\small]{$x$ (E)};\draw[->,gray] (0,-0.5)--(0,9.5) node[above,black,font=\small]{$y$ (N)};
+\draw[->,very thick,bleu] (0,0)--(5,8.66) node[above right,font=\small]{$\vec F$};
+\draw (0,2) arc (90:60:2);\node[font=\scriptsize] at (75:2.6){$30°$};
+\ifenseignant\draw[dashed,reponse] (5,0)--(5,8.66);\fi
+\end{tikzpicture}
+\end{center}
+\rep{40pt}{$\vec F=[10\sin30°,\ 10\cos30°]\approx[5\,;\,8{,}66]$ N}
+\end{exemple}
+
+\begin{aretenir}[Colinéarité]
+$[a,b]$ et $[c,d]$ sont colinéaires si l'un est un multiple scalaire de l'autre : $[a,b]=k[c,d]$.
+\end{aretenir}
+
+\end{document}

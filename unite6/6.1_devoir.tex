@@ -1,0 +1,65 @@
+\documentclass{mmebernatchez}
+\lecon{6.1}\titrelecon{Introduction aux vecteurs}\typedoc{Devoir}
+\begin{document}
+
+\begin{question}Indique s'il s'agit d'un scalaire ou d'un vecteur.\par
+a) $20$ m/s [S] \quad b) $3$ kg \quad c) $25$ °C \quad d) une force de $50$ N vers le bas \quad e) une distance de $4$ km \quad f) un déplacement de $4$ km [O]
+\rep{40pt}{a) vecteur \quad b) scalaire \quad c) scalaire \quad d) vecteur \quad e) scalaire \quad f) vecteur}
+\end{question}
+
+\begin{question}Écris chaque orientation sous forme de relèvement.\par
+a) [N $30°$ E] \qquad b) [S $20°$ O] \qquad c) [O $15°$ N] \qquad d) [E $40°$ S]
+\rep{40pt}{a) $030°$ \qquad b) $200°$ \qquad c) $285°$ \qquad d) $130°$}
+\end{question}
+
+\begin{question}Écris chaque relèvement sous forme relative.\par
+a) $135°$ \qquad b) $250°$ \qquad c) $340°$
+\rep{40pt}{a) [S $45°$ E] (ou [E $45°$ S]) \qquad b) [S $70°$ O] \qquad c) [N $20°$ O]}
+\end{question}
+
+\begin{question}Trace chaque vecteur à l'échelle $1$ cm $:$ $10$ N.\par
+a) $\vec{F}_1$ : $30$ N [N $60°$ E] \qquad b) $\vec{F}_2$ : $45$ N, relèvement $210°$
+\begin{center}
+\begin{tikzpicture}[scale=0.8]
+\draw[step=1,very thin,gray!40] (-5,-5) grid (5,4);
+\draw[->,gray] (-5,0)--(5,0);\draw[->,gray] (0,-5)--(0,4) node[above,black,font=\small]{N};
+\ifenseignant
+\draw[->,very thick,reponse] (0,0)--(30:3) node[right,font=\small]{$\vec F_1$};
+\draw[->,very thick,reponse] (0,0)--(240:4.5) node[left,font=\small]{$\vec F_2$};
+\fi
+\end{tikzpicture}
+\end{center}
+\end{question}
+
+\begin{question}$ABCDEF$ est un hexagone régulier de centre $O$.\par
+\begin{minipage}{0.35\linewidth}
+\begin{tikzpicture}[scale=1.1]
+\foreach \a/\n in {180/A,120/B,60/C,0/D,-60/E,-120/F}{\coordinate (\n) at (\a:1.5);\node at (\a:1.85){$\n$};}
+\draw[thick] (A)--(B)--(C)--(D)--(E)--(F)--cycle;\fill (0,0) circle (1.5pt) node[below right]{$O$};
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}{0.6\linewidth}
+Nomme un vecteur :\par
+a) égal à $\overrightarrow{AB}$ (autre que lui-même)\par
+b) opposé à $\overrightarrow{OC}$\par
+c) égal à $\overrightarrow{BC}$, qui part de $O$\par
+d) de même norme que $\overrightarrow{OA}$, mais non égal
+\end{minipage}
+\rep{50pt}{a) $\overrightarrow{OC}$ ou $\overrightarrow{FO}$ ou $\overrightarrow{ED}$ \quad b) $\overrightarrow{CO}$ ou $\overrightarrow{OF}$ \quad c) $\overrightarrow{OD}$ \quad d) par exemple $\overrightarrow{OB}$}
+\end{question}
+
+\begin{question}Vrai ou faux ? Justifie.\par
+a) Si $|\vec u|=|\vec v|$, alors $\vec u=\vec v$. \qquad b) Si $\vec u=\vec v$, alors $|\vec u|=|\vec v|$.
+\rep{45pt}{a) Faux : ils peuvent avoir des orientations différentes. \qquad b) Vrai : des vecteurs égaux ont la même norme.}
+\end{question}
+
+\begin{reponses}
+\item vecteurs : a, d, f ; scalaires : b, c, e
+\item a) $030°$ \ b) $200°$ \ c) $285°$ \ d) $130°$
+\item a) [S $45°$ E] \ b) [S $70°$ O] \ c) [N $20°$ O]
+\item Tracés : $3$ cm et $4{,}5$ cm
+\item a) $\overrightarrow{OC}$, $\overrightarrow{FO}$, $\overrightarrow{ED}$ \ b) $\overrightarrow{CO}$ \ c) $\overrightarrow{OD}$ \ d) ex. $\overrightarrow{OB}$
+\item a) Faux \ b) Vrai
+\end{reponses}
+
+\end{document}

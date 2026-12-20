@@ -1,0 +1,43 @@
+\documentclass{mmebernatchez}
+\lecon{6.5}\titrelecon{Applications : la vitesse vectorielle}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{Vitesse résultante}
+
+\begin{aretenir}
+\textbf{Vitesse sol} $=$ vitesse air $+$ vitesse du vent \qquad $\vec v_{\text{sol}}=\vec v_{\text{air}}+\vec v_{\text{vent}}$\par
+\textbf{Vitesse réelle d'un bateau} $=$ vitesse dans l'eau $+$ vitesse du courant\par
+Le \textbf{cap} est l'orientation vers laquelle pointe l'avion ou le bateau ; la \textbf{route} est l'orientation réelle du déplacement.
+\end{aretenir}
+
+\begin{exemple}[Avion et vent]
+Un avion a une vitesse air de $400$ km/h [N]. Le vent souffle à $50$ km/h [E]. Détermine la vitesse sol.
+\rep{70pt}{$|\vec v|=\sqrt{400^2+50^2}\approx403{,}1$ km/h \qquad $\tan\theta=\frac{50}{400}\Rightarrow\theta\approx7{,}1°$\par
+Vitesse sol : $403{,}1$ km/h [N $7{,}1°$ E]}
+\end{exemple}
+
+\partie{B}{Traverser une rivière}
+
+\begin{exemple}[Cap perpendiculaire à la rive]
+Une rivière a $200$ m de largeur et un courant de $3$ m/s. Un bateau avance à $4$ m/s dans l'eau, le cap perpendiculaire à la rive.\par
+a) Quelle est sa vitesse réelle ? \quad b) Combien de temps la traversée dure-t-elle ? \quad c) À quelle distance en aval arrive-t-il ?
+\begin{center}
+\begin{tikzpicture}[scale=0.8,>=stealth]
+\fill[papier] (-0.5,0) rectangle (6,3);\draw[thick] (-0.5,0)--(6,0) (-0.5,3)--(6,3);
+\draw[->,very thick,bleu] (1,0)--(1,2.6) node[midway,left,font=\small]{$4$ m/s};
+\draw[->,very thick,bleu] (1,2.6)--(3,2.6) node[midway,below,font=\small]{$3$ m/s};
+\draw[->,very thick,sarcelle] (1,0)--(3,2.6);
+\node[font=\small] at (5,1.5){$200$ m};
+\end{tikzpicture}
+\end{center}
+\rep{80pt}{a) $\sqrt{4^2+3^2}=5$ m/s, à $\tan^{-1}\frac34\approx36{,}9°$ en aval de la perpendiculaire\par
+b) Seule la composante perpendiculaire compte : $t=\frac{200}{4}=50$ s \qquad c) $3\times50=150$ m en aval}
+\end{exemple}
+
+\begin{exemple}[Arriver directement en face]
+Avec les mêmes données, quel cap le bateau doit-il prendre pour arriver directement en face ? Combien de temps dure alors la traversée ?
+\rep{90pt}{Le bateau doit viser en amont pour annuler le courant : $\sin\theta=\frac34\Rightarrow\theta\approx48{,}6°$ en amont de la perpendiculaire.\par
+Vitesse réelle : $\sqrt{4^2-3^2}=\sqrt7\approx2{,}65$ m/s \qquad $t=\frac{200}{\sqrt7}\approx75{,}6$ s}
+\end{exemple}
+
+\end{document}

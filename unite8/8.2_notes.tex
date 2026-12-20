@@ -1,0 +1,43 @@
+\documentclass{mmebernatchez}
+\lecon{8.2}\titrelecon{Droites dans l'espace}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{Trois formes d'équations}
+
+\begin{aretenir}
+Une droite passe par $P_0(x_0,y_0,z_0)$ et a un vecteur directeur $\vec m=[a,b,c]$.\par
+\textbf{Vectorielle} : $[x,y,z]=[x_0,y_0,z_0]+t[a,b,c]$\par
+\textbf{Paramétriques} : $x=x_0+at$, \ $y=y_0+bt$, \ $z=z_0+ct$\par
+\textbf{Symétriques} : $\dfrac{x-x_0}{a}=\dfrac{y-y_0}{b}=\dfrac{z-z_0}{c}$ \quad ($a,b,c\ne0$)\par\vspace{3pt}
+Dans $\mathbb R^3$, une droite n'a \textbf{pas} d'équation cartésienne (une équation $Ax+By+Cz+D=0$ représente un plan).
+\end{aretenir}
+
+\begin{exemple}[Écrire les équations]
+Écris les trois formes d'équations de la droite qui passe par $A(1,-2,3)$ avec $\vec m=[2,1,-4]$.
+\rep{70pt}{$[x,y,z]=[1,-2,3]+t[2,1,-4]$ \qquad $x=1+2t$, \ $y=-2+t$, \ $z=3-4t$\par
+$\dfrac{x-1}{2}=\dfrac{y+2}{1}=\dfrac{z-3}{-4}$}
+\end{exemple}
+
+\begin{exemple}[Deux points]
+Écris une équation vectorielle de la droite qui passe par $P(2,0,5)$ et $Q(4,3,1)$.
+\rep{35pt}{$\overrightarrow{PQ}=[2,3,-4]$ \qquad $[x,y,z]=[2,0,5]+t[2,3,-4]$}
+\end{exemple}
+
+\partie{B}{Utiliser les équations}
+
+\begin{exemple}[Point sur la droite ?]
+Les points $(5,0,-5)$ et $(3,-1,0)$ sont-ils sur la droite de l'exemple 1 ?
+\rep{50pt}{$(5,0,-5)$ : $t=2$ dans les trois équations \checkmark \ oui\par
+$(3,-1,0)$ : $x$ donne $t=1$, mais $z=3-4=-1\ne0$ \ non}
+\end{exemple}
+
+\begin{exemple}[Intersection avec un plan de coordonnées]
+Où la droite de l'exemple 1 coupe-t-elle le plan $xy$ ?
+\rep{45pt}{Dans le plan $xy$, $z=0$ : $3-4t=0\Rightarrow t=\frac34$ \qquad Point : $\left(\frac52,-\frac54,0\right)$}
+\end{exemple}
+
+\begin{aretenir}[Cas particulier]
+Si une composante de $\vec m$ est nulle, on l'écrit à part. Ex. : $\vec m=[3,0,-1]$ par $(2,1,4)$ : \ $\dfrac{x-2}{3}=\dfrac{z-4}{-1}$, \ $y=1$
+\end{aretenir}
+
+\end{document}

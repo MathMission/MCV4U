@@ -1,0 +1,41 @@
+\documentclass{mmebernatchez}
+\lecon{8.5}\titrelecon{Intersection de deux droites}\typedoc{Devoir}
+\begin{document}
+
+\begin{question}Détermine l'intersection de $L_1$ : $[x,y]=[2,1]+t[1,3]$ et $L_2$ : $[x,y]=[-1,6]+s[2,-1]$.
+\rep{65pt}{$2+t=-1+2s$ et $1+3t=6-s$ \quad De la première : $t=2s-3$ ; \ $1+6s-9=6-s\Rightarrow s=2$, $t=1$\par
+Point : $(3,4)$}
+\end{question}
+
+\begin{question}Détermine l'intersection des droites $2x-y=3$ et $x+y=6$.
+\rep{40pt}{En additionnant : $3x=9\Rightarrow x=3$, $y=3$ \qquad Point : $(3,3)$}
+\end{question}
+
+\begin{question}Détermine l'intersection de $L_1$ : $[x,y,z]=[1,2,3]+t[1,-1,2]$ et $L_2$ : $[x,y,z]=[0,3,7]+s[2,-2,-2]$.
+\rep{70pt}{$x$ : $1+t=2s$ \quad $y$ : $2-t=3-2s$ \quad $z$ : $3+2t=7-2s$\par
+$x$ et $z$ : $1+t+3+2t=7\Rightarrow t=1$, $s=1$ ; \ $y$ : $1=1$ \checkmark \qquad Point : $(2,1,5)$}
+\end{question}
+
+\begin{question}Montre que $L_1$ : $[x,y,z]=[1,0,-1]+t[2,1,1]$ et $L_2$ : $[x,y,z]=[0,2,1]+s[1,-1,3]$ sont gauches.
+\rep{75pt}{Directions non colinéaires. \ $x$ : $1+2t=s$ ; \ $y$ : $t=2-s\Rightarrow t=2-1-2t\Rightarrow t=\frac13$, $s=\frac53$\par
+$z$ : $-1+\frac13=-\frac23$ \ mais \ $1+5=6$ : contradiction. Aucun point commun : gauches.}
+\end{question}
+
+\begin{question}$L_1$ : $[x,y,z]=[2,-1,0]+t[1,2,-3]$ et $L_2$ : $[x,y,z]=[4,3,-6]+s[-2,-4,6]$. Parallèles distinctes ou confondues ?
+\rep{45pt}{$[-2,-4,6]=-2[1,2,-3]$ : parallèles. \ $(4,3,-6)$ sur $L_1$ avec $t=2$ \checkmark : confondues.}
+\end{question}
+
+\begin{question}$L_1$ : $[x,y,z]=[1,1,1]+t[1,2,3]$ et $L_2$ : $[x,y,z]=[0,0,0]+s[2,4,6]$. Parallèles distinctes ou confondues ?
+\rep{45pt}{Parallèles. \ $(0,0,0)$ : $x$ donne $t=-1$, puis $y=-1\ne0$ : parallèles distinctes.}
+\end{question}
+
+\begin{reponses}
+\item $(3,4)$
+\item $(3,3)$
+\item $(2,1,5)$
+\item gauches
+\item confondues
+\item parallèles distinctes
+\end{reponses}
+
+\end{document}

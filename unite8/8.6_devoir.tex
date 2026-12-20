@@ -1,0 +1,40 @@
+\documentclass{mmebernatchez}
+\lecon{8.6}\titrelecon{Intersection d'une droite et d'un plan}\typedoc{Devoir}
+\begin{document}
+
+\begin{question}Détermine l'intersection de la droite $[x,y,z]=[2,0,1]+t[1,3,-1]$ et du plan $x-y+2z=8$.
+\rep{50pt}{$(2+t)-3t+2(1-t)=8\Rightarrow4-4t=8\Rightarrow t=-1$ \qquad Point : $(1,-3,2)$}
+\end{question}
+
+\begin{question}Détermine l'intersection de la droite $[x,y,z]=[3,1,-2]+t[1,-1,2]$ et du plan $2x+y-z=3$.
+\rep{50pt}{$2(3+t)+(1-t)-(-2+2t)=3\Rightarrow9-t=3\Rightarrow t=6$ \qquad Point : $(9,-5,10)$}
+\end{question}
+
+\begin{question}La droite $x=1+2t$, $y=-t$, $z=3+t$ et le plan $x+3y+z=k$.\par
+a) Montre que la droite est parallèle au plan ou dans le plan. \quad b) Pour quelle valeur de $k$ la droite est-elle dans le plan ?
+\rep{60pt}{a) $\vec m\cdot\vec n=[2,-1,1]\cdot[1,3,1]=0$ \qquad b) $(1+2t)-3t+(3+t)=4$ : la droite est dans le plan si $k=4$ (sinon, elle est parallèle).}
+\end{question}
+
+\begin{question}Où la droite $\dfrac{x-1}{2}=\dfrac{y+2}{3}=\dfrac{z}{-1}$ coupe-t-elle les trois plans de coordonnées ?
+\rep{65pt}{$x=1+2t$, $y=-2+3t$, $z=-t$\par
+Plan $xy$ ($z=0$) : $(1,-2,0)$ \quad plan $xz$ ($y=0$) : $\left(\frac73,0,-\frac23\right)$ \quad plan $yz$ ($x=0$) : $\left(0,-\frac72,\frac12\right)$}
+\end{question}
+
+\begin{question}Détermine le point du plan $x+y+z=6$ le plus proche de l'origine, puis la distance entre l'origine et le plan.
+\rep{65pt}{Droite : $x=y=z=t$ \qquad $3t=6\Rightarrow t=2$ \qquad Point : $(2,2,2)$ \qquad Distance : $|[2,2,2]|=2\sqrt3\approx3{,}46$}
+\end{question}
+
+\begin{question}Détermine $k$ pour que la droite $[x,y,z]=[1,0,2]+t[k,1,1]$ soit parallèle au plan $x+2y-4z=5$.
+\rep{40pt}{$\vec m\cdot\vec n=k+2-4=0\Rightarrow k=2$ \ (et $(1,0,2)$ n'est pas dans le plan : $1-8\ne5$)}
+\end{question}
+
+\begin{reponses}
+\item $(1,-3,2)$
+\item $(9,-5,10)$
+\item b) $k=4$
+\item $(1,-2,0)$ ; $\left(\frac73,0,-\frac23\right)$ ; $\left(0,-\frac72,\frac12\right)$
+\item $(2,2,2)$ ; $2\sqrt3$
+\item $k=2$
+\end{reponses}
+
+\end{document}

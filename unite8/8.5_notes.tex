@@ -1,0 +1,43 @@
+\documentclass{mmebernatchez}
+\lecon{8.5}\titrelecon{Intersection de deux droites}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{Les cas possibles}
+
+\begin{aretenir}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.3\linewidth}>{\raggedright\arraybackslash}p{0.65\linewidth}@{}}
+\textbf{Vecteurs directeurs colinéaires} & droites \textbf{parallèles distinctes} (aucun point commun) ou \textbf{confondues} (une infinité)\\
+\textbf{Non colinéaires} & droites \textbf{sécantes} (un point d'intersection) ou, dans $\mathbb R^3$ seulement, \textbf{gauches} (aucun point commun, non parallèles)\\
+\end{tabular}\par\vspace{3pt}
+Méthode : pose les équations paramétriques égales (avec deux paramètres différents, $t$ et $s$) et résous le système.
+\end{aretenir}
+
+\begin{exemple}[Dans le plan]
+Détermine l'intersection de $L_1$ : $[x,y]=[1,2]+t[3,-1]$ et $L_2$ : $[x,y]=[2,-3]+s[1,2]$.
+\rep{80pt}{$1+3t=2+s$ et $2-t=-3+2s$. De la première : $s=3t-1$. \ Dans la deuxième : $2-t=-3+6t-2\Rightarrow t=1$, $s=2$\par
+Point d'intersection : $(4,1)$}
+\end{exemple}
+
+\partie{B}{Dans l'espace}
+
+\begin{exemple}[Droites sécantes]
+$L_1$ : $[x,y,z]=[1,0,2]+t[1,1,-1]$ et $L_2$ : $[x,y,z]=[2,4,-3]+s[1,-2,3]$.
+\rep{85pt}{$x$ : $1+t=2+s$ \quad $y$ : $t=4-2s$ \quad $z$ : $2-t=-3+3s$\par
+Avec $x$ et $y$ : $1+4-2s=2+s\Rightarrow s=1$, $t=2$. \ Vérifie dans $z$ : $2-2=0$ et $-3+3=0$ \checkmark\par
+Les droites se coupent en $(3,2,0)$.}
+\end{exemple}
+
+\begin{exemple}[Droites gauches]
+$L_1$ : $[x,y,z]=[1,0,2]+t[1,1,-1]$ et $L_3$ : $[x,y,z]=[0,1,1]+s[2,0,1]$.
+\rep{75pt}{Directions non colinéaires. \ $y$ : $t=1$ ; \ $x$ : $2=2s\Rightarrow s=1$ ; \ $z$ : $2-1=1$ mais $1+1=2$ \ \textbf{contradiction}\par
+Aucun point commun et non parallèles : les droites sont gauches.}
+\end{exemple}
+
+\begin{exemple}[Droites parallèles]
+$L_1$ : $[x,y,z]=[1,0,2]+t[1,1,-1]$ et $L_4$ : $[x,y,z]=[5,5,0]+s[-2,-2,2]$.
+\rep{50pt}{$[-2,-2,2]=-2[1,1,-1]$ : parallèles. \ $(5,5,0)$ est-il sur $L_1$ ? $x$ : $t=4$, $y=4\ne5$ : non.\par
+Les droites sont parallèles et distinctes.}
+\end{exemple}
+
+\end{document}

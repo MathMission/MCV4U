@@ -1,0 +1,66 @@
+\documentclass{mmebernatchez}
+\lecon{6.1}\titrelecon{Introduction aux vecteurs}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{Scalaires et vecteurs}
+
+\begin{aretenir}
+Un \textbf{scalaire} est une quantité qui n'a qu'une grandeur (ex. : $5$ kg, $20$ °C, $12$ km).\par
+Un \textbf{vecteur} a une grandeur \emph{et} une orientation (ex. : $40$ km/h [N], une force de $10$ N vers le bas).\par\vspace{3pt}
+Notation : $\vec{u}$ ou $\overrightarrow{AB}$ (de $A$, la queue, vers $B$, la pointe). Sa \textbf{norme} (grandeur) se note $|\vec{u}|$ ou $|\overrightarrow{AB}|$.
+\end{aretenir}
+
+\begin{exemple}[Scalaire ou vecteur ?]
+a) une vitesse de $90$ km/h \quad b) un déplacement de $3$ km [S] \quad c) une masse de $2$ kg \quad d) une accélération de $9{,}8$ m/s² vers le bas
+\rep{40pt}{a) scalaire (pas d'orientation) \quad b) vecteur \quad c) scalaire \quad d) vecteur}
+\end{exemple}
+
+\partie{B}{Orientation}
+
+\begin{aretenir}
+\textbf{Orientation relative} : [N $30°$ E] signifie « on part du nord et on tourne de $30°$ vers l'est ».\par
+\textbf{Relèvement} (vrai) : angle mesuré à partir du nord, dans le sens horaire, avec trois chiffres. [N $30°$ E] $=$ relèvement $030°$.
+\end{aretenir}
+
+\begin{center}
+\begin{tikzpicture}[scale=1.1]
+\draw[->,gray] (-1.6,0)--(1.6,0) node[right,black,font=\small]{E};
+\draw[->,gray] (0,-1.6)--(0,1.6) node[above,black,font=\small]{N};
+\node[font=\small] at (-1.8,0) {O};\node[font=\small] at (0,-1.8) {S};
+\draw[->,very thick,bleu] (0,0)--(60:1.5) node[above right,font=\small]{[N $30°$ E]};
+\draw (0,0.6) arc (90:60:0.6);\node[font=\scriptsize] at (75:0.85) {$30°$};
+\draw[->,very thick,bleu] (0,0)--(-120:1.5) node[below left,font=\small]{[S $30°$ O]};
+\end{tikzpicture}
+\end{center}
+
+\begin{exemple}[Convertir]
+a) Écris [S $20°$ E] sous forme de relèvement. \qquad b) Écris le relèvement $290°$ sous forme relative.
+\rep{50pt}{a) Le sud est à $180°$ ; on revient de $20°$ vers l'est : relèvement $160°$\par
+b) $290°=270°+20°$ : [O $20°$ N]}
+\end{exemple}
+
+\partie{C}{Vecteurs égaux et opposés}
+
+\begin{aretenir}
+Deux vecteurs sont \textbf{égaux} s'ils ont la même norme et la même orientation (peu importe leur position).\par
+Le vecteur \textbf{opposé} de $\vec{u}$, noté $-\vec{u}$, a la même norme mais l'orientation contraire. \ $\overrightarrow{BA}=-\overrightarrow{AB}$
+\end{aretenir}
+
+\begin{exemple}[Parallélogramme]
+$ABCD$ est un parallélogramme dont les diagonales se coupent en $E$.\par
+\begin{minipage}{0.4\linewidth}
+\begin{tikzpicture}[scale=0.9]
+\coordinate (A) at (0,0);\coordinate (B) at (4,0);\coordinate (C) at (5,2.2);\coordinate (D) at (1,2.2);\coordinate (E) at (2.5,1.1);
+\draw[thick] (A)--(B)--(C)--(D)--cycle;\draw[gray] (A)--(C) (B)--(D);
+\node[below left] at (A){$A$};\node[below right] at (B){$B$};\node[above right] at (C){$C$};\node[above left] at (D){$D$};\node[below=2pt] at (E){$E$};
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}{0.55\linewidth}
+Nomme un vecteur :\par
+a) égal à $\overrightarrow{AB}$ \quad b) égal à $\overrightarrow{AE}$\par
+c) opposé à $\overrightarrow{BC}$ \quad d) égal à $\overrightarrow{EB}$
+\end{minipage}
+\rep{40pt}{a) $\overrightarrow{DC}$ \qquad b) $\overrightarrow{EC}$ \qquad c) $\overrightarrow{CB}$ ou $\overrightarrow{DA}$ \qquad d) $\overrightarrow{DE}$}
+\end{exemple}
+
+\end{document}

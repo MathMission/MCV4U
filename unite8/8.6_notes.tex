@@ -1,0 +1,38 @@
+\documentclass{mmebernatchez}
+\lecon{8.6}\titrelecon{Intersection d'une droite et d'un plan}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{La méthode}
+
+\begin{aretenir}
+Remplace $x$, $y$ et $z$ des équations paramétriques de la droite dans l'équation cartésienne du plan, puis résous pour $t$.\par\vspace{2pt}
+\begin{tabular}{@{}ll@{}}
+Une solution unique pour $t$ & la droite coupe le plan en \textbf{un point}\\
+$0=0$ (toujours vrai) & la droite est \textbf{dans le plan}\\
+$0=k$, $k\ne0$ (impossible) & la droite est \textbf{parallèle} au plan (aucun point)\\
+\end{tabular}\par\vspace{2pt}
+Raccourci : si $\vec m\cdot\vec n=0$, la droite est parallèle au plan ou dans le plan.
+\end{aretenir}
+
+\begin{exemple}[Un point]
+Détermine l'intersection de la droite $[x,y,z]=[1,2,-1]+t[2,-1,3]$ et du plan $x+y+z=6$.
+\rep{50pt}{$(1+2t)+(2-t)+(-1+3t)=6\Rightarrow2+4t=6\Rightarrow t=1$ \qquad Point : $(3,1,2)$}
+\end{exemple}
+
+\begin{exemple}[Aucun point ou une infinité]
+Même droite, avec les plans a) $2x+y-z=10$ \quad b) $2x+y-z=5$.
+\rep{70pt}{$2(1+2t)+(2-t)-(-1+3t)=5+0t$\par
+a) $5=10$ : impossible, la droite est parallèle au plan \qquad b) $5=5$ : la droite est dans le plan\par
+(Vérification : $\vec m\cdot\vec n=[2,-1,3]\cdot[2,1,-1]=0$.)}
+\end{exemple}
+
+\partie{B}{Application : point le plus proche}
+
+\begin{exemple}[Projection d'un point sur un plan]
+Détermine le point du plan $x-2y+2z=15$ le plus proche de $P(2,1,3)$, puis la distance entre $P$ et le plan.
+\rep{90pt}{La droite par $P$ perpendiculaire au plan a pour vecteur directeur $\vec n=[1,-2,2]$ : \ $x=2+t$, $y=1-2t$, $z=3+2t$\par
+$(2+t)-2(1-2t)+2(3+2t)=15\Rightarrow6+9t=15\Rightarrow t=1$ \qquad Point : $(3,-1,5)$\par
+Distance : $|[1,-2,2]|=3$}
+\end{exemple}
+
+\end{document}
