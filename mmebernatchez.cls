@@ -1,4 +1,4 @@
-% mmebernatchez.cls — Gabarit « Mme Bernatchez » pour Notes de cours et Feuilles de travail
+% mmebernatchez.cls — Gabarit « Mme Bernatchez » pour Notes de cours et Devoirs
 % Compiler avec XeLaTeX.
 %   Version élève       : xelatex fichier.tex
 %   Version enseignante : xelatex "\def\ENSEIGNANT{}\input{fichier}"
