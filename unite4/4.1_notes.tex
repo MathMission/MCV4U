@@ -1,0 +1,50 @@
+\documentclass{mmebernatchez}
+\lecon{4.1}\titrelecon{Croissance, décroissance et points critiques}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{Le signe de la dérivée}
+
+\begin{aretenir}
+Sur un intervalle :\quad si $f'(x)>0$, $f$ est \textbf{croissante} ; \quad si $f'(x)<0$, $f$ est \textbf{décroissante}.\par\vspace{3pt}
+Un \textbf{point critique} est une valeur $c$ du domaine où $f'(c)=0$ ou $f'(c)$ n'existe pas.
+\end{aretenir}
+
+\begin{aretenir}[Test de la dérivée première]
+Au point critique $c$ :\par
+\begin{itemize}[leftmargin=18pt]
+\item $f'$ passe de $+$ à $-$ : \textbf{maximum local} en $c$ ;
+\item $f'$ passe de $-$ à $+$ : \textbf{minimum local} en $c$ ;
+\item $f'$ ne change pas de signe : ni maximum ni minimum.
+\end{itemize}
+\end{aretenir}
+
+\begin{exemple}[Polynôme de degré 3]
+Soit $f(x)=x^3-3x^2-9x+2$. Détermine les intervalles de croissance et de décroissance, puis les extremums locaux.
+\rep{40pt}{$f'(x)=3x^2-6x-9=3(x-3)(x+1)$ \qquad Points critiques : $x=-1$ et $x=3$}
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+$x$ & $x<-1$ & $-1$ & $-1<x<3$ & $3$ & $x>3$\\\hline
+signe de $f'$ & \rouge{$+$} & \rouge{$0$} & \rouge{$-$} & \rouge{$0$} & \rouge{$+$}\\\hline
+$f$ & \rouge{croissante} & \rouge{max} & \rouge{décroissante} & \rouge{min} & \rouge{croissante}\\\hline
+\end{tabular}
+\vspace{4pt}
+\rep{60pt}{Croissante pour $x<-1$ et pour $x>3$ ; décroissante pour $-1<x<3$.\par
+Maximum local : $f(-1)=7$, donc $(-1,7)$. \quad Minimum local : $f(3)=-25$, donc $(3,-25)$.}
+\end{exemple}
+
+\begin{exemple}[Pas de changement de signe]
+Soit $f(x)=x^4-4x^3$. Détermine les extremums locaux.
+\rep{110pt}{$f'(x)=4x^3-12x^2=4x^2(x-3)$ \qquad Points critiques : $x=0$ et $x=3$\par\vspace{4pt}
+Signe de $f'$ : $-$ pour $x<0$, $-$ pour $0<x<3$, $+$ pour $x>3$\par\vspace{4pt}
+En $x=0$ : $f'$ ne change pas de signe, ce n'est pas un extremum (la tangente est horizontale).\par
+En $x=3$ : minimum local $f(3)=-27$, donc $(3,-27)$.}
+\end{exemple}
+
+\begin{exemple}[Dérivée qui n'existe pas]
+Soit $f(x)=x^{\frac23}$. Détermine les points critiques et les extremums locaux.
+\rep{90pt}{$f'(x)=\dfrac23x^{-\frac13}=\dfrac{2}{3\sqrt[3]{x}}$ : n'existe pas en $x=0$, et n'est jamais nulle.\par\vspace{4pt}
+$f'<0$ pour $x<0$ et $f'>0$ pour $x>0$ : minimum local $(0,0)$. Le graphique a une pointe (rebroussement) en ce point.}
+\end{exemple}
+
+\end{document}

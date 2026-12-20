@@ -1,0 +1,63 @@
+\documentclass{mmebernatchez}
+\lecon{4.2}\titrelecon{Concavité et points d'inflexion}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{Concavité}
+
+\begin{aretenir}
+Si $f''(x)>0$ sur un intervalle, la courbe est \textbf{concave vers le haut} ($\cup$) : les pentes augmentent.\par
+Si $f''(x)<0$ sur un intervalle, la courbe est \textbf{concave vers le bas} ($\cap$) : les pentes diminuent.\par\vspace{3pt}
+Un \textbf{point d'inflexion} est un point où la concavité \textbf{change}. Il se trouve là où $f''(x)=0$ ou n'existe pas, \emph{et} où $f''$ change de signe.
+\end{aretenir}
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,width=6.5cm,height=4.6cm,xmin=-0.5,xmax=4.5,ymin=-1,ymax=5,xtick=\empty,ytick=\empty,grid=none]
+\addplot[domain=0.2:4,samples=60]{(x-2)^3/2+2};
+\pointplein{(axis cs:2,2)}
+\node[font=\small,anchor=west] at (axis cs:2.1,1.6) {point d'inflexion};
+\node[font=\small] at (axis cs:0.9,3.6) {concave vers le bas};
+\node[font=\small] at (axis cs:3.2,0.4) {concave vers le haut};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+
+\begin{exemple}[Polynôme de degré 3]
+Soit $f(x)=x^3-6x^2+9x+1$. Détermine les intervalles de concavité et le point d'inflexion.
+\rep{80pt}{$f'(x)=3x^2-12x+9$ \qquad $f''(x)=6x-12=0\ \Rightarrow\ x=2$\par\vspace{4pt}
+$f''<0$ pour $x<2$ : concave vers le bas \qquad $f''>0$ pour $x>2$ : concave vers le haut\par\vspace{4pt}
+Point d'inflexion : $f(2)=3$, donc $(2,3)$.}
+\end{exemple}
+
+\begin{exemple}[Deux points d'inflexion]
+Soit $f(x)=x^4-6x^2$. Détermine les intervalles de concavité et les points d'inflexion.
+\rep{90pt}{$f''(x)=12x^2-12=12(x-1)(x+1)=0\ \Rightarrow\ x=\pm1$\par\vspace{4pt}
+Concave vers le haut pour $x<-1$ et $x>1$ ; concave vers le bas pour $-1<x<1$\par\vspace{4pt}
+Points d'inflexion : $(-1,-5)$ et $(1,-5)$}
+\end{exemple}
+
+\begin{exemple}[Attention]
+Soit $f(x)=x^4$. On a $f''(0)=0$. Le point $(0,0)$ est-il un point d'inflexion ?
+\rep{55pt}{$f''(x)=12x^2\ge0$ : la concavité ne change pas (vers le haut des deux côtés). Ce n'est pas un point d'inflexion. Il ne suffit pas que $f''=0$.}
+\end{exemple}
+
+\partie{B}{Test de la dérivée seconde}
+
+\begin{aretenir}[Test de la dérivée seconde]
+Si $f'(c)=0$ et :\quad $f''(c)>0$ : \textbf{minimum local} ($\cup$) ; \quad $f''(c)<0$ : \textbf{maximum local} ($\cap$) ; \quad $f''(c)=0$ : le test ne permet pas de conclure (utilise le test de la dérivée première).
+\end{aretenir}
+
+\begin{exemple}[Test de la dérivée seconde]
+Utilise le test de la dérivée seconde pour classer les points critiques de $f(x)=x^3-3x$.
+\rep{90pt}{$f'(x)=3x^2-3=0\ \Rightarrow\ x=\pm1$ \qquad $f''(x)=6x$\par\vspace{4pt}
+$f''(1)=6>0$ : minimum local $(1,-2)$ \qquad $f''(-1)=-6<0$ : maximum local $(-1,2)$}
+\end{exemple}
+
+\begin{exemple}[Quand le test ne conclut pas]
+Soit $f(x)=x^4-4x^3$ (vu en 4.1). Classe les points critiques, puis trouve les points d'inflexion.
+\rep{120pt}{$f'(x)=4x^2(x-3)$ : points critiques $x=0$ et $x=3$ \qquad $f''(x)=12x^2-24x=12x(x-2)$\par\vspace{4pt}
+$f''(3)=36>0$ : minimum local $(3,-27)$ \qquad $f''(0)=0$ : pas de conclusion ; avec le test de la dérivée première, ce n'est pas un extremum.\par\vspace{4pt}
+$f''$ change de signe en $x=0$ et en $x=2$ : points d'inflexion $(0,0)$ et $(2,-16)$.}
+\end{exemple}
+
+\end{document}

@@ -1,0 +1,51 @@
+\documentclass{mmebernatchez}
+\lecon{4.4}\titrelecon{Esquisse de polynômes}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{La démarche}
+
+\begin{aretenir}[Méthode]
+\begin{enumerate}[leftmargin=18pt]
+\item Ordonnée à l'origine (et zéros, s'ils sont faciles à trouver).
+\item $f'$ : points critiques, croissance et décroissance, extremums locaux.
+\item $f''$ : concavité et points d'inflexion.
+\item Comportement aux extrémités (degré et signe du coefficient dominant).
+\item Place les points importants, puis trace la courbe. Vérifie avec Desmos.
+\end{enumerate}
+\end{aretenir}
+
+\begin{exemple}[Polynôme de degré 3]
+Esquisse le graphique de $f(x)=x^3-3x^2-9x+5$.
+\rep{140pt}{Ordonnée à l'origine : $(0,5)$\par\vspace{3pt}
+$f'(x)=3(x-3)(x+1)$ : croissante pour $x<-1$ et $x>3$, décroissante pour $-1<x<3$\par
+max local $(-1,10)$ \quad min local $(3,-22)$\par\vspace{3pt}
+$f''(x)=6x-6$ : concave vers le bas pour $x<1$, vers le haut pour $x>1$ ; PI $(1,-6)$\par\vspace{3pt}
+Extrémités : degré 3, coefficient positif : $f\to-\infty$ à gauche et $f\to+\infty$ à droite.}
+\grillegraphe{width=9cm,height=7cm,xmin=-3.5,xmax=5.5,ymin=-25,ymax=15,xtick={-3,...,5},ytick={-20,-15,...,10}}{%
+\addplot[reponse,line width=1.2pt,domain=-2.6:5.2,samples=80]{x^3-3*x^2-9*x+5};
+\pointrep{(axis cs:-1,10)}\pointrep{(axis cs:3,-22)}\pointrep{(axis cs:1,-6)}\pointrep{(axis cs:0,5)}}
+\end{exemple}
+
+\begin{exemple}[Polynôme de degré 4]
+Esquisse le graphique de $f(x)=x^4-4x^3$.
+\rep{130pt}{Ordonnée à l'origine : $(0,0)$ ; zéros : $x^3(x-4)=0\Rightarrow x=0$ et $x=4$\par\vspace{3pt}
+$f'(x)=4x^2(x-3)$ : décroissante pour $x<3$, croissante pour $x>3$ ; min local $(3,-27)$ ; $x=0$ : ni max ni min\par\vspace{3pt}
+$f''(x)=12x(x-2)$ : vers le haut pour $x<0$ et $x>2$, vers le bas pour $0<x<2$ ; PI $(0,0)$ et $(2,-16)$\par\vspace{3pt}
+Extrémités : degré 4, coefficient positif : $f\to+\infty$ des deux côtés.}
+\grillegraphe{width=9cm,height=7cm,xmin=-2,xmax=5,ymin=-30,ymax=20,xtick={-1,...,4},ytick={-25,-20,...,15}}{%
+\addplot[reponse,line width=1.2pt,domain=-1.4:4.6,samples=80]{x^4-4*x^3};
+\pointrep{(axis cs:3,-27)}\pointrep{(axis cs:0,0)}\pointrep{(axis cs:2,-16)}\pointrep{(axis cs:4,0)}}
+\end{exemple}
+
+\begin{exemple}[Fonction paire]
+Esquisse le graphique de $f(x)=-x^4+2x^2$.
+\rep{130pt}{Ordonnée à l'origine : $(0,0)$ ; zéros : $-x^2(x^2-2)=0\Rightarrow x=0$, $x=\pm\sqrt2\approx\pm1{,}41$\par\vspace{3pt}
+$f'(x)=-4x(x^2-1)$ : points critiques $0$, $\pm1$ ; max locaux $(\pm1,1)$ ; min local $(0,0)$\par\vspace{3pt}
+$f''(x)=-12x^2+4=0\Rightarrow x=\pm\frac{1}{\sqrt3}\approx\pm0{,}58$ ; PI $\left(\pm0{,}58\,;\,\tfrac59\right)$\par\vspace{3pt}
+Extrémités : degré 4, coefficient négatif : $f\to-\infty$ des deux côtés.}
+\grillegraphe{width=9cm,height=6.5cm,xmin=-2.2,xmax=2.2,ymin=-2,ymax=1.6,xtick={-2,...,2},ytick={-2,-1.5,...,1.5}}{%
+\addplot[reponse,line width=1.2pt,domain=-1.62:1.62,samples=80]{-x^4+2*x^2};
+\pointrep{(axis cs:-1,1)}\pointrep{(axis cs:1,1)}\pointrep{(axis cs:0,0)}\pointrep{(axis cs:-0.577,0.556)}\pointrep{(axis cs:0.577,0.556)}}
+\end{exemple}
+
+\end{document}

@@ -150,6 +150,9 @@
   xlabel={$x$},ylabel={$y$},ticklabel style={font=\footnotesize},
   every axis plot/.append style={bleu,line width=1.2pt},
   axis line style={-{Stealth[length=5pt]}}, clip=false}}
+% Graphique-réponse : grille vide (élève) ; courbe en rouge (enseignante)
+\newcommand{\grillegraphe}[2]{\begin{center}\begin{tikzpicture}\begin{axis}[mmeb,clip=true,clip mode=individual,#1]\ifenseignant #2\fi\end{axis}\end{tikzpicture}\end{center}}
+\newcommand{\pointrep}[1]{\fill[reponse] #1 circle (2.4pt);}
 \newcommand{\pointplein}[1]{\fill[bleu] #1 circle (2.6pt);}
 \newcommand{\pointvide}[1]{\filldraw[draw=bleu,fill=white,line width=1pt] #1 circle (2.6pt);}
 

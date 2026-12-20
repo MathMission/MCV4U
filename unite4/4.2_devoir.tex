@@ -1,0 +1,44 @@
+\documentclass{mmebernatchez}
+\lecon{4.2}\titrelecon{Concavité et points d'inflexion}\typedoc{Devoir}
+\begin{document}
+
+\begin{question}Détermine les intervalles de concavité et les points d'inflexion.\par
+\makebox[0.5\linewidth][l]{a) $f(x)=x^3-3x^2+2$}\makebox[0.5\linewidth][l]{b) $f(x)=-x^3+6x^2-5$}
+\rep{90pt}{a) $f''=6x-6$ : vers le bas pour $x<1$, vers le haut pour $x>1$ ; PI $(1,0)$\par\vspace{6pt}
+b) $f''=-6x+12$ : vers le haut pour $x<2$, vers le bas pour $x>2$ ; PI $(2,11)$}
+\makebox[0.5\linewidth][l]{c) $f(x)=x^4-24x^2$}\makebox[0.5\linewidth][l]{d) $f(x)=x^4+2x$}
+\rep{90pt}{c) $f''=12x^2-48=12(x-2)(x+2)$ : vers le haut pour $x<-2$ et $x>2$, vers le bas pour $-2<x<2$ ; PI $(-2,-80)$ et $(2,-80)$\par\vspace{6pt}
+d) $f''=12x^2\ge0$ : toujours concave vers le haut ; aucun point d'inflexion}
+\end{question}
+
+\begin{question}Utilise le test de la dérivée seconde pour classer les points critiques.\par
+\makebox[0.5\linewidth][l]{a) $f(x)=x^3-12x+1$}\makebox[0.5\linewidth][l]{b) $f(x)=2x^3-3x^2-12x$}
+\rep{100pt}{a) $f'=3x^2-12\Rightarrow x=\pm2$ ; $f''=6x$ : $f''(-2)<0$ max $(-2,17)$ ; $f''(2)>0$ min $(2,-15)$\par\vspace{6pt}
+b) $f'=6(x-2)(x+1)$ ; $f''=12x-6$ : $f''(-1)=-18$ max $(-1,7)$ ; $f''(2)=18$ min $(2,-20)$}
+\end{question}
+
+\begin{question}Soit $f(x)=x^4-8x^3+18x^2$.\par
+a) Détermine et classe les points critiques.
+\rep{90pt}{$f'(x)=4x^3-24x^2+36x=4x(x-3)^2$ : $x=0$ et $x=3$ \qquad $f''(x)=12x^2-48x+36$\par
+$f''(0)=36>0$ : min local $(0,0)$. \ $f''(3)=0$ : pas de conclusion ; $f'>0$ des deux côtés de $3$, donc ni max ni min.}
+b) Détermine les points d'inflexion.
+\rep{50pt}{$f''(x)=12(x-1)(x-3)$ change de signe en $1$ et en $3$ : PI $(1,11)$ et $(3,27)$}
+\end{question}
+
+\begin{question}Détermine la valeur de $a$ pour que $f(x)=x^3+ax^2+1$ ait un point d'inflexion en $x=2$.
+\rep{45pt}{$f''(x)=6x+2a=0$ en $x=2$ : $12+2a=0\Rightarrow a=-6$}
+\end{question}
+
+\begin{question}La position d'un coureur est $s(t)$. Sur un intervalle, le graphique de $s$ est croissant et concave vers le bas. Que peut-on dire de sa vitesse et de son accélération ?
+\rep{55pt}{$s'>0$ : sa vitesse est positive (il avance). $s''<0$ : son accélération est négative, donc sa vitesse diminue : il avance en ralentissant.}
+\end{question}
+
+\begin{reponses}
+\item a) PI $(1,0)$ \ b) PI $(2,11)$ \ c) PI $(\pm2,-80)$ \ d) concave vers le haut, aucun PI
+\item a) max $(-2,17)$, min $(2,-15)$ \ b) max $(-1,7)$, min $(2,-20)$
+\item a) min $(0,0)$ ; $x=3$ : ni l'un ni l'autre \ b) $(1,11)$ et $(3,27)$
+\item $a=-6$
+\item Il avance en ralentissant.
+\end{reponses}
+
+\end{document}
