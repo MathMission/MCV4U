@@ -1,0 +1,63 @@
+\documentclass{mmebernatchez}
+\lecon{3.3}\titrelecon{Optimisation}\typedoc{Notes de cours}
+\begin{document}
+
+\textbf{Optimiser}, c'est trouver la meilleure valeur possible : l'aire la plus grande, le coût le plus bas, le revenu maximal, etc. On utilise la méthode de la leçon 3.2.
+
+\partie{A}{La démarche}
+
+\begin{aretenir}[Méthode]
+\begin{enumerate}[leftmargin=18pt]
+\item Lis le problème et fais un \textbf{schéma}.
+\item \textbf{Définis tes variables} (par exemple, $x$ : largeur (m)).
+\item Écris la quantité à optimiser.
+\item Utilise la \textbf{contrainte} pour l'écrire avec une seule variable.
+\item Détermine le \textbf{domaine} (les valeurs possibles de la variable).
+\item Dérive et trouve les points critiques.
+\item Compare avec les bornes du domaine.
+\item Réponds à la question par une phrase complète, avec les unités.
+\end{enumerate}
+\end{aretenir}
+
+\begin{exemple}[Enclos le long d'une rivière]
+Un fermier a 200 m de clôture pour fermer un enclos rectangulaire le long d'une rivière. Il n'a pas besoin de clôture du côté de la rivière. Quelles dimensions donnent l'aire maximale ?
+\repgrille{195pt}{$x$ : largeur (m), perpendiculaire à la rivière \qquad $y$ : longueur (m), parallèle à la rivière\par\vspace{3pt}
+Contrainte : $2x+y=200\ \Rightarrow\ y=200-2x$ \qquad Aire : $A(x)=x(200-2x)=200x-2x^2$, \ $0\le x\le100$\par\vspace{3pt}
+$A'(x)=200-4x=0\ \Rightarrow\ x=50$ \qquad $A(0)=0$, \ $A(50)=5000$, \ $A(100)=0$\par\vspace{3pt}
+L'enclos doit mesurer 50 m sur 100 m (100 m le long de la rivière). L'aire maximale est 5000 m².}
+\end{exemple}
+
+\begin{exemple}[Boîte sans couvercle]
+On fabrique une boîte sans couvercle à partir d'un carton carré de 30 cm de côté, en coupant un carré dans chaque coin et en pliant les côtés. Quelle taille de carré donne le volume maximal ?
+\repgrille{180pt}{$x$ : côté du carré coupé (cm) \qquad Base : $(30-2x)$ sur $(30-2x)$ \qquad hauteur : $x$\par\vspace{3pt}
+$V(x)=x(30-2x)^2$, \ $0\le x\le15$\par\vspace{3pt}
+$V'(x)=(30-2x)^2+x\cdot2(30-2x)(-2)=(30-2x)(30-6x)=0\ \Rightarrow\ x=5$ ou $x=15$\par\vspace{3pt}
+$V(0)=0$, \ $V(5)=2000$, \ $V(15)=0$\par\vspace{3pt}
+Il faut couper des carrés de 5 cm. Le volume maximal est 2000 cm³.}
+\end{exemple}
+
+\begin{exemple}[Nombres]
+Le produit de deux nombres positifs est 64. Détermine les nombres dont la somme est minimale.
+\rep{110pt}{$x$ : premier nombre \qquad $y$ : deuxième nombre \qquad $xy=64\Rightarrow y=\dfrac{64}{x}$\par\vspace{3pt}
+$S(x)=x+\dfrac{64}{x}$, \ $x>0$ \qquad $S'(x)=1-\dfrac{64}{x^2}=0\Rightarrow x=8$\par\vspace{3pt}
+$S$ diminue avant $8$ et augmente après : c'est un minimum. Les nombres sont 8 et 8 (somme 16).}
+\end{exemple}
+
+\begin{exemple}[Canette]
+Une canette cylindrique fermée doit contenir 500 cm³. Quelles dimensions minimisent la quantité de métal (l'aire totale) ?
+\repgrille{185pt}{$r$ : rayon (cm) \qquad $h$ : hauteur (cm) \qquad $V=\pi r^2h=500\Rightarrow h=\dfrac{500}{\pi r^2}$\par\vspace{3pt}
+$A(r)=2\pi r^2+2\pi rh=2\pi r^2+\dfrac{1000}{r}$, \ $r>0$\par\vspace{3pt}
+$A'(r)=4\pi r-\dfrac{1000}{r^2}=0\ \Rightarrow\ r^3=\dfrac{250}{\pi}\ \Rightarrow\ r\approx4{,}30$ cm \qquad $h\approx8{,}60$ cm\par\vspace{3pt}
+Le rayon doit être d'environ 4,30 cm et la hauteur d'environ 8,60 cm (la hauteur est égale au diamètre). Aire minimale : environ 348,7 cm².}
+\end{exemple}
+
+\begin{exemple}[Revenu maximal]
+Une salle vend 600 billets à 20 \$ chacun. Pour chaque augmentation de 1 \$ du prix, elle vend 20 billets de moins. Quel prix donne le revenu maximal ?
+\rep{150pt}{$x$ : nombre d'augmentations de 1 \$ \qquad Prix : $20+x$ \qquad Billets : $600-20x$\par\vspace{3pt}
+$R(x)=(20+x)(600-20x)$, \ $0\le x\le30$\par\vspace{3pt}
+$R'(x)=(600-20x)+(20+x)(-20)=200-40x=0\ \Rightarrow\ x=5$\par\vspace{3pt}
+$R(0)=12\,000$, \ $R(5)=12\,500$, \ $R(30)=0$\par\vspace{3pt}
+Le prix doit être de 25 \$ (500 billets). Le revenu maximal est 12 500 \$.}
+\end{exemple}
+
+\end{document}

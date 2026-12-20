@@ -1,0 +1,53 @@
+\documentclass{mmebernatchez}
+\lecon{3.1}\titrelecon{Dérivées d'ordre supérieur, vitesse et accélération}\typedoc{Devoir}
+\begin{document}
+
+\begin{question}Détermine la dérivée seconde de chaque fonction.\par
+\makebox[0.25\linewidth][l]{a) $f(x)=5x^3-2x^2+7x$}\makebox[0.25\linewidth][l]{b) $y=x^{-2}$}\makebox[0.25\linewidth][l]{c) $y=(2x-1)^4$}\makebox[0.25\linewidth][l]{d) $f(x)=\sqrt{x+4}$}
+\rep{90pt}{a) $f'=15x^2-4x+7$ ; \ $f''(x)=30x-4$ \qquad b) $y'=-2x^{-3}$ ; \ $y''=6x^{-4}$\par\vspace{5pt}
+c) $y'=8(2x-1)^3$ ; \ $y''=48(2x-1)^2$ \qquad d) $f'=\dfrac12(x+4)^{-\frac12}$ ; \ $f''(x)=-\dfrac14(x+4)^{-\frac32}$}
+\end{question}
+
+\begin{question}Soit $f(x)=\dfrac{x}{x+1}$. Détermine $f''(x)$, puis $f''(1)$.
+\rep{70pt}{$f'(x)=\dfrac{(x+1)-x}{(x+1)^2}=(x+1)^{-2}$ \qquad $f''(x)=-2(x+1)^{-3}$ \qquad $f''(1)=-\dfrac28=-\dfrac14$}
+\end{question}
+
+\begin{question}Soit $f(x)=x^5-4x^3$. Détermine $f'''(x)$.
+\rep{35pt}{$f'=5x^4-12x^2$ \qquad $f''=20x^3-24x$ \qquad $f'''(x)=60x^2-24$}
+\end{question}
+
+\begin{question}La position d'un objet est $s(t)=t^3-9t^2+24t$, où $s$ : position (m) et $t$ : temps (s), $t\ge0$.\par
+a) Détermine $v(t)$ et $a(t)$, puis $v(1)$ et $a(1)$.
+\rep{40pt}{$v(t)=3t^2-18t+24$ \qquad $a(t)=6t-18$ \qquad $v(1)=9$ m/s \qquad $a(1)=-12$ m/s²}
+b) Quand l'objet est-il au repos ? Quand recule-t-il ?
+\rep{40pt}{$v(t)=3(t-2)(t-4)=0\Rightarrow t=2$ s et $t=4$ s ; \ il recule pour $2<t<4$.}
+c) Quand l'objet accélère-t-il ? Quand ralentit-il ? Utilise un tableau de signes.
+\rep{80pt}{$v$ : $+$ sur $(0\,;\,2)$, $-$ sur $(2\,;\,4)$, $+$ pour $t>4$. \quad $a$ : $-$ pour $t<3$, $+$ pour $t>3$.\par
+Accélère : $2<t<3$ et $t>4$. \quad Ralentit : $0<t<2$ et $3<t<4$.}
+d) Quelle distance totale l'objet parcourt-il pendant les 5 premières secondes ?
+\rep{55pt}{$s(0)=0$, $s(2)=20$, $s(4)=16$, $s(5)=20$ \qquad Distance : $20+4+4=28$ m}
+\end{question}
+
+\begin{question}Une pierre est lancée vers le haut du haut d'une falaise. Sa hauteur est $h(t)=-5t^2+20t+25$, où $h$ : hauteur au-dessus de l'eau (m) et $t$ : temps (s).\par
+a) Détermine $v(t)$ et $a(t)$.
+\rep{25pt}{$v(t)=-10t+20$ \qquad $a(t)=-10$ m/s²}
+b) Quelle est la hauteur maximale de la pierre ?
+\rep{30pt}{$v=0\Rightarrow t=2$ s \qquad $h(2)=45$ m}
+c) À quel instant et à quelle vitesse la pierre touche-t-elle l'eau ?
+\rep{45pt}{$-5t^2+20t+25=0\Rightarrow t^2-4t-5=0\Rightarrow(t-5)(t+1)=0\Rightarrow t=5$ s \qquad $v(5)=-30$ m/s}
+\end{question}
+
+\begin{question}À un certain instant, la vitesse d'une voiture est positive et son accélération est négative. Que fait la voiture ? Explique.
+\rep{50pt}{Elle avance, mais elle ralentit : la vitesse et l'accélération ont des signes contraires (elle freine).}
+\end{question}
+
+\begin{reponses}
+\item a) $30x-4$ \ b) $6x^{-4}$ \ c) $48(2x-1)^2$ \ d) $-\frac14(x+4)^{-\frac32}$
+\item $f''(x)=-\frac{2}{(x+1)^3}$ ; \ $f''(1)=-\frac14$
+\item $60x^2-24$
+\item a) $9$ m/s ; $-12$ m/s² \ b) $t=2$ et $t=4$ ; recule si $2<t<4$ \ c) accélère : $2<t<3$, $t>4$ ; ralentit : $0<t<2$, $3<t<4$ \ d) $28$ m
+\item a) $v=-10t+20$ ; $a=-10$ \ b) $45$ m \ c) $5$ s ; $-30$ m/s
+\item Elle avance en ralentissant.
+\end{reponses}
+
+\end{document}

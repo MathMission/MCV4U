@@ -72,9 +72,10 @@
     \node[anchor=west,draw=indigo,text=indigo,line width=0.8pt,rounded corners=3pt,inner sep=3pt,font=\sffamily\bfseries\footnotesize]
       (tag) at ([xshift=10pt]marque.east) {\@cours};
     \node[anchor=west,text=encre,font=\sffamily\normalsize] at ([xshift=8pt]tag.east) {\@typedoc};
-    \node[anchor=east,draw=\ifenseignant reponse\else sarcelle\fi,text=\ifenseignant reponse\else sarcelle\fi,line width=0.8pt,
-      rounded corners=3pt,inner sep=4pt,font=\sffamily\bfseries\footnotesize]
-      at ([xshift=-0.75in,yshift=-0.45in]current page.north east) {\versionnom};
+    \ifenseignant
+    \node[anchor=east,draw=reponse,text=reponse,line width=0.8pt,rounded corners=3pt,inner sep=4pt,font=\sffamily\bfseries\footnotesize]
+      at ([xshift=-0.75in,yshift=-0.45in]current page.north east) {Version enseignante};
+    \fi
     \draw[sarcelle,line width=1.2pt] ([xshift=0.75in,yshift=-0.8in]current page.north west) -- ([xshift=-0.75in,yshift=-0.8in]current page.north east);
   \end{tikzpicture}}
 
@@ -91,7 +92,7 @@
 
 % ---------- Titre ----------
 \newcommand{\entete}{%
-  {\fontsize{21}{25}\selectfont\titrefont{\color{sarcelle}\@lecon}\quad \@titrelecon}\par
+  {\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000\fontsize{21}{25}\selectfont\titrefont{\color{sarcelle}\@lecon}\quad \@titrelecon\par}
   \vspace{8pt}
   {\normalsize Nom :\ \rule{0.45\linewidth}{0.4pt}\hfill Date :\ \rule{0.25\linewidth}{0.4pt}}\par
   \vspace{6pt}}

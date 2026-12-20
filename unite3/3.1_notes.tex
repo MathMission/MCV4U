@@ -1,0 +1,69 @@
+\documentclass{mmebernatchez}
+\lecon{3.1}\titrelecon{Dérivées d'ordre supérieur, vitesse et accélération}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{Dérivées d'ordre supérieur}
+
+\begin{aretenir}
+La \textbf{dérivée seconde} est la dérivée de la dérivée : \quad $f''(x)$ \quad ou \quad $\dfrac{d^2y}{dx^2}$.\par
+On peut continuer : $f'''(x)$, $f^{(4)}(x)$, \ldots
+\end{aretenir}
+
+\begin{exemple}[Polynôme]
+Soit $f(x)=x^4-3x^3+2x$. Détermine $f'(x)$, $f''(x)$ et $f'''(x)$.
+\rep{55pt}{$f'(x)=4x^3-9x^2+2$ \qquad $f''(x)=12x^2-18x$ \qquad $f'''(x)=24x-18$}
+\end{exemple}
+
+\begin{exemple}[Racine et fonction rationnelle]
+a) Détermine $\dfrac{d^2y}{dx^2}$ si $y=\sqrt{x}$.
+\rep{50pt}{$y=x^{\frac12}$ \qquad $\dfrac{dy}{dx}=\dfrac12x^{-\frac12}$ \qquad $\dfrac{d^2y}{dx^2}=-\dfrac14x^{-\frac32}=-\dfrac{1}{4x\sqrt x}$}
+b) Soit $f(x)=\dfrac{1}{x+1}$. Détermine $f''(1)$.
+\rep{55pt}{$f(x)=(x+1)^{-1}$ \qquad $f'(x)=-(x+1)^{-2}$ \qquad $f''(x)=2(x+1)^{-3}$ \qquad $f''(1)=\dfrac{2}{8}=\dfrac14$}
+\end{exemple}
+
+\partie{B}{Position, vitesse et accélération}
+
+\begin{aretenir}
+Soit $s(t)$ : position (m) d'un objet sur une droite et $t$ : temps (s).\par\vspace{2pt}
+\textbf{Vitesse} : $v(t)=s'(t)$ (m/s) \qquad \textbf{Accélération} : $a(t)=v'(t)=s''(t)$ (m/s²)\par\vspace{3pt}
+\begin{itemize}[leftmargin=18pt]
+\item $v>0$ : l'objet avance (sens positif) ; \ $v<0$ : il recule ; \ $v=0$ : il est au repos.
+\item L'objet change de direction lorsque $v$ change de signe.
+\item L'objet \textbf{accélère} (sa vitesse augmente en valeur absolue) si $v$ et $a$ ont le \textbf{même signe} ; il \textbf{ralentit} si $v$ et $a$ ont des signes \textbf{contraires}.
+\end{itemize}
+\end{aretenir}
+
+\begin{exemple}[Mouvement d'une particule]
+La position d'une particule est $s(t)=t^3-6t^2+9t$, où $s$ : position (m) et $t$ : temps (s), $t\ge0$.\par
+a) Détermine $v(t)$ et $a(t)$, puis $v(2)$ et $a(2)$.
+\rep{45pt}{$v(t)=3t^2-12t+9$ \qquad $a(t)=6t-12$ \qquad $v(2)=-3$ m/s \qquad $a(2)=0$ m/s²}
+b) Quand la particule est-elle au repos ? Quand recule-t-elle ?
+\rep{45pt}{$v(t)=3(t-1)(t-3)=0\Rightarrow t=1$ s et $t=3$ s. \quad $v<0$ pour $1<t<3$ : elle recule.}
+c) Complète le tableau de signes, puis indique quand la particule accélère et quand elle ralentit.\par\vspace{3pt}
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+$t$ & $0<t<1$ & $1<t<2$ & $2<t<3$ & $t>3$\\\hline
+signe de $v$ & \rouge{$+$} & \rouge{$-$} & \rouge{$-$} & \rouge{$+$}\\\hline
+signe de $a$ & \rouge{$-$} & \rouge{$-$} & \rouge{$+$} & \rouge{$+$}\\\hline
+mouvement & \rouge{ralentit} & \rouge{accélère} & \rouge{ralentit} & \rouge{accélère}\\\hline
+\end{tabular}
+\vspace{4pt}
+\rep{25pt}{Elle accélère pour $1<t<2$ et $t>3$ ; elle ralentit pour $0<t<1$ et $2<t<3$.}
+d) Quelle distance totale la particule parcourt-elle pendant les 4 premières secondes ?
+\rep{70pt}{$s(0)=0$, \ $s(1)=4$, \ $s(3)=0$, \ $s(4)=4$\par
+Distance : $|4-0|+|0-4|+|4-0|=4+4+4=12$ m \ (on découpe aux changements de direction)}
+\end{exemple}
+
+\begin{exemple}[Balle lancée vers le haut]
+La hauteur d'une balle est $h(t)=-5t^2+30t+2$, où $h$ : hauteur (m) et $t$ : temps (s).\par
+a) Détermine la vitesse et l'accélération.
+\rep{30pt}{$v(t)=-10t+30$ m/s \qquad $a(t)=-10$ m/s² (l'accélération due à la gravité)}
+b) Quelle est la hauteur maximale de la balle ?
+\rep{35pt}{$v(t)=0\Rightarrow t=3$ s \qquad $h(3)=-45+90+2=47$ m}
+c) À quelle vitesse la balle touche-t-elle le sol ?
+\rep{55pt}{$-5t^2+30t+2=0\Rightarrow t=\dfrac{30+\sqrt{940}}{10}\approx6{,}07$ s \qquad $v(6{,}07)\approx-30{,}7$ m/s\par
+Elle touche le sol à environ $30{,}7$ m/s (vers le bas).}
+\end{exemple}
+
+\end{document}

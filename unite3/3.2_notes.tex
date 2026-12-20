@@ -1,0 +1,66 @@
+\documentclass{mmebernatchez}
+\lecon{3.2}\titrelecon{Maximum et minimum sur un intervalle}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{Extremums absolus}
+
+\begin{aretenir}
+Sur un intervalle fermé $[a\,;\,b]$, une fonction continue atteint toujours un \textbf{maximum absolu} (la plus grande valeur) et un \textbf{minimum absolu} (la plus petite valeur).\par\vspace{3pt}
+Ils se trouvent soit aux \textbf{bornes} $a$ et $b$, soit à un \textbf{point critique} : une valeur de $x$ où $f'(x)=0$ ou $f'(x)$ n'existe pas.
+\end{aretenir}
+
+\begin{aretenir}[Méthode]
+\begin{enumerate}[leftmargin=18pt]
+\item Calcule $f'(x)$.
+\item Trouve les points critiques et garde seulement ceux qui sont dans l'intervalle.
+\item Calcule $f$ aux bornes et aux points critiques.
+\item La plus grande valeur est le maximum absolu ; la plus petite est le minimum absolu.
+\end{enumerate}
+\end{aretenir}
+
+\begin{exemple}[Polynôme]
+Détermine le maximum et le minimum absolus de $f(x)=x^3-3x^2+1$ sur $[-1\,;\,4]$.
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,width=6.4cm,height=5.4cm,xmin=-1.5,xmax=4.5,ymin=-4.5,ymax=18,xtick={-1,...,4},ytick={-3,0,5,10,15}]
+\addplot[domain=-1:4,samples=80]{x^3-3*x^2+1};
+\pointplein{(axis cs:-1,-3)}\pointplein{(axis cs:4,17)}
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\rep{120pt}{$f'(x)=3x^2-6x=3x(x-2)=0\ \Rightarrow\ x=0$ ou $x=2$ \ (les deux sont dans l'intervalle)\par\vspace{4pt}
+$f(-1)=-3$ \qquad $f(0)=1$ \qquad $f(2)=-3$ \qquad $f(4)=17$\par\vspace{4pt}
+Maximum absolu : $17$ (en $x=4$). \quad Minimum absolu : $-3$ (en $x=-1$ et en $x=2$).}
+\end{exemple}
+
+\begin{exemple}[Fonction rationnelle]
+Détermine le maximum et le minimum absolus de $f(x)=x+\dfrac{4}{x}$ sur $[1\,;\,5]$.
+\rep{110pt}{$f'(x)=1-\dfrac{4}{x^2}=0\ \Rightarrow\ x^2=4\ \Rightarrow\ x=2$ \ ($x=-2$ n'est pas dans l'intervalle)\par\vspace{4pt}
+$f(1)=5$ \qquad $f(2)=4$ \qquad $f(5)=5{,}8$\par\vspace{4pt}
+Maximum absolu : $5{,}8$ (en $x=5$). \quad Minimum absolu : $4$ (en $x=2$).}
+\end{exemple}
+
+\begin{exemple}[Deux points critiques]
+Détermine le maximum et le minimum absolus de $f(x)=2x^3-9x^2+12x$ sur $[0\,;\,3]$.
+\rep{110pt}{$f'(x)=6x^2-18x+12=6(x-1)(x-2)=0\ \Rightarrow\ x=1$ ou $x=2$\par\vspace{4pt}
+$f(0)=0$ \qquad $f(1)=5$ \qquad $f(2)=4$ \qquad $f(3)=9$\par\vspace{4pt}
+Maximum absolu : $9$ (en $x=3$). \quad Minimum absolu : $0$ (en $x=0$).}
+\end{exemple}
+
+\partie{B}{Applications}
+
+\begin{exemple}[Température]
+La température d'une journée est $T(t)=-0{,}5t^2+4t+10$, où $T$ : température (°C) et $t$ : nombre d'heures après 6 h, $0\le t\le10$. Détermine la température maximale et la température minimale.
+\rep{100pt}{$T'(t)=-t+4=0\ \Rightarrow\ t=4$\par\vspace{4pt}
+$T(0)=10$ \qquad $T(4)=18$ \qquad $T(10)=0$\par\vspace{4pt}
+Maximum : $18$ °C à 10 h ($t=4$). \quad Minimum : $0$ °C à 16 h ($t=10$).}
+\end{exemple}
+
+\begin{exemple}[Coût moyen]
+Le coût moyen de production est $C(x)=x+\dfrac{100}{x}$, où $C$ : coût moyen par article (\$) et $x$ : nombre d'articles (en centaines), $5\le x\le20$. Pour quelle production le coût moyen est-il minimal ?
+\rep{100pt}{$C'(x)=1-\dfrac{100}{x^2}=0\ \Rightarrow\ x=10$\par\vspace{4pt}
+$C(5)=25$ \qquad $C(10)=20$ \qquad $C(20)=25$\par\vspace{4pt}
+Le coût moyen est minimal (20 \$ par article) pour 1000 articles.}
+\end{exemple}
+
+\end{document}

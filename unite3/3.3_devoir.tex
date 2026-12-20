@@ -1,0 +1,59 @@
+\documentclass{mmebernatchez}
+\lecon{3.3}\titrelecon{Optimisation}\typedoc{Devoir}
+\begin{document}
+
+Pour chaque problème, définis tes variables, écris la fonction à optimiser et son domaine, puis réponds par une phrase.
+
+\begin{question}On dispose de 120 m de clôture pour fermer un terrain rectangulaire. Quelles dimensions donnent l'aire maximale ?
+\repgrille{110pt}{$x$ : largeur (m) \quad $y$ : longueur (m) \quad $2x+2y=120\Rightarrow y=60-x$\par
+$A(x)=x(60-x)$, $0\le x\le60$ \quad $A'(x)=60-2x=0\Rightarrow x=30$\par
+Un carré de 30 m sur 30 m ; aire maximale 900 m².}
+\end{question}
+
+\begin{question}On construit un enclos rectangulaire contre un mur avec 80 m de clôture (trois côtés). Quelles dimensions donnent l'aire maximale ?
+\repgrille{110pt}{$x$ : côté perpendiculaire au mur (m) \quad $y=80-2x$ \quad $A(x)=x(80-2x)$, $0\le x\le40$\par
+$A'(x)=80-4x=0\Rightarrow x=20$, $y=40$\par
+20 m sur 40 m (40 m le long du mur) ; aire maximale 800 m².}
+\end{question}
+
+\begin{question}Une boîte sans couvercle est fabriquée à partir d'un carton carré de 24 cm de côté, en coupant un carré dans chaque coin. Quelle taille de carré donne le volume maximal ?
+\repgrille{120pt}{$x$ : côté du carré coupé (cm) \quad $V(x)=x(24-2x)^2$, $0\le x\le12$\par
+$V'(x)=(24-2x)(24-6x)=0\Rightarrow x=4$ ($x=12$ donne $V=0$)\par
+Couper des carrés de 4 cm ; volume maximal $4(16)^2=1024$ cm³.}
+\end{question}
+
+\begin{question}La somme de deux nombres positifs est 30. Détermine les nombres pour lesquels le produit du premier par le carré du deuxième est maximal.
+\repgrille{110pt}{$x$ : premier nombre \quad $y$ : deuxième nombre \quad $x=30-y$ \quad $P(y)=(30-y)y^2$, $0\le y\le30$\par
+$P'(y)=60y-3y^2=3y(20-y)=0\Rightarrow y=20$, $x=10$\par
+Les nombres sont 10 et 20 ; le produit maximal est 4000.}
+\end{question}
+
+\begin{question}Une canette cylindrique fermée doit contenir 1000 cm³. Quelles dimensions minimisent l'aire totale ? Arrondis au centième.
+\repgrille{130pt}{$r$ : rayon (cm) \quad $h$ : hauteur (cm) \quad $h=\dfrac{1000}{\pi r^2}$ \quad $A(r)=2\pi r^2+\dfrac{2000}{r}$, $r>0$\par
+$A'(r)=4\pi r-\dfrac{2000}{r^2}=0\Rightarrow r^3=\dfrac{500}{\pi}\Rightarrow r\approx5{,}42$ cm, $h\approx10{,}84$ cm\par
+Aire minimale : environ 553,58 cm².}
+\end{question}
+
+\begin{question}Un centre sportif compte 300 membres qui paient 40 \$ par mois. Pour chaque baisse de 1 \$ du prix, il gagne 10 membres. Quel prix donne le revenu mensuel maximal ?
+\repgrille{120pt}{$x$ : nombre de baisses de 1 \$ \quad $R(x)=(40-x)(300+10x)$, $0\le x\le40$\par
+$R'(x)=-(300+10x)+10(40-x)=100-20x=0\Rightarrow x=5$\par
+Prix de 35 \$ (350 membres) ; revenu maximal 12 250 \$ par mois.}
+\end{question}
+
+\begin{question}Détermine le point de la courbe $y=\sqrt{x}$ le plus proche du point $(5,0)$.
+\repgrille{120pt}{$(x,\sqrt x)$ : point de la courbe \quad $D^2(x)=(x-5)^2+x$, $x\ge0$ (minimiser $D^2$ revient à minimiser $D$)\par
+$\dfrac{d}{dx}D^2=2(x-5)+1=0\Rightarrow x=4{,}5$\par
+Le point est $\left(4{,}5\,;\sqrt{4{,}5}\right)\approx(4{,}5\,;\,2{,}12)$, à une distance de $\sqrt{4{,}75}\approx2{,}18$.}
+\end{question}
+
+\begin{reponses}
+\item 30 m sur 30 m ; 900 m²
+\item 20 m sur 40 m ; 800 m²
+\item 4 cm ; 1024 cm³
+\item 10 et 20 ; 4000
+\item $r\approx5{,}42$ cm ; $h\approx10{,}84$ cm ; $A\approx553{,}58$ cm²
+\item 35 \$ ; 12 250 \$
+\item $\left(4{,}5\,;\sqrt{4{,}5}\right)\approx(4{,}5\,;\,2{,}12)$
+\end{reponses}
+
+\end{document}
