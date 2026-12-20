@@ -1,8 +1,8 @@
 # MCV4U — Calcul différentiel et vecteurs (Mme Bernatchez)
 
-Sources LaTeX des Notes de cours et Feuilles de travail, avec le gabarit de marque `mmebernatchez.cls`.
+Sources LaTeX des Notes de cours et Devoirs, avec le gabarit de marque `mmebernatchez.cls`.
 
-- `uniteN/X.Y_notes.tex` → Notes de cours ; `uniteN/X.Y_devoir.tex` → Feuille de travail
+- `uniteN/X.Y_notes.tex` → Notes de cours ; `uniteN/X.Y_devoir.tex` → Devoir
 - `./build.sh unite1` compile chaque fichier en **version élève** et **version enseignante** (réponses en rouge) dans `pdf/unite1/`
 - Compilation : XeLaTeX (polices Atkinson Hyperlegible, Space Grotesk, Fira Math dans `fonts/`)
 
