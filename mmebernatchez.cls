@@ -83,7 +83,8 @@
 \fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
 \fancyhead[C]{\bande}
-\fancyfoot[C]{\fontsize{10}{12}\selectfont\color{encre!70}mmebernatchez.ca \enspace·\enspace \@cours \enspace·\enspace \@lecon\ \@titrelecon \enspace·\enspace page \thepage\ de \pageref*{LastPage}}
+\newcommand{\credit}[1]{\def\@credit{#1}}\credit{}
+\fancyfoot[C]{\fontsize{10}{12}\selectfont\color{encre!70}mmebernatchez.ca \enspace·\enspace \@cours \enspace·\enspace \@lecon\ \@titrelecon \enspace·\enspace page \thepage\ de \pageref*{LastPage}\ifx\@credit\@empty\else\\[1pt]{\fontsize{8.5}{10}\selectfont Adapté des ressources de \@credit}\fi}
 \fancypagestyle{plain}{}
 
 \setlength{\parindent}{0pt}
