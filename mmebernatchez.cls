@@ -133,6 +133,15 @@
 % Une question et son espace de réponse restent sur la même page
 \newenvironment{question}{\par\vspace{8pt}\noindent\begin{minipage}{\linewidth}\setlength{\parskip}{5pt}\q}{\end{minipage}\par}
 
+% Boîte « Réponses » (réponses finales seulement) à la fin d'une feuille de travail
+\newtcolorbox{boitereponses}{enhanced,breakable,colback=white,colframe=sarcelle,boxrule=0.8pt,arc=2pt,
+  left=8pt,right=8pt,top=12pt,bottom=6pt,before={\par\vspace{14pt}},after={\par},
+  overlay unbroken and first={\node[anchor=west,fill=sarcelle,text=white,font=\sffamily\bfseries\small,inner sep=3pt,
+     rounded corners=1pt] at ([xshift=10pt]frame.north west) {Réponses};}}
+\newenvironment{reponses}{\begin{boitereponses}\small\setlength{\columnsep}{18pt}\begin{multicols}{2}\raggedright
+  \begin{enumerate}[label={\sffamily\bfseries\color{sarcelle}\arabic*.},leftmargin=18pt,itemsep=3pt]}
+  {\end{enumerate}\end{multicols}\end{boitereponses}}
+
 % Graphiques quadrillés
 \pgfplotsset{mmeb/.style={axis lines=middle,grid=both,grid style={grille,line width=0.3pt},
   major grid style={grille!80!black,line width=0.4pt},
