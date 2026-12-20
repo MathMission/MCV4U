@@ -1,0 +1,86 @@
+\documentclass{mmebernatchez}
+\lecon{Unité 7}\titrelecon{Révision — Vecteurs algébriques}\typedoc{Révision}
+\begin{document}
+
+\partie{A}{Vecteurs dans $\mathbb R^2$ et $\mathbb R^3$ (7.1 et 7.2)}
+
+\begin{question}a) Soit $\vec u=[3,-4]$. Détermine $|\vec u|$ et le vecteur unitaire de même sens que $\vec u$.\par
+b) Soit $A(2,-1)$ et $B(-1,3)$. Détermine $\overrightarrow{AB}$ et $|\overrightarrow{AB}|$.
+\rep{50pt}{a) $|\vec u|=5$ ; \ $\left[\tfrac35,-\tfrac45\right]$ \qquad b) $\overrightarrow{AB}=[-3,4]$, \ $|\overrightarrow{AB}|=5$}
+\end{question}
+
+\begin{question}Soit $\vec a=[2,-1,3]$ et $\vec b=[-1,4,2]$. Détermine :\par
+\makebox[0.33\linewidth][l]{a) $2\vec a-3\vec b$}\makebox[0.33\linewidth][l]{b) $|\vec a|$}\makebox[0.33\linewidth][l]{c) $\vec a\cdot\vec b$. Que conclus-tu ?}
+\rep{50pt}{a) $[4+3,\,-2-12,\,6-6]=[7,-14,0]$ \qquad b) $\sqrt{4+1+9}=\sqrt{14}$ \qquad c) $-2-4+6=0$ : $\vec a\perp\vec b$}
+\end{question}
+
+\partie{B}{Produit scalaire (7.3 et 7.4)}
+
+\begin{question}On a $|\vec a|=4$, $|\vec b|=6$, et l'angle entre $\vec a$ et $\vec b$ est de $120°$. Détermine :\par
+\makebox[0.5\linewidth][l]{a) $\vec a\cdot\vec b$}\makebox[0.5\linewidth][l]{b) $(\vec a+\vec b)\cdot(\vec a-\vec b)$}
+\rep{45pt}{a) $4(6)\cos120°=-12$ \qquad b) $|\vec a|^2-|\vec b|^2=16-36=-20$}
+\end{question}
+
+\begin{question}Détermine l'angle entre $\vec u=[1,2,2]$ et $\vec v=[2,-1,2]$. Arrondis au dixième.
+\rep{45pt}{$\vec u\cdot\vec v=2-2+4=4$ ; \ $|\vec u|=|\vec v|=3$ ; \ $\cos\theta=\dfrac49$, \ $\theta\approx63{,}6°$}
+\end{question}
+
+\begin{question}Détermine $k$ pour que $[k,2,-1]$ et $[3,k,4]$ soient perpendiculaires.
+\rep{40pt}{$3k+2k-4=0$, donc $k=\dfrac45$}
+\end{question}
+
+\begin{question}Détermine les angles directeurs de $\vec v=[2,-2,1]$. Arrondis au dixième.
+\rep{50pt}{$|\vec v|=3$ ; \ $\cos\alpha=\frac23$, $\alpha\approx48{,}2°$ ; \ $\cos\beta=-\frac23$, $\beta\approx131{,}8°$ ; \ $\cos\gamma=\frac13$, $\gamma\approx70{,}5°$}
+\end{question}
+
+\partie{C}{Projections et travail (7.5 et 7.6)}
+
+\begin{question}Soit $\vec a=[2,3,-1]$ et $\vec b=[1,1,1]$. Détermine la projection scalaire et la projection vectorielle de $\vec a$ sur $\vec b$.
+\rep{60pt}{$\vec a\cdot\vec b=4$, \ $|\vec b|=\sqrt3$\par
+Projection scalaire : $\dfrac{4}{\sqrt3}\approx2{,}31$ \qquad Projection vectorielle : $\dfrac{4}{3}[1,1,1]=\left[\tfrac43,\tfrac43,\tfrac43\right]$}
+\end{question}
+
+\begin{question}a) Une force $\vec F=[10,5]$ (en N) déplace un objet du point $A(1,2)$ au point $B(7,10)$ (en m). Calcule le travail.\par
+b) On tire un traîneau sur $20$ m avec une force de $50$ N qui forme un angle de $30°$ avec le sol. Calcule le travail. Arrondis à l'unité.
+\rep{55pt}{a) $\vec d=[6,8]$ : \ $W=\vec F\cdot\vec d=60+40=100$ J \qquad b) $W=50(20)\cos30°\approx866$ J}
+\end{question}
+
+\partie{D}{Produit vectoriel et applications (7.7 et 7.8)}
+
+\begin{question}Soit $\vec a=[1,2,3]$ et $\vec b=[2,-1,1]$.\par
+a) Détermine $\vec a\times\vec b$ et vérifie qu'il est perpendiculaire à $\vec a$.\par
+b) Détermine l'aire du parallélogramme formé par $\vec a$ et $\vec b$.
+\rep{70pt}{a) $[2(1)-3(-1),\ 3(2)-1(1),\ 1(-1)-2(2)]=[5,5,-5]$ ; \ $[5,5,-5]\cdot[1,2,3]=5+10-15=0$ \checkmark\par
+b) $|[5,5,-5]|=\sqrt{75}=5\sqrt3\approx8{,}66$ unités carrées}
+\end{question}
+
+\begin{question}Détermine l'aire du triangle de sommets $P(1,0,2)$, $Q(2,2,5)$ et $R(3,-1,3)$.
+\rep{50pt}{$\overrightarrow{PQ}=[1,2,3]$, \ $\overrightarrow{PR}=[2,-1,1]$ : \ $\overrightarrow{PQ}\times\overrightarrow{PR}=[5,5,-5]$\par
+Aire $=\tfrac12(5\sqrt3)=\dfrac{5\sqrt3}{2}\approx4{,}33$ unités carrées}
+\end{question}
+
+\begin{question}On applique une force de $40$ N au bout d'une clé de $0{,}25$ m. L'angle entre la clé et la force est de $60°$. Calcule le moment de force. Arrondis au centième.
+\rep{40pt}{$|\vec\tau|=|\vec r|\,|\vec F|\sin\theta=0{,}25(40)\sin60°=5\sqrt3\approx8{,}66$ N·m}
+\end{question}
+
+\begin{question}Détermine un vecteur unitaire perpendiculaire à la fois à $[1,0,1]$ et à $[0,1,1]$.
+\rep{50pt}{$[1,0,1]\times[0,1,1]=[0-1,\ 0-1,\ 1-0]=[-1,-1,1]$, de norme $\sqrt3$\par
+Vecteur unitaire : $\dfrac{1}{\sqrt3}[-1,-1,1]$ \ (ou son opposé)}
+\end{question}
+
+\begin{reponses}
+\item a) $5$ ; $\left[\frac35,-\frac45\right]$ \ b) $[-3,4]$ ; $5$
+\item a) $[7,-14,0]$ \ b) $\sqrt{14}$ \ c) $0$ : perpendiculaires
+\item a) $-12$ \ b) $-20$
+\item $\approx63{,}6°$
+\item $k=\frac45$
+\item $\alpha\approx48{,}2°$, $\beta\approx131{,}8°$, $\gamma\approx70{,}5°$
+\item $\frac{4}{\sqrt3}\approx2{,}31$ ; $\left[\frac43,\frac43,\frac43\right]$
+\item a) $100$ J \ b) $\approx866$ J
+\item a) $[5,5,-5]$ \ b) $5\sqrt3\approx8{,}66$
+\item $\frac{5\sqrt3}{2}\approx4{,}33$
+\item $5\sqrt3\approx8{,}66$ N·m
+\item $\frac{1}{\sqrt3}[-1,-1,1]$
+\end{reponses}
+
+\end{document}

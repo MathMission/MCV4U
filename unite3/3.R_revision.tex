@@ -1,0 +1,73 @@
+\documentclass{mmebernatchez}
+\lecon{Unité 3}\titrelecon{Révision — Applications des dérivées}\typedoc{Révision}
+\begin{document}
+
+\partie{A}{Dérivées d'ordre supérieur, vitesse et accélération (3.1)}
+
+\begin{question}Détermine la dérivée demandée.\par
+\makebox[0.5\linewidth][l]{a) $f''(x)$ et $f'''(x)$ si $f(x)=x^4-2x^3+5x$}\makebox[0.5\linewidth][l]{b) $g''(x)$ si $g(x)=\sqrt x$}
+\rep{65pt}{a) $f'=4x^3-6x^2+5$, \ $f''=12x^2-12x$, \ $f'''=24x-12$\par
+b) $g'=\tfrac12x^{-1/2}$, \ $g''=-\tfrac14x^{-3/2}=-\dfrac{1}{4\sqrt{x^3}}$}
+\end{question}
+
+\begin{question}Une particule se déplace sur une droite. Sa position est $s(t)=t^3-9t^2+24t$ (en mètres), où $t\ge0$ est en secondes.\par
+a) Détermine $v(t)$ et $a(t)$. \quad b) Quand la particule est-elle au repos ?\par
+c) Quand se déplace-t-elle dans le sens négatif ? \quad d) À $t=1$, accélère-t-elle ou ralentit-elle ?\par
+e) Détermine la distance totale parcourue pendant les $5$ premières secondes.
+\rep{140pt}{a) $v(t)=3t^2-18t+24$, \ $a(t)=6t-18$\par
+b) $v=3(t-2)(t-4)=0$ : \ $t=2$ s et $t=4$ s\par
+c) $v<0$ pour $2<t<4$\par
+d) $v(1)=9>0$ et $a(1)=-12<0$ : signes contraires, elle \textbf{ralentit}.\par
+e) $s(0)=0$, $s(2)=20$, $s(4)=16$, $s(5)=20$ : \ $20+4+4=28$ m}
+\end{question}
+
+\partie{B}{Maximum et minimum sur un intervalle (3.2)}
+
+\begin{question}Détermine le maximum et le minimum absolus de $f(x)=x^3-3x^2-9x+5$ sur $[-2\,;4]$.
+\rep{90pt}{$f'(x)=3(x-3)(x+1)=0$ : $x=-1$ ou $x=3$ (les deux dans l'intervalle).\par
+$f(-2)=3$, \ $f(-1)=10$, \ $f(3)=-22$, \ $f(4)=-15$\par
+Maximum absolu $10$ en $x=-1$ ; minimum absolu $-22$ en $x=3$.}
+\end{question}
+
+\begin{question}Détermine le maximum et le minimum absolus de $f(x)=x+\dfrac4x$ sur $[1\,;4]$.
+\rep{75pt}{$f'(x)=1-\dfrac{4}{x^2}=0$ : $x=2$ ($x=-2$ est hors de l'intervalle).\par
+$f(1)=5$, \ $f(2)=4$, \ $f(4)=5$ : \ maximum $5$ (en $x=1$ et $x=4$) ; minimum $4$ (en $x=2$)}
+\end{question}
+
+\partie{C}{Optimisation (3.3)}
+
+\begin{question}Un fermier dispose de $600$ m de clôture pour fermer un enclos rectangulaire le long d'une rivière. Il n'y a pas de clôture du côté de la rivière. Quelles dimensions donnent l'aire maximale ? Quelle est cette aire ?
+\rep{95pt}{Soit $x$ la largeur (côtés perpendiculaires à la rivière) : longueur $600-2x$.\par
+$A(x)=x(600-2x)=600x-2x^2$, \ $0<x<300$ ; \ $A'(x)=600-4x=0$ : $x=150$\par
+Dimensions : $150$ m sur $300$ m ; aire maximale $45\,000$ m$^2$.}
+\end{question}
+
+\begin{question}On fabrique une boîte sans couvercle à partir d'un carton carré de $30$ cm de côté, en découpant un carré de côté $x$ à chaque coin. Quelle valeur de $x$ donne le volume maximal ? Quel est ce volume ?
+\rep{100pt}{$V(x)=x(30-2x)^2$, \ $0<x<15$\par
+$V'(x)=(30-2x)^2-4x(30-2x)=(30-2x)(30-6x)=0$ : $x=5$ ($x=15$ donne $V=0$)\par
+$V(5)=5\cdot20^2=2000$ cm$^3$}
+\end{question}
+
+\begin{question}La somme de deux nombres positifs est $20$. Détermine les deux nombres si le produit du premier par le carré du second est maximal.
+\rep{85pt}{$x+y=20$ ; \ $P=xy^2=(20-y)y^2=20y^2-y^3$, \ $0<y<20$\par
+$P'=40y-3y^2=y(40-3y)=0$ : $y=\dfrac{40}{3}$, \ $x=\dfrac{20}{3}$ \quad ($P_{\max}=\dfrac{32\,000}{27}\approx1185$)}
+\end{question}
+
+\begin{question}Une canette cylindrique doit contenir $500$ cm$^3$. Quelles dimensions minimisent la quantité de métal (aire totale) ? Arrondis au centième.
+\rep{100pt}{$\pi r^2h=500$, donc $h=\dfrac{500}{\pi r^2}$. \ $A=2\pi r^2+2\pi rh=2\pi r^2+\dfrac{1000}{r}$\par
+$A'=4\pi r-\dfrac{1000}{r^2}=0$ : \ $r^3=\dfrac{250}{\pi}$, \ $r\approx4{,}30$ cm\par
+$h=\dfrac{500}{\pi r^2}\approx8{,}60$ cm \ (la hauteur égale le diamètre)}
+\end{question}
+
+\begin{reponses}
+\item a) $f''=12x^2-12x$, $f'''=24x-12$ \ b) $-\frac{1}{4\sqrt{x^3}}$
+\item a) $v=3t^2-18t+24$, $a=6t-18$ \ b) $t=2$ et $t=4$ \ c) $2<t<4$ \ d) ralentit \ e) $28$ m
+\item max $10$ ($x=-1$) ; min $-22$ ($x=3$)
+\item max $5$ ($x=1$ et $4$) ; min $4$ ($x=2$)
+\item $150$ m sur $300$ m ; $45\,000$ m$^2$
+\item $x=5$ cm ; $2000$ cm$^3$
+\item $\frac{20}{3}$ et $\frac{40}{3}$
+\item $r\approx4{,}30$ cm, $h\approx8{,}60$ cm
+\end{reponses}
+
+\end{document}

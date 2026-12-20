@@ -1,0 +1,88 @@
+\documentclass{mmebernatchez}
+\lecon{Unité 6}\titrelecon{Révision — Vecteurs géométriques}\typedoc{Révision}
+\begin{document}
+
+\partie{A}{Introduction aux vecteurs (6.1)}
+
+\begin{question}Indique s'il s'agit d'une grandeur \textbf{scalaire} ou \textbf{vectorielle}.\par
+\makebox[0.5\linewidth][l]{a) $50$ km/h}\makebox[0.5\linewidth][l]{b) $50$ km/h [N]}\par
+\makebox[0.5\linewidth][l]{c) une masse de $3$ kg}\makebox[0.5\linewidth][l]{d) une force de $20$ N [vers le bas]}\par
+\makebox[0.5\linewidth][l]{e) un déplacement de $5$ m [N $30°$ E]}\makebox[0.5\linewidth][l]{f) une température de $22$ °C}
+\rep{30pt}{a) scalaire \quad b) vectorielle \quad c) scalaire \quad d) vectorielle \quad e) vectorielle \quad f) scalaire}
+\end{question}
+
+\begin{question}a) Écris [N $40°$ E] et [S $20°$ O] sous forme de relèvement. \quad b) Écris le relèvement $300°$ sous forme relative.
+\rep{40pt}{a) $040°$ et $200°$ \qquad b) [N $60°$ O]}
+\end{question}
+
+\partie{B}{Addition, soustraction et multiplication par un scalaire (6.2 et 6.3)}
+
+\begin{question}Dans le parallélogramme $ABCD$, $\overrightarrow{AB}=\vec u$ et $\overrightarrow{AD}=\vec v$. Le point $M$ est le milieu de $BC$. Exprime en fonction de $\vec u$ et $\vec v$.\par
+\makebox[0.25\linewidth][l]{a) $\overrightarrow{AC}$}\makebox[0.25\linewidth][l]{b) $\overrightarrow{BD}$}\makebox[0.25\linewidth][l]{c) $\overrightarrow{CA}$}\makebox[0.25\linewidth][l]{d) $\overrightarrow{AM}$}
+\rep{45pt}{a) $\vec u+\vec v$ \qquad b) $\vec v-\vec u$ \qquad c) $-\vec u-\vec v$ \qquad d) $\vec u+\tfrac12\vec v$}
+\end{question}
+
+\begin{question}Une personne marche $8$ km [E], puis $6$ km [N]. Détermine son déplacement total (grandeur et direction).
+\rep{60pt}{$|\vec d|=\sqrt{8^2+6^2}=10$ km ; \ $\tan\theta=\frac68$, $\theta\approx36{,}9°$ au nord de l'est\par
+Déplacement : $10$ km [E $36{,}9°$ N], soit [N $53{,}1°$ E]}
+\end{question}
+
+\begin{question}On a $|\vec a|=5$, $|\vec b|=7$, et l'angle entre $\vec a$ et $\vec b$ (placés queue à queue) est de $60°$. Détermine $|\vec a+\vec b|$ et $|\vec a-\vec b|$. Arrondis au centième.
+\rep{85pt}{Pour $\vec a+\vec b$, l'angle du triangle est $120°$ : $|\vec a+\vec b|^2=25+49-2(5)(7)\cos120°=109$, \ $|\vec a+\vec b|\approx10{,}44$\par
+Pour $\vec a-\vec b$, l'angle est $60°$ : $|\vec a-\vec b|^2=25+49-2(5)(7)\cos60°=39$, \ $|\vec a-\vec b|\approx6{,}24$}
+\end{question}
+
+\begin{question}a) Simplifie $3(2\vec u-\vec v)-2(\vec u+4\vec v)$.\par
+b) Si $|\vec v|=4$, écris le vecteur unitaire de même direction et de même sens que $\vec v$.\par
+c) $\vec a$ et $\vec b$ ne sont pas colinéaires. Détermine $k$ pour que $2\vec a-3\vec b$ et $k\vec a+6\vec b$ soient colinéaires.
+\rep{70pt}{a) $6\vec u-3\vec v-2\vec u-8\vec v=4\vec u-11\vec v$ \qquad b) $\dfrac{1}{4}\vec v$\par
+c) $k\vec a+6\vec b=-2(2\vec a-3\vec b)=-4\vec a+6\vec b$, donc $k=-4$}
+\end{question}
+
+\partie{C}{Applications : les forces (6.4)}
+
+\begin{question}Deux forces de $30$ N [E] et de $40$ N [N] agissent sur un objet. Détermine la résultante et l'équilibrante.
+\rep{60pt}{$|\vec R|=\sqrt{30^2+40^2}=50$ N ; \ $\tan\theta=\frac{40}{30}$, $\theta\approx53{,}1°$ : \ $\vec R=50$ N [E $53{,}1°$ N]\par
+Équilibrante : $50$ N [O $53{,}1°$ S]}
+\end{question}
+
+\begin{question}Deux forces de $50$ N et de $80$ N agissent sur un même point. L'angle entre elles est de $120°$. Détermine la grandeur de la résultante et l'angle qu'elle forme avec la force de $80$ N. Arrondis au dixième.
+\rep{85pt}{Dans le triangle des forces, l'angle entre les côtés de $50$ N et $80$ N est $180°-120°=60°$.\par
+$|\vec R|^2=50^2+80^2-2(50)(80)\cos60°=4900$, \ $|\vec R|=70$ N\par
+$\dfrac{\sin\alpha}{50}=\dfrac{\sin60°}{70}$ : \ $\alpha\approx38{,}2°$ par rapport à la force de $80$ N}
+\end{question}
+
+\begin{question}Un objet de poids $100$ N est suspendu à deux cordes. Chaque corde forme un angle de $30°$ avec l'horizontale. Détermine la tension dans chaque corde.
+\rep{55pt}{Par symétrie, les deux tensions sont égales. Composantes verticales : $2T\sin30°=100$, donc $T=100$ N.}
+\end{question}
+
+\partie{D}{Applications : la vitesse vectorielle (6.5)}
+
+\begin{question}Un avion a une vitesse de $400$ km/h [N] par rapport à l'air. Le vent souffle à $80$ km/h [E]. Détermine la vitesse sol de l'avion. Arrondis au dixième.
+\rep{55pt}{$|\vec v|=\sqrt{400^2+80^2}=\sqrt{166\,400}\approx407{,}9$ km/h ; \ $\tan\theta=\frac{80}{400}$, $\theta\approx11{,}3°$\par
+Vitesse sol : $407{,}9$ km/h [N $11{,}3°$ E]}
+\end{question}
+
+\begin{question}Une rivière de $200$ m de largeur a un courant de $2$ m/s. Un bateau avance à $5$ m/s par rapport à l'eau.\par
+a) Le bateau pointe perpendiculairement à la rive. Combien de temps prend la traversée ? À quelle distance en aval arrive-t-il ?\par
+b) Quel cap doit-il prendre pour arriver directement en face ? Combien de temps prend alors la traversée ?
+\rep{100pt}{a) $t=\dfrac{200}{5}=40$ s ; \ dérive $=2\times40=80$ m en aval\par
+b) $\sin\theta=\dfrac25$, \ $\theta\approx23{,}6°$ vers l'amont (par rapport à la perpendiculaire)\par
+Vitesse de traversée $\sqrt{5^2-2^2}=\sqrt{21}\approx4{,}58$ m/s : \ $t=\dfrac{200}{\sqrt{21}}\approx43{,}6$ s}
+\end{question}
+
+\begin{reponses}
+\item scalaires : a, c, f ; vectorielles : b, d, e
+\item a) $040°$ ; $200°$ \ b) [N $60°$ O]
+\item a) $\vec u+\vec v$ \ b) $\vec v-\vec u$ \ c) $-\vec u-\vec v$ \ d) $\vec u+\frac12\vec v$
+\item $10$ km [N $53{,}1°$ E]
+\item $\approx10{,}44$ ; $\approx6{,}24$
+\item a) $4\vec u-11\vec v$ \ b) $\frac14\vec v$ \ c) $k=-4$
+\item $\vec R=50$ N [E $53{,}1°$ N] ; équilibrante $50$ N [O $53{,}1°$ S]
+\item $70$ N ; $\approx38{,}2°$
+\item $100$ N chacune
+\item $\approx407{,}9$ km/h [N $11{,}3°$ E]
+\item a) $40$ s ; $80$ m \ b) $23{,}6°$ vers l'amont ; $\approx43{,}6$ s
+\end{reponses}
+
+\end{document}

@@ -1,0 +1,78 @@
+\documentclass{mmebernatchez}
+\lecon{Unité 1}\titrelecon{Révision — Taux de variation et limites}\typedoc{Révision}
+\begin{document}
+
+\partie{A}{Expressions avec radicaux (1.1)}
+
+\begin{question}Rationalise le dénominateur (a et b) ou le numérateur (c), puis simplifie.\par
+\makebox[0.33\linewidth][l]{a) $\dfrac{6}{\sqrt3}$}\makebox[0.33\linewidth][l]{b) $\dfrac{4}{\sqrt5-1}$}\makebox[0.33\linewidth][l]{c) $\dfrac{\sqrt x-3}{x-9}$}
+\rep{75pt}{a) $\dfrac{6\sqrt3}{3}=2\sqrt3$ \qquad b) $\dfrac{4(\sqrt5+1)}{5-1}=\sqrt5+1$ \qquad c) $\dfrac{(\sqrt x-3)(\sqrt x+3)}{(x-9)(\sqrt x+3)}=\dfrac{1}{\sqrt x+3}$, \ $x\neq9$}
+\end{question}
+
+\partie{B}{Pente de la tangente et taux de variation (1.2 et 1.3)}
+
+\begin{question}Soit $f(x)=x^2-3x$.\par
+a) Détermine le taux de variation moyen de $f$ sur l'intervalle $[1\,;4]$.\par
+b) Utilise $\lim\limits_{h\to0}\dfrac{f(2+h)-f(2)}{h}$ pour déterminer la pente de la tangente en $x=2$.\par
+c) Écris l'équation de cette tangente.
+\rep{110pt}{a) $\dfrac{f(4)-f(1)}{4-1}=\dfrac{4-(-2)}{3}=2$\par
+b) $f(2+h)=h^2+h-2$ et $f(2)=-2$ : \ $\lim\limits_{h\to0}\dfrac{h^2+h}{h}=\lim\limits_{h\to0}(h+1)=1$\par
+c) Point $(2,-2)$, $m=1$ : \ $y=x-4$}
+\end{question}
+
+\begin{question}La hauteur d'une balle, en mètres, est $h(t)=-4{,}9t^2+20t+2$, où $t$ est en secondes.\par
+a) Détermine la vitesse moyenne entre $t=1$ et $t=3$.\par
+b) Détermine la vitesse instantanée à $t=1$ à l'aide d'une limite.
+\rep{95pt}{a) $h(3)=17{,}9$ et $h(1)=17{,}1$ : \ $\dfrac{17{,}9-17{,}1}{2}=0{,}4$ m/s\par
+b) $h(1+k)-h(1)=10{,}2k-4{,}9k^2$ : \ $\lim\limits_{k\to0}(10{,}2-4{,}9k)=10{,}2$ m/s}
+\end{question}
+
+\begin{question}Détermine la pente de la tangente à $f(x)=\sqrt x$ au point où $x=4$.
+\rep{80pt}{$\lim\limits_{h\to0}\dfrac{\sqrt{4+h}-2}{h}=\lim\limits_{h\to0}\dfrac{(4+h)-4}{h(\sqrt{4+h}+2)}=\lim\limits_{h\to0}\dfrac{1}{\sqrt{4+h}+2}=\dfrac14$}
+\end{question}
+
+\partie{C}{Limites et propriétés des limites (1.4 et 1.5)}
+
+\begin{question}Évalue chaque limite.\par
+\makebox[0.33\linewidth][l]{a) $\lim\limits_{x\to3}\dfrac{x^2-9}{x-3}$}\makebox[0.33\linewidth][l]{b) $\lim\limits_{x\to-2}\dfrac{x^2+5x+6}{x^2-4}$}\makebox[0.33\linewidth][l]{c) $\lim\limits_{x\to0}\dfrac{\sqrt{x+9}-3}{x}$}\par\vspace{4pt}
+\makebox[0.33\linewidth][l]{d) $\lim\limits_{x\to1}\dfrac{\frac1x-1}{x-1}$}\makebox[0.33\linewidth][l]{e) $\lim\limits_{x\to2}\dfrac{x^3-8}{x-2}$}\makebox[0.33\linewidth][l]{f) $\lim\limits_{x\to4}\dfrac{x-4}{\sqrt x-2}$}
+\rep{150pt}{a) $\lim\limits_{x\to3}(x+3)=6$ \qquad b) $\lim\limits_{x\to-2}\dfrac{x+3}{x-2}=-\dfrac14$ \qquad c) $\lim\limits_{x\to0}\dfrac{1}{\sqrt{x+9}+3}=\dfrac16$\par\vspace{4pt}
+d) $\lim\limits_{x\to1}\dfrac{1-x}{x(x-1)}=\lim\limits_{x\to1}\dfrac{-1}{x}=-1$ \qquad e) $\lim\limits_{x\to2}(x^2+2x+4)=12$ \qquad f) $\lim\limits_{x\to4}(\sqrt x+2)=4$}
+\end{question}
+
+\begin{question}Soit $f(x)=\begin{cases}x^2+1 & \text{si } x<1\\ 3 & \text{si } x=1\\ 2x & \text{si } x>1\end{cases}$\par
+Détermine \ a) $\lim\limits_{x\to1^-}f(x)$ \quad b) $\lim\limits_{x\to1^+}f(x)$ \quad c) $\lim\limits_{x\to1}f(x)$ \quad d) $f(1)$\par
+e) La fonction est-elle continue en $x=1$ ? Justifie.
+\rep{70pt}{a) $2$ \quad b) $2$ \quad c) $2$ \quad d) $3$\par
+e) Non : la limite existe ($2$) mais elle n'est pas égale à $f(1)=3$.}
+\end{question}
+
+\begin{question}Évalue $\lim\limits_{x\to1}\dfrac{|x-1|}{x-1}$. Justifie à l'aide des limites à gauche et à droite.
+\rep{55pt}{À gauche : $\dfrac{-(x-1)}{x-1}=-1$. \ À droite : $\dfrac{x-1}{x-1}=1$. \ Les deux limites sont différentes : la limite n'existe pas.}
+\end{question}
+
+\partie{D}{Continuité (1.6)}
+
+\begin{question}Détermine la valeur de $k$ pour que la fonction soit continue partout.\par
+$f(x)=\begin{cases}kx+3 & \text{si } x\le 2\\ x^2-k & \text{si } x>2\end{cases}$
+\rep{60pt}{En $x=2$ : $2k+3=4-k$, donc $3k=1$ et $k=\dfrac13$.}
+\end{question}
+
+\begin{question}Soit $g(x)=\dfrac{x-1}{x^2-3x+2}$. Détermine les valeurs de $x$ où $g$ est discontinue et le type de chaque discontinuité.
+\rep{65pt}{$g(x)=\dfrac{x-1}{(x-1)(x-2)}$. \ En $x=1$ : discontinuité \textbf{amovible} (un trou en $\left(1,-1\right)$).\par
+En $x=2$ : discontinuité \textbf{infinie} (asymptote verticale).}
+\end{question}
+
+\begin{reponses}
+\item a) $2\sqrt3$ \ b) $\sqrt5+1$ \ c) $\frac{1}{\sqrt x+3}$
+\item a) $2$ \ b) $1$ \ c) $y=x-4$
+\item a) $0{,}4$ m/s \ b) $10{,}2$ m/s
+\item $\frac14$
+\item a) $6$ \ b) $-\frac14$ \ c) $\frac16$ \ d) $-1$ \ e) $12$ \ f) $4$
+\item a) $2$ \ b) $2$ \ c) $2$ \ d) $3$ \ e) non
+\item n'existe pas ($-1$ à gauche, $1$ à droite)
+\item $k=\frac13$
+\item $x=1$ : amovible (trou) ; $x=2$ : infinie (asymptote)
+\end{reponses}
+
+\end{document}

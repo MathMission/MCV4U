@@ -1,0 +1,81 @@
+\documentclass{mmebernatchez}
+\lecon{Unité 8}\titrelecon{Révision — Droites et plans}\typedoc{Révision}
+\begin{document}
+
+\partie{A}{Droites dans $\mathbb R^2$ et dans l'espace (8.1 et 8.2)}
+
+\begin{question}Une droite passe par $A(2,-1)$ et a pour vecteur directeur $[3,4]$.\par
+a) Écris son équation vectorielle et ses équations paramétriques.\par
+b) Écris son équation cartésienne.\par
+c) Les points $(8,7)$ et $(5,2)$ sont-ils sur la droite ?
+\rep{95pt}{a) $[x,y]=[2,-1]+t[3,4]$ ; \ $x=2+3t$, \ $y=-1+4t$\par
+b) Vecteur normal $[4,-3]$ : $4x-3y+C=0$ ; avec $A$ : $8+3+C=0$, $C=-11$ : \ $4x-3y-11=0$\par
+c) $(8,7)$ : $t=2$ dans les deux équations, oui. \ $(5,2)$ : $x$ donne $t=1$, mais $y=3\neq2$, non.}
+\end{question}
+
+\begin{question}Écris l'équation vectorielle et les équations symétriques de la droite qui passe par $P(1,-2,3)$ et $Q(4,0,-1)$.
+\rep{55pt}{$\overrightarrow{PQ}=[3,2,-4]$ : \ $[x,y,z]=[1,-2,3]+t[3,2,-4]$ \qquad $\dfrac{x-1}{3}=\dfrac{y+2}{2}=\dfrac{z-3}{-4}$}
+\end{question}
+
+\partie{B}{Équations d'un plan (8.3 et 8.4)}
+
+\begin{question}Un plan passe par $A(1,0,2)$, $B(3,1,0)$ et $C(0,2,1)$.\par
+a) Écris son équation vectorielle. \quad b) Écris son équation cartésienne.
+\rep{90pt}{a) $\overrightarrow{AB}=[2,1,-2]$, \ $\overrightarrow{AC}=[-1,2,-1]$ : \ $[x,y,z]=[1,0,2]+s[2,1,-2]+t[-1,2,-1]$\par
+b) $\vec n=\overrightarrow{AB}\times\overrightarrow{AC}=[3,4,5]$ : \ $3x+4y+5z+D=0$ ; avec $A$ : $3+10+D=0$\par
+$3x+4y+5z-13=0$ \ (vérification : $B$ donne $9+4+0=13$, $C$ donne $0+8+5=13$)}
+\end{question}
+
+\begin{question}Écris l'équation cartésienne du plan qui passe par $(1,1,1)$ et dont un vecteur normal est $[2,-1,3]$.
+\rep{40pt}{$2x-y+3z+D=0$ ; \ $2-1+3+D=0$, $D=-4$ : \ $2x-y+3z-4=0$}
+\end{question}
+
+\begin{question}Décris la position relative de chaque paire de plans (parallèles distincts, confondus ou sécants). S'ils sont sécants, sont-ils perpendiculaires ?\par
+a) $x+y-z=1$ et $2x-y+z=3$ \qquad b) $x-2y+3z=1$ et $2x-4y+6z=5$
+\rep{55pt}{a) $[1,1,-1]\cdot[2,-1,1]=2-1-1=0$ : sécants et perpendiculaires\par
+b) $[2,-4,6]=2[1,-2,3]$, mais $5\neq2(1)$ : parallèles distincts}
+\end{question}
+
+\partie{C}{Intersections (8.5 à 8.7)}
+
+\begin{question}Détermine si les droites se coupent. Si oui, donne le point d'intersection.\par
+a) $L_1 : [x,y,z]=[1,2,0]+t[1,-1,2]$ \quad et \quad $L_2 : [x,y,z]=[2,-1,4]+s[0,1,-1]$\par
+b) $L_3 : [x,y,z]=[0,0,2]+u[1,1,0]$ \quad et \quad $L_4 : [x,y,z]=[1,0,0]+v[0,1,1]$
+\rep{105pt}{a) $x$ : $1+t=2$, $t=1$ ; \ $y$ : $2-t=-1+s$, $s=2$ ; \ $z$ : $2t=2$ et $4-s=2$ \checkmark\par
+Point d'intersection : $(2,1,2)$\par
+b) Directions non parallèles. $x$ : $u=1$ ; $y$ : $u=v$, donc $v=1$ ; $z$ : $2=v=1$ \ \textbf{impossible}\par
+Les droites sont gauches (aucun point d'intersection).}
+\end{question}
+
+\begin{question}Détermine l'intersection de la droite et du plan.\par
+a) $[x,y,z]=[1,0,2]+t[2,1,-1]$ \ et \ $x+y+z=6$ \qquad b) $[x,y,z]=[0,1,1]+t[1,1,-2]$ \ et \ $x+y+z=5$
+\rep{80pt}{a) $(1+2t)+t+(2-t)=6$ : $2t=3$, $t=\frac32$ \ : \ point $\left(4,\frac32,\frac12\right)$\par
+b) $t+(1+t)+(1-2t)=5$ : $2=5$, impossible. La droite est parallèle au plan, sans intersection.}
+\end{question}
+
+\begin{question}Détermine la droite d'intersection des plans $x+y+z=6$ et $x-y+2z=5$.
+\rep{80pt}{Direction : $[1,1,1]\times[1,-1,2]=[3,-1,-2]$\par
+Un point commun : avec $z=1$, $x+y=5$ et $x-y=3$, donc $(4,1,1)$\par
+$[x,y,z]=[4,1,1]+t[3,-1,-2]$}
+\end{question}
+
+\begin{question}Résous le système et interprète le résultat géométriquement.\par
+$x+y+z=6$ \qquad $2x-y+z=3$ \qquad $x+2y-z=2$
+\rep{85pt}{(1)+(3) : $2x+3y=8$ \qquad (2)$-$(1) : $x-2y=-3$, donc $x=2y-3$\par
+$2(2y-3)+3y=8$ : $y=2$, \ $x=1$, \ $z=3$\par
+Les trois plans se coupent en un seul point : $(1,2,3)$.}
+\end{question}
+
+\begin{reponses}
+\item a) $[x,y]=[2,-1]+t[3,4]$ \ b) $4x-3y-11=0$ \ c) $(8,7)$ oui ; $(5,2)$ non
+\item $[x,y,z]=[1,-2,3]+t[3,2,-4]$ ; $\frac{x-1}{3}=\frac{y+2}{2}=\frac{z-3}{-4}$
+\item a) $[1,0,2]+s[2,1,-2]+t[-1,2,-1]$ \ b) $3x+4y+5z-13=0$
+\item $2x-y+3z-4=0$
+\item a) sécants, perpendiculaires \ b) parallèles distincts
+\item a) $(2,1,2)$ \ b) droites gauches
+\item a) $\left(4,\frac32,\frac12\right)$ \ b) aucune (parallèle)
+\item $[x,y,z]=[4,1,1]+t[3,-1,-2]$
+\item $(1,2,3)$
+\end{reponses}
+
+\end{document}

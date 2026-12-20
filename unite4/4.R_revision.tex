@@ -1,0 +1,90 @@
+\documentclass{mmebernatchez}
+\lecon{Unité 4}\titrelecon{Révision — Analyse de courbes}\typedoc{Révision}
+\begin{document}
+
+\partie{A}{Croissance, décroissance et points critiques (4.1)}
+
+\begin{question}Soit $f(x)=x^3-6x^2+9x+1$.\par
+a) Détermine les intervalles de croissance et de décroissance.\par
+b) Détermine les coordonnées des extremums locaux.
+\rep{80pt}{a) $f'(x)=3x^2-12x+9=3(x-1)(x-3)$\par
+Croissante sur $(-\infty\,;1)$ et $(3\,;\infty)$ ; décroissante sur $(1\,;3)$\par
+b) Maximum local $(1,5)$ ; minimum local $(3,1)$}
+\end{question}
+
+\begin{question}Soit $f(x)=x^4-4x^3$. Détermine les points critiques et classe chacun (maximum, minimum ou ni l'un ni l'autre).
+\rep{75pt}{$f'(x)=4x^3-12x^2=4x^2(x-3)=0$ : $x=0$ ou $x=3$\par
+$f'<0$ de part et d'autre de $x=0$ : ni max ni min en $(0,0)$.\par
+$f'$ passe de $-$ à $+$ en $x=3$ : minimum local $(3,-27)$}
+\end{question}
+
+\partie{B}{Concavité et points d'inflexion (4.2)}
+
+\begin{question}Pour $f(x)=x^4-4x^3$ (question précédente), détermine les intervalles de concavité et les points d'inflexion.
+\rep{70pt}{$f''(x)=12x^2-24x=12x(x-2)$\par
+Concave vers le haut sur $(-\infty\,;0)$ et $(2\,;\infty)$ ; vers le bas sur $(0\,;2)$\par
+Points d'inflexion : $(0,0)$ et $(2,-16)$}
+\end{question}
+
+\begin{question}Utilise le test de la dérivée seconde pour classer les points critiques de $f(x)=2x^3+3x^2-12x$.
+\rep{75pt}{$f'(x)=6x^2+6x-12=6(x+2)(x-1)$ ; \ $f''(x)=12x+6$\par
+$f''(-2)=-18<0$ : maximum local $(-2,20)$\par
+$f''(1)=18>0$ : minimum local $(1,-7)$}
+\end{question}
+
+\begin{question}Détermine $a$ et $b$ pour que $f(x)=x^3+ax^2+b$ ait un point d'inflexion en $(1,-2)$.
+\rep{60pt}{$f''(x)=6x+2a$ ; \ $f''(1)=6+2a=0$, donc $a=-3$.\par
+$f(1)=1-3+b=-2$, donc $b=0$.}
+\end{question}
+
+\partie{C}{Liens entre $f$, $f'$ et $f''$ (4.3)}
+
+\begin{question}Vrai ou faux ? Justifie avec une raison ou un contre-exemple.\par
+a) Si $f'(c)=0$, alors $f$ a un extremum local en $x=c$.\par
+b) Si $f''(x)>0$ sur un intervalle, la courbe y est concave vers le haut.\par
+c) Si $f$ est croissante sur un intervalle, alors $f'(x)>0$ partout sur cet intervalle.
+\rep{80pt}{a) Faux : $f(x)=x^3$ a $f'(0)=0$ mais aucun extremum en $0$.\par
+b) Vrai : c'est la définition de la concavité vers le haut ($f'$ croît).\par
+c) Faux : $f(x)=x^3$ est croissante, mais $f'(0)=0$.}
+\end{question}
+
+\begin{question}Le graphique ci-dessous est celui de la \textbf{dérivée} $f'$ d'une fonction $f$, avec $f'(x)=(x+1)(x-2)$.\par
+\begin{minipage}[t]{0.45\linewidth}\vspace{0pt}
+\begin{tikzpicture}
+\begin{axis}[mmeb,width=6.8cm,height=6cm,xmin=-3,xmax=4,ymin=-3,ymax=5,xtick={-2,...,3},ytick={-2,...,4},ylabel={$y=f'(x)$}]
+\addplot[domain=-2.4:3.4,samples=60]{(x+1)*(x-2)};
+\end{axis}
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.5\linewidth}\vspace{6pt}
+a) Sur quels intervalles $f$ est-elle croissante ?\par\vspace{6pt}
+b) Pour quelles valeurs de $x$ $f$ a-t-elle un maximum local ? un minimum local ?\par\vspace{6pt}
+c) Sur quels intervalles $f$ est-elle concave vers le haut ? Où est le point d'inflexion ?
+\end{minipage}
+\rep{70pt}{a) $f'>0$ : croissante sur $(-\infty\,;-1)$ et $(2\,;\infty)$\par
+b) Maximum local en $x=-1$ ($f'$ passe de $+$ à $-$) ; minimum local en $x=2$\par
+c) $f'$ croît pour $x>\tfrac12$ : concave vers le haut sur $\left(\tfrac12\,;\infty\right)$, vers le bas sur $\left(-\infty\,;\tfrac12\right)$ ; inflexion en $x=\tfrac12$}
+\end{question}
+
+\partie{D}{Esquisse de polynômes (4.4)}
+
+\begin{question}Esquisse $f(x)=x^3-3x$. Indique les zéros, les extremums locaux et le point d'inflexion.
+\rep{55pt}{Zéros : $0$, $\pm\sqrt3\approx\pm1{,}73$ \quad $f'=3(x-1)(x+1)$ : max $(-1,2)$, min $(1,-2)$\par
+$f''=6x$ : inflexion $(0,0)$ \quad de $-\infty$ à gauche à $+\infty$ à droite}
+\grillegraphe{width=8.5cm,height=6.5cm,xmin=-2.6,xmax=2.6,ymin=-3.5,ymax=3.5,xtick={-2,...,2},ytick={-3,...,3}}{%
+\addplot[reponse,line width=1.2pt,domain=-2.2:2.2,samples=80]{x^3-3*x};
+\pointrep{(axis cs:-1,2)}\pointrep{(axis cs:1,-2)}\pointrep{(axis cs:0,0)}}
+\end{question}
+
+\begin{reponses}
+\item a) croissante sur $(-\infty;1)\cup(3;\infty)$, décroissante sur $(1;3)$ \ b) max $(1,5)$, min $(3,1)$
+\item $x=0$ : ni l'un ni l'autre ; min $(3,-27)$
+\item haut : $(-\infty;0)\cup(2;\infty)$ ; bas : $(0;2)$ ; PI $(0,0)$, $(2,-16)$
+\item max $(-2,20)$ ; min $(1,-7)$
+\item $a=-3$, $b=0$
+\item a) faux \ b) vrai \ c) faux
+\item a) $(-\infty;-1)\cup(2;\infty)$ \ b) max en $-1$, min en $2$ \ c) haut sur $(\frac12;\infty)$ ; PI en $x=\frac12$
+\item max $(-1,2)$, min $(1,-2)$, PI $(0,0)$
+\end{reponses}
+
+\end{document}

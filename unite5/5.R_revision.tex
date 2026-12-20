@@ -1,0 +1,70 @@
+\documentclass{mmebernatchez}
+\lecon{Unité 5}\titrelecon{Révision — Dérivées exponentielles et trigonométriques}\typedoc{Révision}
+\begin{document}
+
+\partie{A}{Fonctions exponentielles (5.1 et 5.2)}
+
+\begin{question}Dérive.\par
+\makebox[0.25\linewidth][l]{a) $y=e^{3x}$}\makebox[0.25\linewidth][l]{b) $y=x^2e^x$}\makebox[0.25\linewidth][l]{c) $y=e^{x^2-1}$}\makebox[0.25\linewidth][l]{d) $y=\dfrac{e^x}{x}$}
+\rep{65pt}{a) $3e^{3x}$ \qquad b) $2xe^x+x^2e^x=xe^x(x+2)$ \qquad c) $2xe^{x^2-1}$ \qquad d) $\dfrac{xe^x-e^x}{x^2}=\dfrac{e^x(x-1)}{x^2}$}
+\end{question}
+
+\begin{question}Dérive.\par
+\makebox[0.33\linewidth][l]{a) $y=5^x$}\makebox[0.33\linewidth][l]{b) $y=2^{3x+1}$}\makebox[0.33\linewidth][l]{c) $y=x\cdot3^x$}
+\rep{50pt}{a) $5^x\ln5$ \qquad b) $3\ln2\cdot2^{3x+1}$ \qquad c) $3^x+x\cdot3^x\ln3=3^x(1+x\ln3)$}
+\end{question}
+
+\begin{question}Détermine l'équation de la tangente à $y=e^{2x}$ au point où $x=0$.
+\rep{45pt}{Point $(0,1)$ ; $y'=2e^{2x}$, donc $m=2$ : \ $y=2x+1$}
+\end{question}
+
+\begin{question}Une population de bactéries est modélisée par $P(t)=500(1{,}04)^t$, où $t$ est en heures. À quel rythme la population augmente-t-elle à $t=10$ ? Arrondis au dixième.
+\rep{55pt}{$P'(t)=500(1{,}04)^t\ln1{,}04$ \quad $P'(10)=500(1{,}04)^{10}\ln1{,}04\approx29{,}0$ bactéries par heure}
+\end{question}
+
+\partie{B}{Optimisation avec des fonctions exponentielles (5.3)}
+
+\begin{question}La concentration d'un médicament dans le sang est $C(t)=10te^{-0{,}5t}$ (en mg/L), où $t$ est le temps en heures. Quand la concentration est-elle maximale ? Quelle est cette concentration ? Arrondis au centième.
+\rep{85pt}{$C'(t)=10e^{-0{,}5t}+10t(-0{,}5)e^{-0{,}5t}=10e^{-0{,}5t}(1-0{,}5t)$\par
+$e^{-0{,}5t}>0$, donc $C'=0$ quand $t=2$. \ ($C'>0$ avant, $C'<0$ après : maximum.)\par
+$C(2)=20e^{-1}\approx7{,}36$ mg/L, après $2$ h}
+\end{question}
+
+\partie{C}{Fonctions trigonométriques (5.4 et 5.5)}
+
+\begin{question}Dérive.\par
+\makebox[0.33\linewidth][l]{a) $y=\sin(3x)$}\makebox[0.33\linewidth][l]{b) $y=\cos^2x$}\makebox[0.33\linewidth][l]{c) $y=x\sin x$}\par\vspace{4pt}
+\makebox[0.33\linewidth][l]{d) $y=\dfrac{\sin x}{1+\cos x}$}\makebox[0.33\linewidth][l]{e) $y=\tan(2x)$}\makebox[0.33\linewidth][l]{f) $y=e^{\sin x}$}
+\rep{110pt}{a) $3\cos(3x)$ \qquad b) $-2\sin x\cos x=-\sin(2x)$ \qquad c) $\sin x+x\cos x$\par\vspace{4pt}
+d) $\dfrac{\cos x(1+\cos x)+\sin^2x}{(1+\cos x)^2}=\dfrac{1+\cos x}{(1+\cos x)^2}=\dfrac{1}{1+\cos x}$\par\vspace{4pt}
+e) $2\sec^2(2x)$ \qquad f) $\cos x\,e^{\sin x}$}
+\end{question}
+
+\begin{question}Détermine l'équation de la tangente à $y=\sin x$ au point où $x=\frac{\pi}{6}$.
+\rep{50pt}{Point $\left(\frac\pi6,\frac12\right)$ ; $m=\cos\frac\pi6=\frac{\sqrt3}{2}$ : \ $y-\dfrac12=\dfrac{\sqrt3}{2}\left(x-\dfrac\pi6\right)$}
+\end{question}
+
+\begin{question}Détermine le maximum et le minimum absolus de $f(x)=x+2\cos x$ sur $[0\,;\pi]$.
+\rep{100pt}{$f'(x)=1-2\sin x=0$ : $\sin x=\frac12$, \ $x=\frac\pi6$ ou $x=\frac{5\pi}{6}$\par
+$f(0)=2$, \ $f\!\left(\frac\pi6\right)=\frac\pi6+\sqrt3\approx2{,}26$, \ $f\!\left(\frac{5\pi}6\right)=\frac{5\pi}6-\sqrt3\approx0{,}89$, \ $f(\pi)=\pi-2\approx1{,}14$\par
+Maximum $\frac\pi6+\sqrt3$ en $x=\frac\pi6$ ; minimum $\frac{5\pi}6-\sqrt3$ en $x=\frac{5\pi}6$}
+\end{question}
+
+\begin{question}Une masse attachée à un ressort oscille. Sa position est $s(t)=5\cos(2t)$ (en cm), où $t$ est en secondes.\par
+a) Détermine $v(t)$ et $a(t)$. \quad b) Quelle est la vitesse maximale ? \quad c) Évalue $v$ et $a$ à $t=\frac{\pi}{4}$.
+\rep{70pt}{a) $v(t)=-10\sin(2t)$, \ $a(t)=-20\cos(2t)$ \quad b) $10$ cm/s \quad c) $v\!\left(\frac\pi4\right)=-10$ cm/s, \ $a\!\left(\frac\pi4\right)=0$ cm/s$^2$}
+\end{question}
+
+\begin{reponses}
+\item a) $3e^{3x}$ \ b) $xe^x(x+2)$ \ c) $2xe^{x^2-1}$ \ d) $\frac{e^x(x-1)}{x^2}$
+\item a) $5^x\ln5$ \ b) $3\ln2\cdot2^{3x+1}$ \ c) $3^x(1+x\ln3)$
+\item $y=2x+1$
+\item environ $29{,}0$ bactéries/h
+\item à $t=2$ h ; $\approx7{,}36$ mg/L
+\item a) $3\cos3x$ \ b) $-\sin2x$ \ c) $\sin x+x\cos x$ \ d) $\frac{1}{1+\cos x}$ \ e) $2\sec^2(2x)$ \ f) $\cos x\,e^{\sin x}$
+\item $y-\frac12=\frac{\sqrt3}{2}\left(x-\frac\pi6\right)$
+\item max $\approx2{,}26$ en $\frac\pi6$ ; min $\approx0{,}89$ en $\frac{5\pi}6$
+\item a) $v=-10\sin2t$, $a=-20\cos2t$ \ b) $10$ cm/s \ c) $-10$ cm/s ; $0$
+\end{reponses}
+
+\end{document}
