@@ -1,0 +1,47 @@
+\documentclass{mmebernatchez}
+\lecon{2.4}\titrelecon{Règle du quotient}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{La règle du quotient}
+
+\begin{aretenir}
+Si $h(x)=\dfrac{f(x)}{g(x)}$, avec $g(x)\ne0$, alors
+\[h'(x)=\frac{f'(x)\,g(x)-f(x)\,g'(x)}{\left[g(x)\right]^2}\]
+Truc : « dérivée du haut fois le bas, moins le haut fois la dérivée du bas, le tout sur le bas au carré ». L'ordre compte à cause du signe moins.
+\end{aretenir}
+
+\begin{exemple}[Règle du quotient]
+Dérive chaque fonction. Simplifie le numérateur.\par
+a) $y=\dfrac{2x+1}{x-3}$
+\rep{70pt}{$y'=\dfrac{2(x-3)-(2x+1)(1)}{(x-3)^2}=\dfrac{2x-6-2x-1}{(x-3)^2}=\dfrac{-7}{(x-3)^2}$}
+b) $y=\dfrac{x^2}{x+1}$
+\rep{70pt}{$y'=\dfrac{2x(x+1)-x^2(1)}{(x+1)^2}=\dfrac{x^2+2x}{(x+1)^2}$}
+c) $f(x)=\dfrac{3x-2}{x^2+1}$
+\rep{80pt}{$f'(x)=\dfrac{3\left(x^2+1\right)-(3x-2)(2x)}{\left(x^2+1\right)^2}=\dfrac{3x^2+3-6x^2+4x}{\left(x^2+1\right)^2}=\dfrac{-3x^2+4x+3}{\left(x^2+1\right)^2}$}
+\end{exemple}
+
+\partie{B}{Applications}
+
+\begin{exemple}[Tangente]
+Détermine l'équation de la tangente à la courbe de $y=\dfrac{x+3}{x-2}$ au point d'abscisse $x=1$.
+\rep{95pt}{Point : $y=\dfrac{4}{-1}=-4$, donc $(1,-4)$.\par\vspace{4pt}
+$y'=\dfrac{(x-2)-(x+3)}{(x-2)^2}=\dfrac{-5}{(x-2)^2}$ \qquad $m=\dfrac{-5}{1}=-5$\par\vspace{4pt}
+$y+4=-5(x-1)\ \Rightarrow\ y=-5x+1$}
+\end{exemple}
+
+\begin{exemple}[Tangente horizontale]
+Détermine les points de la courbe $y=\dfrac{x}{x^2+4}$ où la tangente est horizontale.
+\rep{100pt}{$y'=\dfrac{\left(x^2+4\right)-x(2x)}{\left(x^2+4\right)^2}=\dfrac{4-x^2}{\left(x^2+4\right)^2}$\par\vspace{4pt}
+$y'=0$ lorsque le numérateur est nul : $4-x^2=0\ \Rightarrow\ x=\pm2$\par\vspace{4pt}
+Points : $\left(2,\tfrac14\right)$ et $\left(-2,-\tfrac14\right)$}
+\end{exemple}
+
+\begin{exemple}[Concentration]
+La concentration d'un médicament dans le sang est $C(t)=\dfrac{5t}{t^2+1}$, où $C$ : concentration (mg/L) et $t$ : temps (h).\par
+a) Détermine $C'(t)$.
+\rep{55pt}{$C'(t)=\dfrac{5\left(t^2+1\right)-5t(2t)}{\left(t^2+1\right)^2}=\dfrac{5-5t^2}{\left(t^2+1\right)^2}$}
+b) Calcule $C'(2)$ et interprète.
+\rep{50pt}{$C'(2)=\dfrac{5-20}{25}=-0{,}6$ : après 2 h, la concentration diminue de $0{,}6$ mg/L par heure.}
+\end{exemple}
+
+\end{document}

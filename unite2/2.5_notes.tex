@@ -1,0 +1,65 @@
+\documentclass{mmebernatchez}
+\lecon{2.5}\titrelecon{Dérivation en chaîne}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{Fonctions composées}
+
+\begin{aretenir}
+La \textbf{composée} de $f$ et $g$ est $(f\circ g)(x)=f\big(g(x)\big)$ : on applique d'abord $g$, puis $f$.\par
+$g$ est la fonction \textbf{intérieure} et $f$ est la fonction \textbf{extérieure}.
+\end{aretenir}
+
+\begin{exemple}[Composée]
+Soit $f(x)=x^2$ et $g(x)=3x+1$. Détermine $f\big(g(x)\big)$ et $g\big(f(x)\big)$.
+\rep{45pt}{$f\big(g(x)\big)=(3x+1)^2$ \qquad $g\big(f(x)\big)=3x^2+1$}
+\end{exemple}
+
+\partie{B}{La règle de dérivation en chaîne}
+
+\begin{aretenir}
+Si $h(x)=f\big(g(x)\big)$, alors \quad $h'(x)=f'\big(g(x)\big)\cdot g'(x)$\par\vspace{3pt}
+« Dérivée de l'extérieur (en gardant l'intérieur), fois la dérivée de l'intérieur. »\par\vspace{3pt}
+\textbf{Puissance d'une fonction} : \ $\dfrac{d}{dx}\left[g(x)\right]^n=n\left[g(x)\right]^{n-1}\cdot g'(x)$\par\vspace{3pt}
+\textbf{Notation de Leibniz} : si $y=f(u)$ et $u=g(x)$, alors \ $\dfrac{dy}{dx}=\dfrac{dy}{du}\cdot\dfrac{du}{dx}$
+\end{aretenir}
+
+\begin{exemple}[Première dérivée en chaîne]
+Dérive $h(x)=(3x+1)^2$ de deux façons : en développant, puis avec la règle de dérivation en chaîne.
+\rep{65pt}{En développant : $h(x)=9x^2+6x+1$, \ $h'(x)=18x+6$\par\vspace{4pt}
+En chaîne : $h'(x)=2(3x+1)\cdot3=6(3x+1)=18x+6$ \ (même réponse)}
+\end{exemple}
+
+\begin{exemple}[Puissance d'une fonction]
+Dérive chaque fonction.\par
+\makebox[0.5\linewidth][l]{a) $y=(2x-5)^4$}\makebox[0.5\linewidth][l]{b) $y=\left(x^3-2x\right)^5$}
+\rep{55pt}{\makebox[0.5\linewidth][l]{$y'=4(2x-5)^3\cdot2=8(2x-5)^3$}\makebox[0.5\linewidth][l]{$y'=5\left(x^3-2x\right)^4\left(3x^2-2\right)$}}
+\makebox[0.5\linewidth][l]{c) $y=\sqrt{x^2+9}$}\makebox[0.5\linewidth][l]{d) $y=\dfrac{1}{(3x-1)^2}$}
+\rep{85pt}{c) $y=\left(x^2+9\right)^{\frac12}$ ; \ $y'=\dfrac12\left(x^2+9\right)^{-\frac12}(2x)=\dfrac{x}{\sqrt{x^2+9}}$\par\vspace{5pt}
+d) $y=(3x-1)^{-2}$ ; \ $y'=-2(3x-1)^{-3}\cdot3=\dfrac{-6}{(3x-1)^3}$}
+\end{exemple}
+
+\begin{exemple}[Notation de Leibniz]
+Soit $y=u^3+u$ et $u=2x^2-1$. Détermine $\dfrac{dy}{dx}$ lorsque $x=1$.
+\rep{70pt}{En $x=1$ : $u=1$. \qquad $\dfrac{dy}{du}=3u^2+1=4$ \qquad $\dfrac{du}{dx}=4x=4$\par\vspace{4pt}
+$\dfrac{dy}{dx}=\dfrac{dy}{du}\cdot\dfrac{du}{dx}=4\cdot4=16$}
+\end{exemple}
+
+\partie{C}{Combiner les règles}
+
+\begin{exemple}[Produit et chaîne]
+Dérive $y=x(x-1)^3$. Factorise la réponse.
+\rep{70pt}{$y'=1\cdot(x-1)^3+x\cdot3(x-1)^2=(x-1)^2\left[(x-1)+3x\right]=(x-1)^2(4x-1)$}
+\end{exemple}
+
+\begin{exemple}[Quotient et chaîne]
+Dérive $y=\left(\dfrac{x+1}{x-1}\right)^2$.
+\rep{90pt}{$y'=2\left(\dfrac{x+1}{x-1}\right)\cdot\dfrac{(x-1)-(x+1)}{(x-1)^2}=2\left(\dfrac{x+1}{x-1}\right)\cdot\dfrac{-2}{(x-1)^2}=\dfrac{-4(x+1)}{(x-1)^3}$}
+\end{exemple}
+
+\begin{exemple}[Tangente]
+Détermine l'équation de la tangente à la courbe de $y=\sqrt{2x+1}$ au point d'abscisse $x=4$.
+\rep{75pt}{Point : $(4,3)$ \qquad $y'=\dfrac12(2x+1)^{-\frac12}\cdot2=\dfrac{1}{\sqrt{2x+1}}$, \ $m=\dfrac13$\par\vspace{4pt}
+$y-3=\dfrac13(x-4)\ \Rightarrow\ y=\dfrac13x+\dfrac53$}
+\end{exemple}
+
+\end{document}

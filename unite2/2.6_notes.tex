@@ -1,0 +1,65 @@
+\documentclass{mmebernatchez}
+\lecon{2.6}\titrelecon{Tangente et normale}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{Tangente et normale}
+
+\begin{aretenir}
+Au point $P\big(a,f(a)\big)$ :\par
+\textbf{Tangente} : pente $m_T=f'(a)$.\par
+\textbf{Normale} : droite \textbf{perpendiculaire} à la tangente en $P$, de pente $m_N=-\dfrac{1}{f'(a)}$ \ (si $f'(a)\ne0$).\par
+Si $f'(a)=0$, la tangente est horizontale ($y=f(a)$) et la normale est verticale ($x=a$).
+\end{aretenir}
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,width=6.2cm,height=7cm,xmin=-0.5,xmax=4.5,ymin=-1,ymax=5,xtick=\empty,ytick=\empty,grid=none,scale only axis=false]
+\addplot[domain=0:3.2,samples=50]{0.4*x^2+0.5};
+\addplot[sarcelle,line width=0.9pt,domain=0.3:3.6]{0.8*(x-1)+0.9};
+\addplot[encre,dashed,line width=0.9pt,domain=0:2.4]{-1.25*(x-1)+0.9};
+\pointplein{(axis cs:1,0.9)}
+\node[left,font=\small] at (axis cs:1,1.1) {$P$};
+\node[sarcelle,right,font=\small] at (axis cs:3.6,3.1) {tangente};
+\node[right,font=\small] at (axis cs:0,2.6) {normale};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+
+\begin{exemple}[Tangente et normale]
+Détermine l'équation de la tangente et de la normale à la courbe de $y=x^2-4x+1$ au point d'abscisse $x=3$.
+\rep{110pt}{Point : $y=9-12+1=-2$, donc $(3,-2)$. \qquad $y'=2x-4$, \ $m_T=2$\par\vspace{4pt}
+Tangente : $y+2=2(x-3)\ \Rightarrow\ y=2x-8$\par\vspace{4pt}
+Normale : $m_N=-\dfrac12$ ; \ $y+2=-\dfrac12(x-3)\ \Rightarrow\ y=-\dfrac12x-\dfrac12$}
+\end{exemple}
+
+\begin{exemple}[Avec une racine]
+Détermine l'équation de la tangente et de la normale à la courbe de $f(x)=\sqrt{x+5}$ au point d'abscisse $x=4$.
+\rep{110pt}{Point : $(4,3)$ \qquad $f'(x)=\dfrac{1}{2\sqrt{x+5}}$, \ $m_T=\dfrac16$\par\vspace{4pt}
+Tangente : $y-3=\dfrac16(x-4)\ \Rightarrow\ y=\dfrac16x+\dfrac73$\par\vspace{4pt}
+Normale : $m_N=-6$ ; \ $y-3=-6(x-4)\ \Rightarrow\ y=-6x+27$}
+\end{exemple}
+
+\partie{B}{Problèmes}
+
+\begin{exemple}[Tangente parallèle à une droite]
+Détermine l'équation de chaque tangente à la courbe de $y=x^3-3x+2$ qui est parallèle à la droite $y=9x$.
+\rep{110pt}{$y'=3x^2-3=9\ \Rightarrow\ x^2=4\ \Rightarrow\ x=\pm2$\par\vspace{4pt}
+$x=2$ : point $(2,4)$ ; \ $y-4=9(x-2)\ \Rightarrow\ y=9x-14$\par\vspace{4pt}
+$x=-2$ : point $(-2,0)$ ; \ $y=9(x+2)\ \Rightarrow\ y=9x+18$}
+\end{exemple}
+
+\begin{exemple}[Tangente par un point extérieur]
+Détermine l'équation de chaque tangente à la parabole $y=x^2$ qui passe par le point $(1,-3)$. Ce point n'est pas sur la courbe.
+\rep{140pt}{Tangente au point $(a,a^2)$ : pente $2a$ ; \ $y-a^2=2a(x-a)\ \Rightarrow\ y=2ax-a^2$\par\vspace{4pt}
+Elle passe par $(1,-3)$ : $-3=2a-a^2\ \Rightarrow\ a^2-2a-3=0\ \Rightarrow\ (a-3)(a+1)=0$\par\vspace{4pt}
+$a=3$ : $y=6x-9$ \qquad $a=-1$ : $y=-2x-1$}
+\end{exemple}
+
+\begin{exemple}[La normale recoupe la courbe]
+La normale à la parabole $y=x^2$ au point $(1,1)$ recoupe la parabole en un autre point. Détermine ce point.
+\rep{120pt}{$y'=2x$, $m_T=2$, $m_N=-\dfrac12$ ; \ normale : $y=-\dfrac12x+\dfrac32$\par\vspace{4pt}
+$x^2=-\dfrac12x+\dfrac32\ \Rightarrow\ 2x^2+x-3=0\ \Rightarrow\ (2x+3)(x-1)=0$\par\vspace{4pt}
+$x=-\dfrac32$, \ $y=\dfrac94$ \qquad Le point est $\left(-\dfrac32,\dfrac94\right)$.}
+\end{exemple}
+
+\end{document}

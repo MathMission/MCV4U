@@ -1,0 +1,66 @@
+\documentclass{mmebernatchez}
+\lecon{2.2}\titrelecon{Règle de la puissance}\typedoc{Notes de cours}
+\begin{document}
+
+Dériver à partir des principes de base est long. Les \textbf{règles de dérivation} donnent le même résultat beaucoup plus vite.
+
+\partie{A}{Les règles de base}
+
+\begin{aretenir}
+\renewcommand{\arraystretch}{1.9}
+\begin{tabular}{@{}p{0.42\linewidth}p{0.52\linewidth}@{}}
+\textbf{Constante} : $\dfrac{d}{dx}(c)=0$ & \textbf{Puissance} : $\dfrac{d}{dx}\left(x^n\right)=nx^{n-1}$, \ $n\in\mathbb{R}$\\
+\textbf{Multiple constant} : $\dfrac{d}{dx}\left[c\,f(x)\right]=c\,f'(x)$ & \textbf{Somme et différence} : $\dfrac{d}{dx}\left[f(x)\pm g(x)\right]=f'(x)\pm g'(x)$\\
+\end{tabular}
+\end{aretenir}
+
+\begin{exemple}[Règle de la puissance]
+Dérive chaque fonction.\par
+\makebox[0.2\linewidth][l]{a) $y=7$}\makebox[0.2\linewidth][l]{b) $y=x^5$}\makebox[0.2\linewidth][l]{c) $y=x^{-3}$}\makebox[0.2\linewidth][l]{d) $y=\sqrt{x}$}\makebox[0.2\linewidth][l]{e) $y=\sqrt[3]{x^2}$}
+\rep{75pt}{\makebox[0.2\linewidth][l]{$y'=0$}\makebox[0.2\linewidth][l]{$y'=5x^4$}\makebox[0.2\linewidth][l]{$y'=-3x^{-4}$}\makebox[0.2\linewidth][l]{$x^{\frac12}\to\dfrac12x^{-\frac12}=\dfrac{1}{2\sqrt x}$}\makebox[0.2\linewidth][l]{$x^{\frac23}\to\dfrac23x^{-\frac13}$}}
+\end{exemple}
+
+\begin{exemple}[Polynôme]
+Détermine $f'(x)$ si $f(x)=4x^3-2x^2+5x-9$.
+\rep{40pt}{$f'(x)=12x^2-4x+5$}
+\end{exemple}
+
+\partie{B}{Réécrire avant de dériver}
+
+\begin{aretenir}
+Avant de dériver, écris chaque terme sous la forme $c\,x^n$ : les racines deviennent des exposants fractionnaires, les termes au dénominateur deviennent des exposants négatifs. On peut aussi développer un produit ou simplifier un quotient.
+\end{aretenir}
+
+\begin{exemple}[Réécrire]
+Dérive chaque fonction.\par
+a) $f(x)=\dfrac{3}{x^2}-2\sqrt{x}$
+\rep{60pt}{$f(x)=3x^{-2}-2x^{\frac12}$ \qquad $f'(x)=-6x^{-3}-x^{-\frac12}=-\dfrac{6}{x^3}-\dfrac{1}{\sqrt x}$}
+b) $g(x)=\dfrac{x^3+3x}{x}$, \ $x\ne0$
+\rep{45pt}{$g(x)=x^2+3$ \qquad $g'(x)=2x$}
+c) $h(x)=(2x-1)^2$
+\rep{45pt}{$h(x)=4x^2-4x+1$ \qquad $h'(x)=8x-4$}
+\end{exemple}
+
+\partie{C}{Applications}
+
+\begin{exemple}[Tangente]
+Détermine l'équation de la tangente à la courbe de $y=x^3-2x$ au point d'abscisse $x=1$.
+\rep{70pt}{Point : $y=1-2=-1$, donc $(1,-1)$. \qquad $y'=3x^2-2$, \ $m=3-2=1$\par\vspace{4pt}
+$y+1=1(x-1)\ \Rightarrow\ y=x-2$}
+\end{exemple}
+
+\begin{exemple}[Tangente horizontale]
+Détermine les points de la courbe $y=x^3-3x^2$ où la tangente est horizontale.
+\rep{80pt}{$y'=3x^2-6x=3x(x-2)=0\ \Rightarrow\ x=0$ ou $x=2$\par\vspace{4pt}
+Points : $(0,0)$ et $(2,-4)$}
+\end{exemple}
+
+\begin{exemple}[Vitesse]
+La position d'une particule est $s(t)=t^3-6t^2+9t$, où $s$ : position (m) et $t$ : temps (s), $t\ge0$.\par
+a) Détermine la vitesse $v(t)=s'(t)$.
+\rep{30pt}{$v(t)=3t^2-12t+9$}
+b) À quels instants la particule est-elle au repos ?
+\rep{45pt}{$3t^2-12t+9=3(t-1)(t-3)=0\ \Rightarrow\ t=1$ s et $t=3$ s}
+\end{exemple}
+
+\end{document}

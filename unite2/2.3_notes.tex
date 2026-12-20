@@ -1,0 +1,53 @@
+\documentclass{mmebernatchez}
+\lecon{2.3}\titrelecon{Règle du produit}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{La règle du produit}
+
+\begin{aretenir}
+Si $h(x)=f(x)\,g(x)$, alors
+\[h'(x)=f'(x)\,g(x)+f(x)\,g'(x)\]
+En mots : la dérivée du premier fois le deuxième, plus le premier fois la dérivée du deuxième.\par
+Attention : la dérivée d'un produit \textbf{n'est pas} le produit des dérivées.
+\end{aretenir}
+
+\begin{exemple}[Vérifier la règle]
+Soit $h(x)=\left(x^2+1\right)(3x-2)$.\par
+a) Dérive à l'aide de la règle du produit.
+\rep{70pt}{$h'(x)=2x(3x-2)+\left(x^2+1\right)(3)=6x^2-4x+3x^2+3=9x^2-4x+3$}
+b) Vérifie en développant d'abord $h(x)$.
+\rep{45pt}{$h(x)=3x^3-2x^2+3x-2$ \qquad $h'(x)=9x^2-4x+3$ \ (même réponse)}
+\end{exemple}
+
+\begin{exemple}[Règle du produit]
+Dérive chaque fonction. Simplifie.\par
+a) $y=(2x-5)\left(x^3+x\right)$
+\rep{80pt}{$y'=2\left(x^3+x\right)+(2x-5)\left(3x^2+1\right)=2x^3+2x+6x^3+2x-15x^2-5$\par\vspace{4pt}
+$y'=8x^3-15x^2+4x-5$}
+b) $f(x)=\sqrt{x}\left(x^2-4\right)$
+\rep{90pt}{$f'(x)=\dfrac{1}{2\sqrt x}\left(x^2-4\right)+\sqrt x\,(2x)=\dfrac{x^2-4+4x^2}{2\sqrt x}=\dfrac{5x^2-4}{2\sqrt{x}}$}
+\end{exemple}
+
+\partie{B}{Applications}
+
+\begin{exemple}[Tangente]
+Détermine l'équation de la tangente à la courbe de $y=(x+1)\left(x^2-3\right)$ au point d'abscisse $x=2$.
+\rep{90pt}{Point : $y=3(1)=3$, donc $(2,3)$.\par\vspace{4pt}
+$y'=\left(x^2-3\right)+(x+1)(2x)$ \qquad $m=1+3(4)=13$\par\vspace{4pt}
+$y-3=13(x-2)\ \Rightarrow\ y=13x-23$}
+\end{exemple}
+
+\begin{exemple}[Valeurs données]
+Soit $h(x)=f(x)\,g(x)$, où $f(2)=3$, $f'(2)=-1$, $g(2)=4$ et $g'(2)=5$. Détermine $h'(2)$.
+\rep{45pt}{$h'(2)=f'(2)g(2)+f(2)g'(2)=(-1)(4)+(3)(5)=11$}
+\end{exemple}
+
+\begin{exemple}[Revenu]
+Une salle de spectacle vend $n(p)=600-20p$ billets au prix de $p$ dollars, où $p$ : prix d'un billet (\$). Le revenu est $R(p)=p\,n(p)$.\par
+a) Détermine $R'(p)$ à l'aide de la règle du produit.
+\rep{45pt}{$R'(p)=1(600-20p)+p(-20)=600-40p$}
+b) Calcule $R'(10)$ et interprète.
+\rep{45pt}{$R'(10)=200$ : lorsque le prix est de 10 \$, le revenu augmente d'environ 200 \$ par dollar d'augmentation du prix.}
+\end{exemple}
+
+\end{document}

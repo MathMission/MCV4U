@@ -65,16 +65,17 @@
 % ---------- En-tête : bande sarcelle ----------
 \newcommand{\bande}{%
   \begin{tikzpicture}[remember picture,overlay]
-    \fill[sarcelle] (current page.north west) rectangle ([yshift=-0.85in]current page.north east);
-    \node[anchor=west] (logo) at ([xshift=0.75in,yshift=-0.425in]current page.north west)
-      {\includegraphics[height=0.52in]{logo-blanc.png}};
-    \node[anchor=west,text=white,font=\titrefont\large] (marque) at ([xshift=4pt]logo.east) {Mme Bernatchez};
-    \node[anchor=west,fill=indigo,text=white,rounded corners=3pt,inner sep=4pt,font=\sffamily\bfseries\footnotesize]
+    % En-tête économe en encre : pas de bande pleine, seulement une ligne sarcelle
+    \node[anchor=west] (logo) at ([xshift=0.75in,yshift=-0.45in]current page.north west)
+      {\includegraphics[height=0.42in]{logo-trait.png}};
+    \node[anchor=west,text=sarcelle,font=\titrefont\large] (marque) at ([xshift=4pt]logo.east) {Mme Bernatchez};
+    \node[anchor=west,draw=indigo,text=indigo,line width=0.8pt,rounded corners=3pt,inner sep=3pt,font=\sffamily\bfseries\footnotesize]
       (tag) at ([xshift=10pt]marque.east) {\@cours};
-    \node[anchor=west,text=white,font=\sffamily\normalsize] at ([xshift=8pt]tag.east) {\@typedoc};
-    \node[anchor=east,fill=white,text=\ifenseignant reponse\else sarcelle\fi,rounded corners=3pt,inner sep=5pt,
-      font=\sffamily\bfseries\footnotesize]
-      at ([xshift=-0.75in,yshift=-0.425in]current page.north east) {\versionnom};
+    \node[anchor=west,text=encre,font=\sffamily\normalsize] at ([xshift=8pt]tag.east) {\@typedoc};
+    \node[anchor=east,draw=\ifenseignant reponse\else sarcelle\fi,text=\ifenseignant reponse\else sarcelle\fi,line width=0.8pt,
+      rounded corners=3pt,inner sep=4pt,font=\sffamily\bfseries\footnotesize]
+      at ([xshift=-0.75in,yshift=-0.45in]current page.north east) {\versionnom};
+    \draw[sarcelle,line width=1.2pt] ([xshift=0.75in,yshift=-0.8in]current page.north west) -- ([xshift=-0.75in,yshift=-0.8in]current page.north east);
   \end{tikzpicture}}
 
 \pagestyle{fancy}

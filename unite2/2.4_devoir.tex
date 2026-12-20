@@ -1,0 +1,55 @@
+\documentclass{mmebernatchez}
+\lecon{2.4}\titrelecon{Règle du quotient}\typedoc{Devoir}
+\begin{document}
+
+\begin{question}Dérive à l'aide de la règle du quotient. Simplifie le numérateur.\par
+\makebox[0.33\linewidth][l]{a) $y=\dfrac{x}{x+5}$}\makebox[0.33\linewidth][l]{b) $y=\dfrac{3x-1}{2x+4}$}\makebox[0.33\linewidth][l]{c) $y=\dfrac{1}{x^2-3}$}
+\rep{100pt}{a) $\dfrac{(x+5)-x}{(x+5)^2}=\dfrac{5}{(x+5)^2}$\par\vspace{4pt}
+b) $\dfrac{3(2x+4)-2(3x-1)}{(2x+4)^2}=\dfrac{14}{(2x+4)^2}$\par\vspace{4pt}
+c) $\dfrac{0-1(2x)}{\left(x^2-3\right)^2}=\dfrac{-2x}{\left(x^2-3\right)^2}$}
+\makebox[0.33\linewidth][l]{d) $y=\dfrac{x^2+1}{x-1}$}\makebox[0.33\linewidth][l]{e) $y=\dfrac{2x}{x^2+9}$}\makebox[0.33\linewidth][l]{f) $y=\dfrac{x^2-4}{x^2+4}$}
+\rep{110pt}{d) $\dfrac{2x(x-1)-\left(x^2+1\right)}{(x-1)^2}=\dfrac{x^2-2x-1}{(x-1)^2}$\par\vspace{4pt}
+e) $\dfrac{2\left(x^2+9\right)-2x(2x)}{\left(x^2+9\right)^2}=\dfrac{18-2x^2}{\left(x^2+9\right)^2}$\par\vspace{4pt}
+f) $\dfrac{2x\left(x^2+4\right)-\left(x^2-4\right)2x}{\left(x^2+4\right)^2}=\dfrac{16x}{\left(x^2+4\right)^2}$}
+\end{question}
+
+\begin{question}Soit $f(x)=\dfrac{x+2}{x-4}$. Calcule $f'(5)$ et $f'(2)$.
+\rep{55pt}{$f'(x)=\dfrac{(x-4)-(x+2)}{(x-4)^2}=\dfrac{-6}{(x-4)^2}$ \qquad $f'(5)=-6$ \qquad $f'(2)=-\dfrac32$}
+\end{question}
+
+\begin{question}Détermine l'équation de la tangente à la courbe de $y=\dfrac{2x}{x+1}$ au point d'abscisse $x=1$.
+\rep{80pt}{Point : $(1,1)$ \qquad $y'=\dfrac{2(x+1)-2x}{(x+1)^2}=\dfrac{2}{(x+1)^2}$, \ $m=\dfrac12$\par
+$y-1=\dfrac12(x-1)\Rightarrow y=\dfrac12x+\dfrac12$}
+\end{question}
+
+\begin{question}Détermine les points de la courbe $y=\dfrac{x^2}{x-2}$ où la tangente est horizontale.
+\rep{85pt}{$y'=\dfrac{2x(x-2)-x^2}{(x-2)^2}=\dfrac{x^2-4x}{(x-2)^2}=\dfrac{x(x-4)}{(x-2)^2}=0\Rightarrow x=0$ ou $x=4$\par
+Points : $(0,0)$ et $(4,8)$}
+\end{question}
+
+\begin{question}Soit $h(x)=\dfrac{f(x)}{g(x)}$, où $f(3)=2$, $f'(3)=5$, $g(3)=-1$ et $g'(3)=4$. Détermine $h'(3)$.
+\rep{45pt}{$h'(3)=\dfrac{5(-1)-2(4)}{(-1)^2}=-13$}
+\end{question}
+
+\begin{question}La population de bactéries dans une culture est $P(t)=\dfrac{500t}{t+2}$, où $P$ : nombre de bactéries et $t$ : temps (h).\par
+a) Détermine $P'(t)$.
+\rep{45pt}{$P'(t)=\dfrac{500(t+2)-500t}{(t+2)^2}=\dfrac{1000}{(t+2)^2}$}
+b) Calcule le taux de croissance à $t=3$ h.
+\rep{35pt}{$P'(3)=\dfrac{1000}{25}=40$ bactéries par heure}
+\end{question}
+
+\begin{question}Explique pourquoi $y=\dfrac{1}{x}$ n'a aucune tangente horizontale.
+\rep{50pt}{$y'=\dfrac{-1}{x^2}$. Le numérateur vaut toujours $-1$, donc $y'$ n'est jamais nul : la pente n'est jamais $0$.}
+\end{question}
+
+\begin{reponses}
+\item a) $\frac{5}{(x+5)^2}$ \ b) $\frac{14}{(2x+4)^2}$ \ c) $\frac{-2x}{(x^2-3)^2}$ \ d) $\frac{x^2-2x-1}{(x-1)^2}$ \ e) $\frac{18-2x^2}{(x^2+9)^2}$ \ f) $\frac{16x}{(x^2+4)^2}$
+\item $f'(5)=-6$ ; \ $f'(2)=-\frac32$
+\item $y=\frac12x+\frac12$
+\item $(0,0)$ et $(4,8)$
+\item $-13$
+\item a) $\frac{1000}{(t+2)^2}$ \ b) $40$ bactéries par heure
+\item $y'=-\frac{1}{x^2}$ n'est jamais nulle.
+\end{reponses}
+
+\end{document}
