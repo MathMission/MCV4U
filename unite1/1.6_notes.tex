@@ -1,0 +1,83 @@
+\documentclass{mmebernatchez}
+\lecon{1.6}\titrelecon{Continuité}\typedoc{Notes de cours}
+\begin{document}
+
+Intuitivement, une fonction est \textbf{continue} si on peut tracer son graphique sans lever le crayon.
+
+\partie{A}{Définition de la continuité}
+
+\begin{aretenir}
+Une fonction $f$ est \textbf{continue en $x=a$} si les trois conditions sont respectées :\par
+\begin{enumerate}[leftmargin=18pt]
+\item $f(a)$ est définie ;
+\item $\lim\limits_{x\to a}f(x)$ existe ;
+\item $\lim\limits_{x\to a}f(x)=f(a)$.
+\end{enumerate}
+\end{aretenir}
+
+\begin{aretenir}[Types de discontinuités]
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{@{}p{0.26\linewidth}p{0.68\linewidth}@{}}
+\textbf{Amovible} (un trou) & La limite existe, mais $f(a)$ n'est pas définie ou $f(a)\ne\lim\limits_{x\to a}f(x)$.\\
+\textbf{Par saut} & Les limites à gauche et à droite existent, mais elles sont différentes.\\
+\textbf{Infinie} & Il y a une asymptote verticale : la fonction tend vers $\pm\infty$.\\
+\end{tabular}
+\end{aretenir}
+
+\begin{exemple}[Lire un graphique]
+\begin{minipage}[t]{0.5\linewidth}\vspace{0pt}
+\begin{tikzpicture}
+\begin{axis}[mmeb,width=8cm,height=7.4cm,xmin=-5.5,xmax=6.5,ymin=-4.5,ymax=6.5,xtick={-5,...,6},ytick={-4,...,6}]
+\addplot[domain=-5:-2]{x+4};
+\addplot[domain=-2:2.5,samples=80]{3/(3-x)};
+\addplot[domain=3.75:6,samples=60]{3/(3-x)};
+\draw[encre,dashed,line width=0.8pt] (axis cs:3,-4.5) -- (axis cs:3,6.5);
+\pointplein{(axis cs:-2,2)}\pointvide{(axis cs:-2,0.6)}
+\pointvide{(axis cs:1,1.5)}\pointplein{(axis cs:1,-1)}
+\end{axis}
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.47\linewidth}\vspace{4pt}
+Le graphique représente $y=f(x)$. Pour chaque valeur de $x$ où $f$ est discontinue, donne le type de discontinuité et la condition qui n'est pas respectée.
+\end{minipage}
+\rep{110pt}{$x=-2$ : discontinuité \textbf{par saut}. Limite à gauche $2$, limite à droite $0{,}6$ : la limite n'existe pas (condition 2).\par\vspace{4pt}
+$x=1$ : discontinuité \textbf{amovible}. $\lim\limits_{x\to1}f(x)=1{,}5$, mais $f(1)=-1$ (condition 3).\par\vspace{4pt}
+$x=3$ : discontinuité \textbf{infinie} (asymptote verticale). $f(3)$ n'est pas définie (condition 1) et la limite n'existe pas.}
+\end{exemple}
+
+\partie{B}{Vérifier la continuité à partir de l'équation}
+
+\begin{exemple}[Les trois conditions]
+Détermine si la fonction est continue en $x=a$. Sinon, donne le type de discontinuité.\par
+a) $f(x)=\dfrac{x^2-1}{x-1}$, \ $a=1$
+\rep{50pt}{$f(1)=\dfrac00$ n'est pas définie (condition 1). \ $\lim\limits_{x\to1}(x+1)=2$ existe : discontinuité \textbf{amovible}.}
+b) $g(x)=\begin{cases}x+1, & x<2\\ 5-x, & x\ge2\end{cases}$, \ $a=2$
+\rep{55pt}{$g(2)=3$ ; \ à gauche : $3$ ; à droite : $3$, donc $\lim\limits_{x\to2}g(x)=3=g(2)$. \ $g$ est \textbf{continue} en $x=2$.}
+c) $j(x)=\begin{cases}x^2, & x<1\\ x+2, & x\ge1\end{cases}$, \ $a=1$
+\rep{45pt}{À gauche : $1$ ; à droite : $3$. La limite n'existe pas : discontinuité \textbf{par saut}.}
+d) $k(x)=\dfrac{1}{x-3}$, \ $a=3$
+\rep{40pt}{$\dfrac10$ : asymptote verticale $x=3$, discontinuité \textbf{infinie}.}
+\end{exemple}
+
+\partie{C}{Où une fonction est-elle continue ?}
+
+\begin{aretenir}
+\textbf{Polynômes} : continus sur $\mathbb{R}$.\qquad \textbf{Fonctions rationnelles} : continues partout où le dénominateur n'est pas nul.\par
+\textbf{Fonctions racines} $\sqrt{g(x)}$ : continues là où $g(x)\ge0$.
+\end{aretenir}
+
+\begin{exemple}[Intervalle de continuité]
+Détermine où $f(x)=\dfrac{x+2}{x^2-x-6}$ est continue. Donne le type de chaque discontinuité.
+\rep{100pt}{$x^2-x-6=(x-3)(x+2)$ : \ $f$ n'est pas définie en $x=-2$ et en $x=3$.\par\vspace{4pt}
+$f$ est continue sur $\{x\in\mathbb{R}\mid x\ne-2,\ x\ne3\}$.\par\vspace{4pt}
+$x=-2$ : $f(x)=\dfrac{1}{x-3}$ si $x\ne-2$, la limite vaut $-\dfrac15$ : discontinuité \textbf{amovible}.\par
+$x=3$ : forme $\dfrac50$ : discontinuité \textbf{infinie}.}
+\end{exemple}
+
+\begin{exemple}[Trouver une constante]
+Détermine la valeur de $k$ pour que $f$ soit continue sur $\mathbb{R}$.\quad $f(x)=\begin{cases}kx+1, & x<2\\ x^2-k, & x\ge2\end{cases}$
+\rep{80pt}{Chaque partie est un polynôme ; il faut que les deux parties se rejoignent en $x=2$ :\par
+$\lim\limits_{x\to2^-}(kx+1)=\lim\limits_{x\to2^+}\left(x^2-k\right)\ \Rightarrow\ 2k+1=4-k\ \Rightarrow\ 3k=3\ \Rightarrow\ k=1$}
+\end{exemple}
+
+\end{document}

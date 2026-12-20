@@ -1,0 +1,70 @@
+\documentclass{mmebernatchez}
+\lecon{1.3}\titrelecon{Taux de variation}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{Taux de variation moyen (TVM)}
+
+\begin{aretenir}
+Le \textbf{taux de variation moyen} de $y=f(x)$ sur l'intervalle $[x_1\,;\,x_2]$ :
+\[\text{TVM}=\frac{\Delta y}{\Delta x}=\frac{f(x_2)-f(x_1)}{x_2-x_1}\qquad\text{ou, avec } x_1=a \text{ et } x_2=a+h :\qquad \text{TVM}=\frac{f(a+h)-f(a)}{h}\]
+Le TVM est la \textbf{pente de la sécante} qui passe par les points $(x_1,f(x_1))$ et $(x_2,f(x_2))$.
+\end{aretenir}
+
+\begin{exemple}[TVM]
+Soit $f(x)=(x+1)^2$. Détermine le taux de variation moyen de $f$ sur l'intervalle $[-1\,;\,2]$.
+\rep{55pt}{$f(-1)=0$, \ $f(2)=9$ \qquad TVM $=\dfrac{9-0}{2-(-1)}=\dfrac93=3$}
+\end{exemple}
+
+\partie{B}{Vitesse moyenne}
+
+\begin{aretenir}
+Soit $s(t)$ la position d'un objet, où $s$ : position (m) et $t$ : temps (s).\par
+\textbf{Vitesse moyenne} sur $[t_1\,;\,t_2]$ : \quad $v_{\text{moy}}=\dfrac{\Delta s}{\Delta t}=\dfrac{s(t_2)-s(t_1)}{t_2-t_1}$ \quad (en m/s)
+\end{aretenir}
+
+\begin{exemple}[Vitesse moyenne]
+On lance une balle vers le haut. Sa hauteur est donnée par $s(t)=30t-5t^2$, où $s$ : hauteur (m) et $t$ : temps (s). Détermine la vitesse moyenne de la balle sur l'intervalle $[1\,;\,2]$.
+\rep{60pt}{$s(1)=25$, \ $s(2)=40$ \qquad $v_{\text{moy}}=\dfrac{40-25}{2-1}=15$ m/s}
+\end{exemple}
+
+\partie{C}{Taux de variation instantané (TVI)}
+
+\begin{aretenir}
+Lorsque $h\to0$, le taux de variation moyen se rapproche du \textbf{taux de variation instantané} :
+\[\text{TVI en } x=a \;=\; \lim_{h\to0}\frac{f(a+h)-f(a)}{h}\]
+Le TVI est la \textbf{pente de la tangente} au point $(a,f(a))$. Pour une position $s(t)$, le TVI est la \textbf{vitesse instantanée} :\quad $v(a)=\lim\limits_{h\to0}\dfrac{s(a+h)-s(a)}{h}$
+\end{aretenir}
+
+\begin{exemple}[Vitesse instantanée]
+La position d'un objet est donnée par $s(t)=t^2-4t$, où $s$ : position (m) et $t$ : temps (s).\par
+a) Détermine la vitesse instantanée à $t=3$ s.
+\rep{95pt}{$s(3+h)=9+6h+h^2-12-4h=h^2+2h-3$ \qquad $s(3)=-3$\par\vspace{4pt}
+$\dfrac{s(3+h)-s(3)}{h}=\dfrac{h^2+2h}{h}=h+2$ \qquad $v(3)=\lim\limits_{h\to0}(h+2)=2$ m/s}
+b) Détermine la vitesse instantanée à un instant quelconque $t=a$.
+\rep{85pt}{$\dfrac{s(a+h)-s(a)}{h}=\dfrac{(a+h)^2-4(a+h)-(a^2-4a)}{h}=\dfrac{2ah+h^2-4h}{h}=2a+h-4$\par\vspace{4pt}
+$v(a)=2a-4$ m/s}
+c) Utilise ta réponse en b) pour calculer la vitesse à $t=5$ s.
+\rep{30pt}{$v(5)=2(5)-4=6$ m/s}
+d) À quel instant la vitesse est-elle nulle ?
+\rep{30pt}{$2a-4=0\ \Rightarrow\ a=2$ s}
+\end{exemple}
+
+\begin{exemple}[Volume d'un ballon]
+On gonfle un ballon sphérique. Son volume est $V(r)=\dfrac43\pi r^3$, où $V$ : volume (cm³) et $r$ : rayon (cm). Détermine le taux de variation instantané du volume par rapport au rayon lorsque $r=10$ cm.
+\rep{125pt}{$V(10+h)-V(10)=\dfrac43\pi\left[(10+h)^3-1000\right]=\dfrac43\pi\left(300h+30h^2+h^3\right)$\par\vspace{4pt}
+$\dfrac{V(10+h)-V(10)}{h}=\dfrac43\pi\left(300+30h+h^2\right)$ \qquad TVI $=\dfrac43\pi(300)=400\pi\approx1256{,}64$ cm³/cm\par\vspace{4pt}
+Lorsque $r=10$ cm, le volume augmente d'environ $1256{,}64$ cm³ par centimètre de rayon.}
+\end{exemple}
+
+\begin{exemple}[Vidange d'un réservoir]
+On vide un réservoir. Le volume d'eau qui reste est $V(t)=50(30-t)^2$, où $V$ : volume (L) et $t$ : temps (min), $0\le t\le30$.\par
+a) Détermine le taux de variation moyen du volume pendant les 15 premières minutes.
+\rep{55pt}{$V(0)=45\,000$, \ $V(15)=11\,250$ \qquad TVM $=\dfrac{11\,250-45\,000}{15-0}=-2250$ L/min}
+b) Détermine le taux de variation instantané du volume à $t=15$ min.
+\rep{80pt}{$V(15+h)=50(15-h)^2=50\left(225-30h+h^2\right)$ \qquad $\dfrac{V(15+h)-V(15)}{h}=\dfrac{50\left(-30h+h^2\right)}{h}=50(h-30)$\par\vspace{4pt}
+TVI $=50(-30)=-1500$ L/min}
+c) Que signifie le signe des réponses en a) et en b) ?
+\rep{40pt}{Le taux est négatif parce que le volume diminue : le réservoir se vide.}
+\end{exemple}
+
+\end{document}

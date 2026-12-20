@@ -1,0 +1,46 @@
+\documentclass{mmebernatchez}
+\lecon{1.3}\titrelecon{Taux de variation}\typedoc{Feuille de travail}
+\begin{document}
+
+\begin{question}Soit $f(x)=x^2-3x$. Détermine le taux de variation moyen de $f$ sur chaque intervalle.\par
+\makebox[0.5\linewidth][l]{a) $[1\,;\,4]$}\makebox[0.5\linewidth][l]{b) $[-2\,;\,0]$}
+\rep{60pt}{\makebox[0.5\linewidth][l]{$f(1)=-2$, $f(4)=4$ : \ TVM $=\dfrac{4-(-2)}{3}=2$}\makebox[0.5\linewidth][l]{$f(-2)=10$, $f(0)=0$ : \ TVM $=\dfrac{0-10}{2}=-5$}}
+\end{question}
+
+\begin{question}Soit $g(x)=\sqrt{x}$. Détermine le taux de variation moyen de $g$ sur l'intervalle $[4\,;\,9]$.
+\rep{45pt}{TVM $=\dfrac{\sqrt9-\sqrt4}{9-4}=\dfrac{3-2}{5}=\dfrac15$}
+\end{question}
+
+\begin{question}On lance une balle vers le haut. Sa hauteur est $s(t)=20t-5t^2$, où $s$ : hauteur (m) et $t$ : temps (s).\par
+a) Détermine la vitesse moyenne sur l'intervalle $[0\,;\,1]$, puis sur l'intervalle $[1\,;\,2]$.
+\rep{55pt}{$s(0)=0$, $s(1)=15$, $s(2)=20$ \qquad $[0\,;\,1]$ : $15$ m/s \qquad $[1\,;\,2]$ : $\dfrac{20-15}{1}=5$ m/s}
+b) Détermine la vitesse instantanée à un instant quelconque $t=a$.
+\rep{75pt}{$\dfrac{s(a+h)-s(a)}{h}=\dfrac{20h-5\left(2ah+h^2\right)}{h}=20-10a-5h$ \qquad $v(a)=20-10a$ m/s}
+c) Détermine la vitesse instantanée à $t=1$ s.
+\rep{25pt}{$v(1)=20-10=10$ m/s}
+d) À quel instant la balle atteint-elle sa hauteur maximale ? Quelle est cette hauteur ?
+\rep{40pt}{La vitesse est nulle au sommet : $20-10a=0\Rightarrow a=2$ s. \ Hauteur : $s(2)=20$ m.}
+e) À quel instant la balle touche-t-elle le sol ? Quelle est sa vitesse à cet instant ?
+\rep{50pt}{$20t-5t^2=0\Rightarrow 5t(4-t)=0\Rightarrow t=4$ s (et $t=0$). \quad $v(4)=20-40=-20$ m/s (la balle descend).}
+\end{question}
+
+\begin{question}Le volume d'un cube est $V(x)=x^3$, où $V$ : volume (cm³) et $x$ : longueur d'une arête (cm). Détermine le taux de variation instantané du volume par rapport à $x$ lorsque $x=3$ cm.
+\rep{80pt}{$\dfrac{(3+h)^3-27}{h}=\dfrac{27h+9h^2+h^3}{h}=27+9h+h^2$ \qquad TVI $=27$ cm³/cm}
+\end{question}
+
+\begin{question}L'aire d'un cercle est $A(r)=\pi r^2$, où $A$ : aire (cm²) et $r$ : rayon (cm). Détermine le taux de variation instantané de l'aire lorsque $r=5$ cm.
+\rep{70pt}{$\dfrac{\pi(5+h)^2-25\pi}{h}=\dfrac{\pi\left(10h+h^2\right)}{h}=\pi(10+h)$ \qquad TVI $=10\pi\approx31{,}42$ cm²/cm}
+\end{question}
+
+\begin{question}La population d'une ville est $P(t)=500+20t+t^2$, où $P$ : nombre d'habitants et $t$ : nombre d'années depuis 2020.\par
+a) Détermine le taux de variation moyen de la population pendant les 5 premières années.
+\rep{45pt}{$P(0)=500$, \ $P(5)=625$ \qquad TVM $=\dfrac{625-500}{5}=25$ habitants par année}
+b) Détermine le taux de variation instantané de la population à $t=5$.
+\rep{60pt}{$\dfrac{P(5+h)-P(5)}{h}=\dfrac{20h+10h+h^2}{h}=30+h$ \qquad TVI $=30$ habitants par année}
+\end{question}
+
+\begin{question}Explique la différence entre le taux de variation moyen et le taux de variation instantané. Utilise les mots \emph{sécante} et \emph{tangente} dans ta réponse.
+\rep{80pt}{Le TVM mesure la variation sur un intervalle : c'est la pente de la sécante qui relie deux points de la courbe. Le TVI mesure la variation à un instant précis : c'est la pente de la tangente en un point. On obtient le TVI comme limite du TVM lorsque la longueur de l'intervalle ($h$) tend vers $0$.}
+\end{question}
+
+\end{document}

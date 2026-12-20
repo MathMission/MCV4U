@@ -1,0 +1,61 @@
+\documentclass{mmebernatchez}
+\lecon{1.6}\titrelecon{Continuité}\typedoc{Feuille de travail}
+\begin{document}
+
+\begin{question}Le graphique représente $y=f(x)$. Pour chaque valeur de $x$ où $f$ est discontinue, donne le type de discontinuité et la condition qui n'est pas respectée.\par
+\begin{minipage}[t]{0.45\linewidth}\vspace{0pt}
+\begin{tikzpicture}
+\begin{axis}[mmeb,width=7cm,height=6.2cm,xmin=-2.5,xmax=5.5,ymin=-1.5,ymax=5.5,xtick={-2,...,5},ytick={-1,...,5}]
+\addplot[domain=-2:3]{x+1};
+\addplot[domain=3:5]{1};
+\pointvide{(axis cs:1,2)}\pointplein{(axis cs:1,4)}
+\pointvide{(axis cs:3,4)}\pointplein{(axis cs:3,1)}
+\end{axis}
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.52\linewidth}\vspace{0pt}
+\rep{150pt}{$x=1$ : discontinuité \textbf{amovible}. $\lim\limits_{x\to1}f(x)=2$, mais $f(1)=4$ (condition 3).\par\vspace{6pt}
+$x=3$ : discontinuité \textbf{par saut}. Limite à gauche $4$, limite à droite $1$ : la limite n'existe pas (condition 2).}
+\end{minipage}
+\end{question}
+
+\begin{question}Détermine si la fonction est continue en $x=a$. Sinon, donne le type de discontinuité.\par
+\makebox[0.5\linewidth][l]{a) $f(x)=\dfrac{x^2-4}{x+2}$, \ $a=-2$}\makebox[0.5\linewidth][l]{b) $g(x)=\dfrac{1}{(x+5)^2}$, \ $a=-5$}
+\rep{60pt}{a) $f(-2)$ n'est pas définie ; $\lim\limits_{x\to-2}(x-2)=-4$ : \textbf{amovible}.\par\vspace{4pt}
+b) $\dfrac10$ : asymptote verticale $x=-5$ : \textbf{infinie}.}
+c) $h(x)=\begin{cases}2x-1, & x<3\\ x+2, & x\ge3\end{cases}$, \ $a=3$ \hfill d) $p(x)=\begin{cases}x^2, & x\le0\\ x+1, & x>0\end{cases}$, \ $a=0$ \hspace*{1.2cm}
+\rep{70pt}{c) $h(3)=5$ ; à gauche : $5$ ; à droite : $5$. \ $h$ est \textbf{continue} en $x=3$.\par\vspace{4pt}
+d) À gauche : $0$ ; à droite : $1$. La limite n'existe pas : \textbf{par saut}.}
+\end{question}
+
+\begin{question}Détermine où chaque fonction est continue.\par
+\makebox[0.25\linewidth][l]{a) $f(x)=3x^4-2x+7$}\makebox[0.27\linewidth][l]{b) $g(x)=\dfrac{x-1}{x^2-4x-5}$}\makebox[0.22\linewidth][l]{c) $h(x)=\sqrt{x+3}$}\makebox[0.24\linewidth][l]{d) $k(x)=\dfrac{x}{x^2+4}$}
+\rep{75pt}{a) Polynôme : continue sur $\mathbb{R}$.\par
+b) $x^2-4x-5=(x-5)(x+1)$ : continue sur $\{x\in\mathbb{R}\mid x\ne-1,\ x\ne5\}$.\par
+c) $x+3\ge0$ : continue sur $\{x\in\mathbb{R}\mid x\ge-3\}$.\par
+d) $x^2+4>0$ pour tout $x$ : continue sur $\mathbb{R}$.}
+\end{question}
+
+\begin{question}Détermine la valeur de $k$ pour que la fonction soit continue sur $\mathbb{R}$.\par
+a) $f(x)=\begin{cases}x+k, & x<1\\ 3x^2, & x\ge1\end{cases}$ \hfill b) $g(x)=\begin{cases}kx^2-1, & x<2\\ 4x+k, & x\ge2\end{cases}$ \hspace*{2cm}
+\rep{75pt}{a) $1+k=3(1)^2\ \Rightarrow\ k=2$\par\vspace{5pt}
+b) $4k-1=8+k\ \Rightarrow\ 3k=9\ \Rightarrow\ k=3$}
+\end{question}
+
+\begin{question}Détermine les valeurs de $a$ et de $b$ pour que $f$ soit continue sur $\mathbb{R}$.\quad $f(x)=\begin{cases}x+a, & x<1\\ bx, & 1\le x\le2\\ x^2+2, & x>2\end{cases}$
+\rep{80pt}{En $x=2$ : $2b=2^2+2=6\ \Rightarrow\ b=3$\par\vspace{4pt}
+En $x=1$ : $1+a=b(1)=3\ \Rightarrow\ a=2$}
+\end{question}
+
+\begin{question}Une fonction peut-elle avoir une limite en $x=a$ sans être continue en $x=a$ ? Explique ta réponse à l'aide d'un exemple.
+\rep{80pt}{Oui. Par exemple, $f(x)=\dfrac{x^2-1}{x-1}$ : $\lim\limits_{x\to1}f(x)=2$, mais $f(1)$ n'est pas définie. Il y a un trou (discontinuité amovible) : la limite existe, mais la condition 1 n'est pas respectée.}
+\end{question}
+
+\begin{question}Un stationnement coûte 5 \$ pour la première heure (ou une partie d'heure), puis 3 \$ pour chaque heure supplémentaire (ou partie d'heure). Soit $C(t)$ : coût (\$) et $t$ : durée (h), $0<t\le4$.\par
+a) Détermine $C(0{,}5)$, $C(1)$, $C(1{,}5)$ et $C(3{,}2)$.
+\rep{35pt}{$C(0{,}5)=5$ \$ \qquad $C(1)=5$ \$ \qquad $C(1{,}5)=8$ \$ \qquad $C(3{,}2)=14$ \$}
+b) Où la fonction $C$ est-elle discontinue ? De quel type de discontinuité s'agit-il ?
+\rep{45pt}{En $t=1$, $t=2$ et $t=3$ : le coût augmente d'un coup de 3 \$. Ce sont des discontinuités \textbf{par saut}.}
+\end{question}
+
+\end{document}

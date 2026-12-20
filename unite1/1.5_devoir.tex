@@ -1,0 +1,48 @@
+\documentclass{mmebernatchez}
+\lecon{1.5}\titrelecon{Propriétés des limites}\typedoc{Feuille de travail}
+\begin{document}
+
+\begin{question}On sait que $\lim\limits_{x\to a}f(x)=4$ et $\lim\limits_{x\to a}g(x)=-1$. Détermine :\par
+\makebox[0.33\linewidth][l]{a) $\lim\limits_{x\to a}\left[f(x)+3g(x)\right]$}\makebox[0.33\linewidth][l]{b) $\lim\limits_{x\to a}\left[f(x)\,g(x)\right]$}\makebox[0.33\linewidth][l]{c) $\lim\limits_{x\to a}\dfrac{f(x)}{g(x)}$}
+\rep{45pt}{\makebox[0.33\linewidth][l]{$=4+3(-1)=1$}\makebox[0.33\linewidth][l]{$=4(-1)=-4$}\makebox[0.33\linewidth][l]{$=\dfrac{4}{-1}=-4$}}
+\makebox[0.33\linewidth][l]{d) $\lim\limits_{x\to a}\sqrt{f(x)}$}\makebox[0.33\linewidth][l]{e) $\lim\limits_{x\to a}\left[g(x)\right]^3$}\makebox[0.33\linewidth][l]{f) $\lim\limits_{x\to a}\dfrac{2f(x)-g(x)}{f(x)+g(x)}$}
+\rep{50pt}{\makebox[0.33\linewidth][l]{$=\sqrt4=2$}\makebox[0.33\linewidth][l]{$=(-1)^3=-1$}\makebox[0.33\linewidth][l]{$=\dfrac{8-(-1)}{4+(-1)}=\dfrac93=3$}}
+\end{question}
+
+\begin{question}Calcule chaque limite à l'aide des propriétés.\par
+\makebox[0.33\linewidth][l]{a) $\lim\limits_{x\to-1}\left(2x^3+x^2-5\right)$}\makebox[0.33\linewidth][l]{b) $\lim\limits_{x\to3}\dfrac{x^2+1}{x-1}$}\makebox[0.33\linewidth][l]{c) $\lim\limits_{x\to2}\sqrt{x^2+5}$}
+\rep{50pt}{\makebox[0.33\linewidth][l]{$=-2+1-5=-6$}\makebox[0.33\linewidth][l]{$=\dfrac{10}{2}=5$}\makebox[0.33\linewidth][l]{$=\sqrt{9}=3$}}
+\end{question}
+
+\begin{question}Calcule $\lim\limits_{x\to2}\left(3x^2-5x\right)$ en indiquant la propriété utilisée à chaque étape (voir la liste des notes).
+\rep{90pt}{$=\lim\limits_{x\to2}3x^2-\lim\limits_{x\to2}5x$ \hfill (3)\par
+$=3\left(\lim\limits_{x\to2}x\right)^2-5\lim\limits_{x\to2}x$ \hfill (4 et 7)\par
+$=3(2)^2-5(2)=2$ \hfill (2)}
+\end{question}
+
+\begin{question}Calcule chaque limite à l'aide d'un changement de variable.\par
+\makebox[0.33\linewidth][l]{a) $\lim\limits_{x\to27}\dfrac{\sqrt[3]{x}-3}{x-27}$}\makebox[0.33\linewidth][l]{b) $\lim\limits_{x\to1}\dfrac{x^{\frac13}-1}{x-1}$}\makebox[0.33\linewidth][l]{c) $\lim\limits_{x\to0}\dfrac{\sqrt[3]{x+8}-2}{x}$}
+\rep{170pt}{a) $u=\sqrt[3]{x}$, $x=u^3$, $u\to3$ : \ $\lim\limits_{u\to3}\dfrac{u-3}{(u-3)\left(u^2+3u+9\right)}=\dfrac{1}{27}$\par\vspace{5pt}
+b) $u=x^{\frac13}$, $x=u^3$, $u\to1$ : \ $\lim\limits_{u\to1}\dfrac{u-1}{(u-1)\left(u^2+u+1\right)}=\dfrac13$\par\vspace{5pt}
+c) $u=\sqrt[3]{x+8}$, $x=u^3-8$, $u\to2$ : \ $\lim\limits_{u\to2}\dfrac{u-2}{u^3-8}=\lim\limits_{u\to2}\dfrac{1}{u^2+2u+4}=\dfrac{1}{12}$}
+\end{question}
+
+\begin{question}Détermine chaque limite, si elle existe.\par
+\makebox[0.33\linewidth][l]{a) $\lim\limits_{x\to0}\dfrac{x}{|x|}$}\makebox[0.33\linewidth][l]{b) $\lim\limits_{x\to3}\dfrac{|x-3|}{x-3}$}\makebox[0.33\linewidth][l]{c) $\lim\limits_{x\to-1}\dfrac{x^2-1}{|x+1|}$}
+\rep{150pt}{a) À gauche : $\dfrac{x}{-x}=-1$ ; à droite : $\dfrac{x}{x}=1$. \ N'existe pas.\par\vspace{5pt}
+b) À gauche : $\dfrac{-(x-3)}{x-3}=-1$ ; à droite : $1$. \ N'existe pas.\par\vspace{5pt}
+c) $x^2-1=(x-1)(x+1)$. \ À gauche : $\dfrac{(x-1)(x+1)}{-(x+1)}=1-x\to2$ ; \ à droite : $x-1\to-2$. \ N'existe pas.}
+\end{question}
+
+\begin{question}Détermine la valeur de $k$ pour que $\lim\limits_{x\to2}\dfrac{x^2+kx-10}{x-2}$ existe. Calcule ensuite la limite.
+\rep{110pt}{Le dénominateur tend vers $0$ ; pour que la limite existe, le numérateur doit aussi être nul en $x=2$ (forme $\frac00$) :\par
+$4+2k-10=0\ \Rightarrow\ k=3$\par\vspace{4pt}
+$\lim\limits_{x\to2}\dfrac{x^2+3x-10}{x-2}=\lim\limits_{x\to2}\dfrac{(x+5)(x-2)}{x-2}=7$}
+\end{question}
+
+\begin{question}Alex écrit : « $\lim\limits_{x\to3}\dfrac{x^2-9}{x-3}=\dfrac{\lim\limits_{x\to3}\left(x^2-9\right)}{\lim\limits_{x\to3}(x-3)}=\dfrac00$, donc la limite n'existe pas. » Explique son erreur, puis calcule la limite.
+\rep{100pt}{La propriété du quotient ne s'applique que si la limite du dénominateur n'est pas $0$. Ici, elle vaut $0$ : la forme $\frac00$ est indéterminée, cela ne veut pas dire que la limite n'existe pas. Il faut d'abord simplifier :\par
+$\lim\limits_{x\to3}\dfrac{(x-3)(x+3)}{x-3}=\lim\limits_{x\to3}(x+3)=6$}
+\end{question}
+
+\end{document}

@@ -1,0 +1,148 @@
+\documentclass{mmebernatchez}
+\lecon{1.4}\titrelecon{Limites}\typedoc{Notes de cours}
+\begin{document}
+
+Une \textbf{limite} indique la valeur dont s'approche $f(x)$ lorsque $x$ s'approche d'une valeur $a$. Ce qui compte, c'est ce qui se passe \emph{près} de $a$, et non \emph{en} $a$.
+
+\partie{A}{Limites à partir d'un graphique}
+
+\begin{aretenir}
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{@{}p{0.24\linewidth}p{0.2\linewidth}p{0.48\linewidth}@{}}
+\textbf{Limite} & \textbf{Notation} & \textbf{Se lit}\\
+à gauche & \blanc{3.2cm}{$\lim\limits_{x\to a^-}f(x)$} & la limite de $f(x)$ lorsque $x$ tend vers $a$ par la gauche\\
+à droite & \blanc{3.2cm}{$\lim\limits_{x\to a^+}f(x)$} & la limite de $f(x)$ lorsque $x$ tend vers $a$ par la droite\\
+(bilatérale) & \blanc{3.2cm}{$\lim\limits_{x\to a}f(x)$} & la limite de $f(x)$ lorsque $x$ tend vers $a$\\
+\end{tabular}\par\vspace{4pt}
+La limite $\lim\limits_{x\to a}f(x)$ existe seulement si \blanc{0.5\linewidth}{$\lim\limits_{x\to a^-}f(x)=\lim\limits_{x\to a^+}f(x)$}.
+\end{aretenir}
+
+\begin{exemple}[Lire un graphique]
+\begin{minipage}[t]{0.47\linewidth}\vspace{0pt}
+\begin{tikzpicture}
+\begin{axis}[mmeb,width=7.6cm,height=7.6cm,xmin=-4.5,xmax=4,ymin=-1.5,ymax=7,xtick={-4,...,3},ytick={-1,...,6}]
+\addplot[domain=-4:-1]{x+3};
+\addplot[domain=-1:3.5,samples=60]{(x-1)^2};
+\pointvide{(axis cs:-1,2)}\pointplein{(axis cs:-1,4)}
+\pointvide{(axis cs:1,0)}\pointplein{(axis cs:1,3)}
+\end{axis}
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.5\linewidth}\vspace{4pt}
+Le graphique représente $y=f(x)$. Détermine chaque valeur. Si la limite n'existe pas, explique pourquoi.\par\vspace{4pt}
+\renewcommand{\arraystretch}{2}
+\begin{tabular}{@{}ll@{}}
+a) $\lim\limits_{x\to-1^-}f(x)=$ \rouge{$2$} & b) $\lim\limits_{x\to-1^+}f(x)=$ \rouge{$4$}\\
+c) $\lim\limits_{x\to-1}f(x)$ : & \rouge{n'existe pas}\\
+d) $f(-1)=$ \rouge{$4$} & e) $\lim\limits_{x\to1}f(x)=$ \rouge{$0$}\\
+f) $f(1)=$ \rouge{$3$} & g) $\lim\limits_{x\to3}f(x)=$ \rouge{$4$}\\
+\end{tabular}
+\end{minipage}
+\rep{40pt}{c) La limite n'existe pas : la limite à gauche ($2$) n'est pas égale à la limite à droite ($4$).\par e) La limite existe même si $f(1)\ne0$ : seule la valeur près de $1$ compte.}
+\end{exemple}
+
+\partie{B}{Estimer une limite avec un tableau de valeurs}
+
+\begin{exemple}[Tableau de valeurs]
+Soit $f(x)=\dfrac{x^2-9}{x-3}$. Complète le tableau pour estimer $\lim\limits_{x\to3}f(x)$. Vérifie avec Desmos.\par\vspace{4pt}
+\renewcommand{\arraystretch}{1.7}
+\begin{tabular}{|c|c|c|c||c|c|c|}
+\hline
+$x$ & $2{,}9$ & $2{,}99$ & $2{,}999$ & $3{,}001$ & $3{,}01$ & $3{,}1$\\\hline
+$f(x)$ & \rouge{$5{,}9$} & \rouge{$5{,}99$} & \rouge{$5{,}999$} & \rouge{$6{,}001$} & \rouge{$6{,}01$} & \rouge{$6{,}1$}\\\hline
+\end{tabular}
+\rep{30pt}{$\lim\limits_{x\to3}f(x)=6$ (même si $f(3)$ n'est pas définie)}
+\end{exemple}
+
+\partie{C}{Calculer une limite par substitution directe}
+
+\begin{aretenir}
+Si la fonction est définie et « sans saut » en $a$ (polynôme, ou fonction rationnelle dont le dénominateur n'est pas nul en $a$), on remplace simplement $x$ par $a$.
+\end{aretenir}
+
+\begin{exemple}[Substitution directe]
+\makebox[0.5\linewidth][l]{a) $\lim\limits_{x\to2}\left(x^2+3x-1\right)$}\makebox[0.5\linewidth][l]{b) $\lim\limits_{x\to-1}\dfrac{2x+5}{x+3}$}
+\rep{50pt}{\makebox[0.5\linewidth][l]{$=4+6-1=9$}\makebox[0.5\linewidth][l]{$=\dfrac{-2+5}{-1+3}=\dfrac32$}}
+\end{exemple}
+
+\partie{D}{La forme indéterminée $\tfrac00$ : un trou dans le graphique}
+
+\begin{aretenir}
+Si la substitution directe donne $\dfrac00$, on a une \textbf{forme indéterminée} : il y a probablement un \textbf{trou} (discontinuité amovible). On transforme l'expression avant de substituer :\par
+\textbf{Méthode 1} : factoriser et simplifier. \quad \textbf{Méthode 2} : mettre au même dénominateur. \quad \textbf{Méthode 3} : multiplier par le conjugué.
+\end{aretenir}
+
+\begin{exemple}[Factoriser]
+\makebox[0.5\linewidth][l]{a) $\lim\limits_{x\to2}\dfrac{x^2-4}{x-2}$}\makebox[0.5\linewidth][l]{b) $\lim\limits_{x\to-3}\dfrac{x^2+x-6}{x+3}$}
+\rep{75pt}{\makebox[0.5\linewidth][l]{$=\lim\limits_{x\to2}\dfrac{(x-2)(x+2)}{x-2}=\lim\limits_{x\to2}(x+2)=4$}\makebox[0.5\linewidth][l]{$=\lim\limits_{x\to-3}\dfrac{(x+3)(x-2)}{x+3}=-3-2=-5$}}
+\end{exemple}
+
+\begin{exemple}[Même dénominateur]
+$\lim\limits_{x\to0}\dfrac{\dfrac{1}{x+2}-\dfrac12}{x}$
+\rep{95pt}{$=\lim\limits_{x\to0}\dfrac{\dfrac{2-(x+2)}{2(x+2)}}{x}=\lim\limits_{x\to0}\dfrac{-x}{2x(x+2)}=\lim\limits_{x\to0}\dfrac{-1}{2(x+2)}=-\dfrac14$}
+\end{exemple}
+
+\begin{exemple}[Conjugué]
+$\lim\limits_{x\to0}\dfrac{\sqrt{x+9}-3}{x}$
+\rep{95pt}{$=\lim\limits_{x\to0}\dfrac{\sqrt{x+9}-3}{x}\cdot\dfrac{\sqrt{x+9}+3}{\sqrt{x+9}+3}=\lim\limits_{x\to0}\dfrac{x}{x\left(\sqrt{x+9}+3\right)}=\lim\limits_{x\to0}\dfrac{1}{\sqrt{x+9}+3}=\dfrac16$}
+\end{exemple}
+
+\partie{E}{La forme $\tfrac{k}{0}$ : une asymptote verticale}
+
+\begin{aretenir}
+Si la substitution directe donne $\dfrac{k}{0}$ avec $k\ne0$, il y a une \textbf{asymptote verticale}. On calcule la limite à gauche et la limite à droite séparément. La fonction croît (ou décroît) sans borne : on écrit $+\infty$ ou $-\infty$.
+\end{aretenir}
+
+\begin{exemple}[Asymptote verticale]
+\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}
+\begin{tikzpicture}
+\begin{axis}[mmeb,width=6.4cm,height=6cm,xmin=0.5,xmax=7.5,ymin=-6,ymax=6,xtick={1,...,7},ytick={-4,-2,2,4}]
+\addplot[domain=1:3.8,samples=60]{1/(x-4)};
+\addplot[domain=4.17:7.2,samples=60]{1/(x-4)};
+\draw[encre,dashed,line width=0.8pt] (axis cs:4,-6) -- (axis cs:4,6);
+\end{axis}
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.55\linewidth}\vspace{2pt}
+Soit $f(x)=\dfrac{1}{x-4}$.\par
+a) Que donne la substitution directe en $x=4$ ?\par
+\rep{25pt}{$\dfrac{1}{0}$ : asymptote verticale $x=4$}
+b) Complète le tableau.\par\vspace{2pt}
+\renewcommand{\arraystretch}{1.5}
+\begin{tabular}{|c|c|c||c|c|}
+\hline
+$x$ & $3{,}9$ & $3{,}99$ & $4{,}01$ & $4{,}1$\\\hline
+$f(x)$ & \rouge{$-10$} & \rouge{$-100$} & \rouge{$100$} & \rouge{$10$}\\\hline
+\end{tabular}\par\vspace{3pt}
+c) $\lim\limits_{x\to4^-}f(x)=$ \rouge{$-\infty$}\qquad $\lim\limits_{x\to4^+}f(x)=$ \rouge{$+\infty$}\par\vspace{3pt}
+d) $\lim\limits_{x\to4}f(x)$ : \rouge{n'existe pas (gauche $\ne$ droite)}
+\end{minipage}
+\end{exemple}
+
+\partie{F}{Fonctions définies par parties}
+
+\begin{exemple}[Par parties]
+Détermine $\lim\limits_{x\to a}f(x)$, si elle existe.\par
+a) $f(x)=\begin{cases}x+1, & x<2\\ x^2-1, & x\ge2\end{cases}$, \ $a=2$ \hfill b) $g(x)=\begin{cases}2x, & x<1\\ x+3, & x\ge1\end{cases}$, \ $a=1$ \hspace*{1.5cm}
+\rep{95pt}{a) $\lim\limits_{x\to2^-}(x+1)=3$ \ et \ $\lim\limits_{x\to2^+}\left(x^2-1\right)=3$, \ donc $\lim\limits_{x\to2}f(x)=3$.\par\vspace{5pt}
+b) $\lim\limits_{x\to1^-}2x=2$ \ et \ $\lim\limits_{x\to1^+}(x+3)=4$. \ Comme $2\ne4$, $\lim\limits_{x\to1}g(x)$ n'existe pas.}
+\end{exemple}
+
+\begin{exemple}[Tracer un graphique]
+Trace le graphique d'une fonction qui respecte les conditions : $\lim\limits_{x\to2}f(x)=3$ \ et \ $f(2)=1$.\par
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,width=6.5cm,height=5.4cm,xmin=-1,xmax=5,ymin=-1,ymax=5,xtick={-1,...,4},ytick={-1,...,4},
+  every axis plot/.append style={reponse}]
+\ifenseignant
+  \addplot[domain=-0.5:4.5]{0.5*x+2};
+  \filldraw[draw=reponse,fill=white,line width=1pt] (axis cs:2,3) circle (2.6pt);
+  \fill[reponse] (axis cs:2,1) circle (2.6pt);
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\rep{20pt}{Exemple de réponse : une droite qui passe par un trou en $(2,3)$, et un point plein isolé en $(2,1)$.}
+\end{exemple}
+
+\end{document}

@@ -1,0 +1,67 @@
+\documentclass{mmebernatchez}
+\lecon{1.5}\titrelecon{Propriétés des limites}\typedoc{Notes de cours}
+\begin{document}
+
+\partie{A}{Les propriétés}
+
+\begin{aretenir}
+Si $\lim\limits_{x\to a}f(x)=L$ et $\lim\limits_{x\to a}g(x)=M$, et si $c$ est une constante, alors :\par\vspace{2pt}
+\renewcommand{\arraystretch}{1.9}
+\begin{tabular}{@{}p{0.47\linewidth}p{0.47\linewidth}@{}}
+1. $\lim\limits_{x\to a}c=c$ & 2. $\lim\limits_{x\to a}x=a$\\
+3. $\lim\limits_{x\to a}\left[f(x)\pm g(x)\right]=L\pm M$ & 4. $\lim\limits_{x\to a}\left[c\,f(x)\right]=cL$\\
+5. $\lim\limits_{x\to a}\left[f(x)\,g(x)\right]=LM$ & 6. $\lim\limits_{x\to a}\dfrac{f(x)}{g(x)}=\dfrac{L}{M}$, \ si $M\ne0$\\
+7. $\lim\limits_{x\to a}\left[f(x)\right]^n=L^n$ & 8. $\lim\limits_{x\to a}\sqrt[n]{f(x)}=\sqrt[n]{L}$ \ ($L\ge0$ si $n$ est pair)\\
+\end{tabular}
+\end{aretenir}
+
+\begin{exemple}[Utiliser les propriétés]
+On sait que $\lim\limits_{x\to a}f(x)=3$ et $\lim\limits_{x\to a}g(x)=-2$. Détermine :\par
+\makebox[0.33\linewidth][l]{a) $\lim\limits_{x\to a}\left[2f(x)-g(x)\right]$}\makebox[0.33\linewidth][l]{b) $\lim\limits_{x\to a}\left[f(x)\,g(x)\right]$}\makebox[0.33\linewidth][l]{c) $\lim\limits_{x\to a}\dfrac{f(x)}{g(x)}$}
+\rep{45pt}{\makebox[0.33\linewidth][l]{$=2(3)-(-2)=8$}\makebox[0.33\linewidth][l]{$=3(-2)=-6$}\makebox[0.33\linewidth][l]{$=\dfrac{3}{-2}=-\dfrac32$}}
+\makebox[0.33\linewidth][l]{d) $\lim\limits_{x\to a}\left[f(x)\right]^2$}\makebox[0.33\linewidth][l]{e) $\lim\limits_{x\to a}\sqrt{f(x)+6}$}
+\rep{40pt}{\makebox[0.33\linewidth][l]{$=3^2=9$}\makebox[0.33\linewidth][l]{$=\sqrt{3+6}=3$}}
+\end{exemple}
+
+\begin{exemple}[Justifier chaque étape]
+Calcule $\lim\limits_{x\to2}\left(x^3-4x+1\right)$ en indiquant la propriété utilisée à chaque étape.
+\rep{110pt}{$\lim\limits_{x\to2}\left(x^3-4x+1\right)=\lim\limits_{x\to2}x^3-\lim\limits_{x\to2}4x+\lim\limits_{x\to2}1$ \hfill (propriété 3)\par\vspace{4pt}
+$=\left(\lim\limits_{x\to2}x\right)^3-4\lim\limits_{x\to2}x+\lim\limits_{x\to2}1$ \hfill (propriétés 7 et 4)\par\vspace{4pt}
+$=2^3-4(2)+1=1$ \hfill (propriétés 2 et 1)}
+\end{exemple}
+
+\partie{B}{Le changement de variable}
+
+\begin{aretenir}
+Pour une limite avec une racine cubique (ou un exposant fractionnaire), on peut poser $u=\sqrt[3]{x}$. Il faut alors exprimer $x$ en fonction de $u$ et trouver la valeur vers laquelle tend $u$.\par
+Identité utile : \ $u^3-b^3=(u-b)\left(u^2+ub+b^2\right)$
+\end{aretenir}
+
+\begin{exemple}[Changement de variable]
+Calcule $\lim\limits_{x\to8}\dfrac{\sqrt[3]{x}-2}{x-8}$.
+\rep{130pt}{Pose $u=\sqrt[3]{x}$, donc $x=u^3$. \ Lorsque $x\to8$, $u\to\sqrt[3]{8}=2$.\par\vspace{4pt}
+$\lim\limits_{u\to2}\dfrac{u-2}{u^3-8}=\lim\limits_{u\to2}\dfrac{u-2}{(u-2)\left(u^2+2u+4\right)}=\lim\limits_{u\to2}\dfrac{1}{u^2+2u+4}=\dfrac{1}{4+4+4}=\dfrac{1}{12}$}
+\end{exemple}
+
+\partie{C}{Limites avec une valeur absolue}
+
+\begin{aretenir}
+$|x|=\begin{cases}x, & x\ge0\\ -x, & x<0\end{cases}$ \qquad Avec une valeur absolue, on calcule la limite à gauche et la limite à droite séparément.
+\end{aretenir}
+
+\begin{exemple}[Valeur absolue]
+a) $\lim\limits_{x\to0}\dfrac{|x|}{x}$
+\rep{80pt}{À gauche ($x<0$) : $\dfrac{-x}{x}=-1$, \ donc $\lim\limits_{x\to0^-}\dfrac{|x|}{x}=-1$. \quad À droite ($x>0$) : $\dfrac{x}{x}=1$, \ donc $\lim\limits_{x\to0^+}\dfrac{|x|}{x}=1$.\par\vspace{4pt}
+Comme $-1\ne1$, la limite n'existe pas.}
+b) $\lim\limits_{x\to2}\dfrac{x^2-4}{|x-2|}$
+\rep{100pt}{À gauche ($x<2$) : $|x-2|=-(x-2)$ \quad $\dfrac{(x-2)(x+2)}{-(x-2)}=-(x+2)\to-4$\par\vspace{4pt}
+À droite ($x>2$) : $|x-2|=x-2$ \quad $\dfrac{(x-2)(x+2)}{x-2}=x+2\to4$\par\vspace{4pt}
+Comme $-4\ne4$, la limite n'existe pas.}
+\end{exemple}
+
+\begin{exemple}[Racine carrée]
+Détermine $\lim\limits_{x\to1^+}\sqrt{x-1}$ et $\lim\limits_{x\to1^-}\sqrt{x-1}$.
+\rep{60pt}{$\lim\limits_{x\to1^+}\sqrt{x-1}=0$. \quad À gauche de $1$, $x-1<0$ : la fonction n'est pas définie, donc la limite à gauche n'existe pas.}
+\end{exemple}
+
+\end{document}

@@ -1,0 +1,93 @@
+\documentclass{mmebernatchez}
+\lecon{1.4}\titrelecon{Limites}\typedoc{Feuille de travail}
+\begin{document}
+
+\begin{question}Le graphique représente $y=g(x)$. Détermine chaque valeur. Si la limite n'existe pas, explique pourquoi.\par
+\begin{minipage}[t]{0.45\linewidth}\vspace{0pt}
+\begin{tikzpicture}
+\begin{axis}[mmeb,width=7.2cm,height=6.6cm,xmin=-3.5,xmax=4.5,ymin=-2,ymax=5,xtick={-3,...,4},ytick={-1,...,4}]
+\addplot[domain=-3:0]{1-x};
+\addplot[domain=0:2]{x+1};
+\addplot[domain=2:4]{x-1};
+\pointvide{(axis cs:0,1)}\pointplein{(axis cs:0,-1)}
+\pointvide{(axis cs:2,3)}\pointplein{(axis cs:2,1)}
+\end{axis}
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.52\linewidth}\vspace{4pt}
+\renewcommand{\arraystretch}{2.1}
+\begin{tabular}{@{}ll@{}}
+a) $\lim\limits_{x\to0^-}g(x)=$ \rouge{$1$} & b) $\lim\limits_{x\to0^+}g(x)=$ \rouge{$1$}\\
+c) $\lim\limits_{x\to0}g(x)=$ \rouge{$1$} & d) $g(0)=$ \rouge{$-1$}\\
+e) $\lim\limits_{x\to2^-}g(x)=$ \rouge{$3$} & f) $\lim\limits_{x\to2^+}g(x)=$ \rouge{$1$}\\
+g) $\lim\limits_{x\to2}g(x)$ : & \rouge{n'existe pas}\\
+h) $g(2)=$ \rouge{$1$} & i) $\lim\limits_{x\to3}g(x)=$ \rouge{$2$}\\
+\end{tabular}
+\end{minipage}
+\rep{30pt}{g) La limite à gauche ($3$) n'est pas égale à la limite à droite ($1$).}
+\end{question}
+
+\begin{question}Soit $f(x)=\dfrac{x^2-1}{x-1}$. Complète le tableau, puis estime $\lim\limits_{x\to1}f(x)$.\par\vspace{3pt}
+\renewcommand{\arraystretch}{1.7}
+\begin{tabular}{|c|c|c|c||c|c|c|}
+\hline
+$x$ & $0{,}9$ & $0{,}99$ & $0{,}999$ & $1{,}001$ & $1{,}01$ & $1{,}1$\\\hline
+$f(x)$ & \rouge{$1{,}9$} & \rouge{$1{,}99$} & \rouge{$1{,}999$} & \rouge{$2{,}001$} & \rouge{$2{,}01$} & \rouge{$2{,}1$}\\\hline
+\end{tabular}
+\rep{25pt}{$\lim\limits_{x\to1}f(x)=2$}
+\end{question}
+
+\begin{question}Calcule chaque limite par substitution directe.\par
+\makebox[0.33\linewidth][l]{a) $\lim\limits_{x\to3}\left(2x^2-x+4\right)$}\makebox[0.33\linewidth][l]{b) $\lim\limits_{x\to-2}\dfrac{x+5}{x-1}$}\makebox[0.33\linewidth][l]{c) $\lim\limits_{x\to4}\sqrt{2x+1}$}
+\rep{50pt}{\makebox[0.33\linewidth][l]{$=18-3+4=19$}\makebox[0.33\linewidth][l]{$=\dfrac{3}{-3}=-1$}\makebox[0.33\linewidth][l]{$=\sqrt9=3$}}
+\end{question}
+
+\begin{question}Calcule chaque limite en factorisant.\par
+\makebox[0.5\linewidth][l]{a) $\lim\limits_{x\to5}\dfrac{x^2-25}{x-5}$}\makebox[0.5\linewidth][l]{b) $\lim\limits_{x\to1}\dfrac{x^2+2x-3}{x-1}$}
+\rep{70pt}{\makebox[0.5\linewidth][l]{$=\lim\limits_{x\to5}(x+5)=10$}\makebox[0.5\linewidth][l]{$=\lim\limits_{x\to1}\dfrac{(x+3)(x-1)}{x-1}=4$}}
+\makebox[0.5\linewidth][l]{c) $\lim\limits_{x\to-2}\dfrac{x^2-x-6}{x+2}$}\makebox[0.5\linewidth][l]{d) $\lim\limits_{x\to2}\dfrac{x^3-8}{x-2}$}
+\rep{80pt}{\makebox[0.5\linewidth][l]{$=\lim\limits_{x\to-2}\dfrac{(x-3)(x+2)}{x+2}=-5$}\makebox[0.5\linewidth][l]{$=\lim\limits_{x\to2}\dfrac{(x-2)\left(x^2+2x+4\right)}{x-2}=12$}}
+\end{question}
+
+\begin{question}Calcule $\lim\limits_{x\to0}\dfrac{\dfrac{1}{x+4}-\dfrac14}{x}$.
+\rep{85pt}{$=\lim\limits_{x\to0}\dfrac{4-(x+4)}{4x(x+4)}=\lim\limits_{x\to0}\dfrac{-x}{4x(x+4)}=\lim\limits_{x\to0}\dfrac{-1}{4(x+4)}=-\dfrac{1}{16}$}
+\end{question}
+
+\begin{question}Calcule chaque limite en multipliant par le conjugué.\par
+\makebox[0.33\linewidth][l]{a) $\lim\limits_{x\to0}\dfrac{\sqrt{x+4}-2}{x}$}\makebox[0.33\linewidth][l]{b) $\lim\limits_{x\to9}\dfrac{\sqrt{x}-3}{x-9}$}\makebox[0.33\linewidth][l]{c) $\lim\limits_{x\to0}\dfrac{x}{\sqrt{x+1}-1}$}
+\rep{150pt}{a) $=\lim\limits_{x\to0}\dfrac{x}{x\left(\sqrt{x+4}+2\right)}=\lim\limits_{x\to0}\dfrac{1}{\sqrt{x+4}+2}=\dfrac14$\par\vspace{5pt}
+b) $=\lim\limits_{x\to9}\dfrac{x-9}{(x-9)\left(\sqrt{x}+3\right)}=\lim\limits_{x\to9}\dfrac{1}{\sqrt{x}+3}=\dfrac16$\par\vspace{5pt}
+c) $=\lim\limits_{x\to0}\dfrac{x\left(\sqrt{x+1}+1\right)}{(x+1)-1}=\lim\limits_{x\to0}\left(\sqrt{x+1}+1\right)=2$}
+\end{question}
+
+\begin{question}Soit $f(x)=\dfrac{3}{x-2}$. Détermine $\lim\limits_{x\to2^-}f(x)$ et $\lim\limits_{x\to2^+}f(x)$. Que peux-tu conclure au sujet de $\lim\limits_{x\to2}f(x)$ ?
+\rep{70pt}{Substitution : $\dfrac30$, asymptote verticale $x=2$.\par
+$\lim\limits_{x\to2^-}f(x)=-\infty$ (dénominateur négatif et très petit) \qquad $\lim\limits_{x\to2^+}f(x)=+\infty$\par
+$\lim\limits_{x\to2}f(x)$ n'existe pas.}
+\end{question}
+
+\begin{question}Détermine la limite, si elle existe.\par
+a) $f(x)=\begin{cases}x^2+1, & x<1\\ 3x-1, & x\ge1\end{cases}$, \ $\lim\limits_{x\to1}f(x)$ \hfill b) $h(x)=\begin{cases}x+4, & x\le-1\\ x^2, & x>-1\end{cases}$, \ $\lim\limits_{x\to-1}h(x)$ \hspace*{0.6cm}
+\rep{80pt}{a) À gauche : $1+1=2$ ; \ à droite : $3-1=2$. \ Donc $\lim\limits_{x\to1}f(x)=2$.\par\vspace{5pt}
+b) À gauche : $-1+4=3$ ; \ à droite : $(-1)^2=1$. \ Comme $3\ne1$, la limite n'existe pas.}
+\end{question}
+
+\begin{question}Trace le graphique d'une fonction qui respecte toutes les conditions :\par
+$\lim\limits_{x\to1^-}f(x)=2$, \quad $\lim\limits_{x\to1^+}f(x)=-1$, \quad $f(1)=-1$ \quad et \quad $\lim\limits_{x\to3}f(x)=0$.
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,width=7cm,height=5.6cm,xmin=-1,xmax=5,ymin=-3,ymax=4,xtick={-1,...,4},ytick={-2,...,3},
+  every axis plot/.append style={reponse}]
+\ifenseignant
+\addplot[domain=-0.8:1]{x+1};
+\addplot[domain=1:4.5]{0.5*x-1.5};
+\filldraw[draw=reponse,fill=white,line width=1pt] (axis cs:1,2) circle (2.6pt);
+\fill[reponse] (axis cs:1,-1) circle (2.6pt);
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\rep{15pt}{Exemple de réponse. D'autres graphiques sont possibles.}
+\end{question}
+
+\end{document}
