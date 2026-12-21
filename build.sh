@@ -24,3 +24,7 @@ for U in $units; do
   (cd $OUT && zip -q ../../dist/MCV4U_Unite$n.zip *.pdf)
   echo "$U : $(ls $OUT | wc -l) PDF, dist/MCV4U_Unite$n.zip"
 done
+
+# Zip du cours complet : toutes les unités (un dossier par unité) + le plan de cours
+zip -q -FS -r dist/MCV4U_Cours_complet.zip pdf/unite* $(ls plan-de-cours/*.pdf 2>/dev/null)
+echo "Cours complet : dist/MCV4U_Cours_complet.zip"
