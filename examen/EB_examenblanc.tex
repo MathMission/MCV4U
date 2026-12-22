@@ -1,0 +1,566 @@
+\documentclass{mmebernatchez}
+\lecon{Examen blanc}\titrelecon{Cours complet}\typedoc{Examen blanc}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\soustitre{Examen blanc -- Cours complet}
+
+\textbf{Consignes :} La durée maximale pour rédiger cet examen est de 3 heures.
+Toutes les questions doivent être répondues SUR la copie d'examen.
+
+Les calculatrices sont permises. Utiliser le mode RADIAN pour la partie
+calcul différentiel et le mode DEGRÉ pour la partie vecteurs.
+
+Communiquer vos solutions clairement et \textbf{encadrer toutes les réponses
+finales}. Utiliser des valeurs exactes dans la mesure du possible.
+Arrondir à 3 décimales si vous donnez une réponse approximative.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.235\linewidth}|}\hline
+\rowcolor{papier}\textbf{Connaissance et compréhension} & \textbf{Mise en application} & \textbf{Réflexion} & \textbf{Communication} \\\hline
+(30\%) & (30\%) & (20\%) & (20\%) \\\hline
+\end{tabular}\end{center}
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.705\linewidth}|>{\raggedright\arraybackslash}p{0.235\linewidth}|}\hline
+\rowcolor{papier}\textbf{Sections} & \textbf{Points} \\\hline
+Partie 1 : Dérivées et applications & 25 \\\hline
+Partie 2 : Esquisse de courbes et optimisation & 25 \\\hline
+Partie 3 : Vecteurs géométriques et algébriques & 30 \\\hline
+Partie 4 : Droites et plans & 20 \\\hline
+\textbf{Total} & \textbf{/100} \\\hline
+\end{tabular}\end{center}
+
+\partie{1}{Dérivées et applications [25]}
+
+\Needspace{5\baselineskip}\num{1)} Dériver chacune des expressions suivantes par rapport à $x$.
+Simplifier complètement vos réponses. \textbf{[16]}
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\textbf{a)} $y = 4x^3 - \dfrac{12}{x} + 71$\par \rouge{Réécrire $y=4x^3-12x^{-1}+71$}\par $y' = 12x^2+12x^{-2}$\par \rouge{$y' = 12x^2+\dfrac{12}{x^2}$} & \textbf{b)} $y = \dfrac{3x}{2x^2+4x-1}$\par \rouge{Règle du quotient, $u=3x,\ v=2x^2+4x-1$ :}\par $y' = \dfrac{3(2x^2+4x-1)-3x(4x+4)}{(2x^2+4x-1)^2}$\par $y' = \dfrac{6x^2+12x-3-12x^2-12x}{(2x^2+4x-1)^2}$\par \rouge{$y' = \dfrac{-6x^2-3}{(2x^2+4x-1)^2} = \dfrac{-3(2x^2+1)}{(2x^2+4x-1)^2}$} \\\hline
+\textbf{c)} $y = (x-2)^3(x^2+9)^4$\par \rouge{Règle du produit, $u=(x-2)^3,\ v=(x^2+9)^4$ :}\par $y' = 3(x-2)^2(x^2+9)^4 + (x-2)^3\cdot8x(x^2+9)^3$\par \rouge{Mettre en évidence $(x-2)^2(x^2+9)^3$ :}\par $y' = (x-2)^2(x^2+9)^3[3(x^2+9)+8x(x-2)]$\par \rouge{$y' = (x-2)^2(x^2+9)^3(11x^2-16x+27)$} & \textbf{d)} $y = \sqrt{3x+4}$\par \rouge{Règle de chaîne, $y=(3x+4)^{1/2}$ :}\par $y' = \dfrac{1}{2}(3x+4)^{-1/2}\cdot3$\par \rouge{$y' = \dfrac{3}{2\sqrt{3x+4}}$} \\\hline
+\textbf{e)} $y = 2(6^x)$\par \rouge{Règle de la fonction exponentielle :}\par $y' = 2(6^x)\ln 6$ & \textbf{f)} $y = 3\tan x + 2$\par \rouge{$y' = 3\sec^2 x$} \\\hline
+\textbf{g)} $f(x) = [\sin(2x)]e^{3x}$\par \rouge{Règle du produit, $u=\sin(2x),\ v=e^{3x}$ :}\par $f'(x) = 2\cos(2x)e^{3x} + 3\sin(2x)e^{3x}$\par \rouge{$f'(x) = e^{3x}[2\cos(2x)+3\sin(2x)]$} & \textbf{h)} $f(x) = \cos^2(4x)$\par \rouge{Règle de chaîne, $f(x)=[\cos(4x)]^2$ :}\par $f'(x) = 2\cos(4x)\cdot[-\sin(4x)]\cdot4 = -8\sin(4x)\cos(4x)$\par \rouge{En utilisant $2\sin\theta\cos\theta=\sin(2\theta)$ :
+$f'(x) = -4\sin(8x)$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{2)} Déterminer l'équation de la tangente à la courbe $f(x) = \left(\dfrac{3x}{x-1}\right)^2$ en $x=-2$. \textbf{[3]}
+
+\rep{35pt}{Soit $g(x)=\dfrac{3x}{x-1}$, alors $f=g^2$ et $f'=2gg'$.}
+
+\blanc{14.0em}{$g'(x) = \dfrac{3(x-1)-3x}{(x-1)^2} = \dfrac{-3}{(x-1)^2}$}
+
+\blanc{14.0em}{$g(-2) = \dfrac{-6}{-3} = 2,\quad g'(-2) = \dfrac{-3}{9} = -\dfrac{1}{3}$}
+
+\rep{27pt}{$f(-2) = 2^2 = 4$ (point $(-2,4)$)}
+
+\blanc{14.0em}{$f'(-2) = 2(2)\left(-\dfrac{1}{3}\right) = -\dfrac{4}{3}$}
+
+\rep{65pt}{Forme point-pente : $y-4 = -\dfrac{4}{3}(x+2)$\par
+$y = -\dfrac{4}{3}x + \dfrac{4}{3}$}
+
+\Needspace{12\baselineskip}
+\num{3)} Étant donné le graphique de $f(x)$, esquisser un
+graphique possible de $f'(x)$. \textbf{[1]}
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,clip=true,clip mode=individual,xmin=-5,xmax=4,ymin=-70,ymax=20,grid=both,xlabel={x},ylabel={y},width=7.71cm,height=7.34cm]
+\addplot[color=reponse,line width=1.40pt,no marks] coordinates {(-4.5,-106) (-4.4434,-99.0633) (-4.3869,-92.5018) (-4.3303,-86.3069) (-4.2737,-80.4699) (-4.2172,-74.9822) (-4.1606,-69.8349) (-4.104,-65.0195) (-4.0475,-60.5272) (-3.9909,-56.3494) (-3.9343,-52.4774) (-3.8778,-48.9024) (-3.8212,-45.6159) (-3.7647,-42.609) (-3.7081,-39.8732) (-3.6515,-37.3997) (-3.5949,-35.1799) (-3.5384,-33.205) (-3.4818,-31.4664) (-3.4253,-29.9554) (-3.3687,-28.6632) (-3.3121,-27.5813) (-3.2556,-26.7009) (-3.199,-26.0134) (-3.1424,-25.5099) (-3.0859,-25.182) (-3.0293,-25.0208) (-2.9727,-25.0177) (-2.9162,-25.164) (-2.8596,-25.451) (-2.803,-25.87) (-2.7465,-26.4123) (-2.6899,-27.0693) (-2.6333,-27.8323) (-2.5768,-28.6925) (-2.5202,-29.6413) (-2.4636,-30.67) (-2.4071,-31.7699) (-2.3505,-32.9324) (-2.2939,-34.1486) (-2.2374,-35.41) (-2.1808,-36.7079) (-2.1242,-38.0335) (-2.0677,-39.3782) (-2.0111,-40.7333) (-1.9546,-42.0902) (-1.898,-43.44) (-1.8414,-44.7742) (-1.7849,-46.084) (-1.7283,-47.3607) (-1.6717,-48.5958) (-1.6152,-49.7804) (-1.5586,-50.9059) (-1.502,-51.9636) (-1.4454,-52.9448) (-1.3889,-53.8409) (-1.3323,-54.6431) (-1.2758,-55.3427) (-1.2192,-55.9312) (-1.1626,-56.3997) (-1.1061,-56.7396) (-1.0495,-56.9422) (-0.9929,-56.9988) (-0.9364,-56.9007) (-0.8798,-56.6393) (-0.8232,-56.2059) (-0.7667,-55.5917) (-0.7101,-54.7881) (-0.6535,-53.7864) (-0.597,-52.5779) (-0.5404,-51.1539) (-0.4838,-49.5057) (-0.4273,-47.6247) (-0.3707,-45.5021) (-0.3141,-43.1293) (-0.2576,-40.4976) (-0.201,-37.5983) (-0.1444,-34.4226) (-0.0879,-30.962) (-0.0313,-27.2077) (0.0253,-23.1511) (0.0818,-18.7834) (0.1384,-14.096) (0.1949,-9.0801) (0.2515,-3.7271) (0.3081,1.9716) (0.3646,8.0249) (0.4212,14.4413) (0.4778,21.2295) (0.5343,28.3984) (0.5909,35.9564) (0.6475,43.9124) (0.704,52.275) (0.7606,61.0529) (0.8172,70.2548) (0.8737,79.8893) (0.9303,89.9652) (0.9869,100.491) (1.0434,111.476) (1.1,122.928)};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-3.5,-26) {f(x)};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+
+\rep{313pt}{$f(x)$ a un maximum local près de $x=-3$ et un minimum
+local près de $x=-1$, donc $f'(x)$ est une parabole
+(ouverte vers le haut) qui est nulle à ces deux valeurs de $x$,
+négative entre elles, et positive à l'extérieur.\par
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,clip=true,clip mode=individual,xmin=-5,xmax=4,ymin=-30,ymax=200,grid=both,xlabel={x},ylabel={y},width=7.71cm,height=7.34cm]
+\ifenseignant
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:0.6,153.24) {f'(x)};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:-3,0) {(-3,0)};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:-1,0) {(-1,0)};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}}
+
+\Needspace{12\baselineskip}
+\num{4)} Étant donné le graphique de $f'(x)$, esquisser un
+graphique possible de $f(x)$ \textbf{[1]}
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,clip=true,clip mode=individual,xmin=-5,xmax=5,ymin=-5,ymax=5,grid=both,xlabel={x},ylabel={y},width=7.71cm,height=7.34cm]
+\addplot[color=reponse,line width=1.40pt,no marks] coordinates {(-3,5) (-2.9394,4.64) (-2.8788,4.2874) (-2.8182,3.9421) (-2.7576,3.6042) (-2.697,3.2736) (-2.6364,2.9504) (-2.5758,2.6345) (-2.5152,2.326) (-2.4545,2.0248) (-2.3939,1.7309) (-2.3333,1.4444) (-2.2727,1.1653) (-2.2121,0.8935) (-2.1515,0.629) (-2.0909,0.3719) (-2.0303,0.1221) (-1.9697,-0.1203) (-1.9091,-0.3554) (-1.8485,-0.5831) (-1.7879,-0.8035) (-1.7273,-1.0165) (-1.6667,-1.2222) (-1.6061,-1.4206) (-1.5454,-1.6116) (-1.4849,-1.7952) (-1.4242,-1.9715) (-1.3636,-2.1405) (-1.303,-2.3021) (-1.2424,-2.4564) (-1.1818,-2.6033) (-1.1212,-2.7429) (-1.0606,-2.8751) (-1,-3) (-0.9394,-3.1175) (-0.8788,-3.2277) (-0.8182,-3.3306) (-0.7576,-3.4261) (-0.697,-3.5142) (-0.6364,-3.595) (-0.5758,-3.6685) (-0.5152,-3.7346) (-0.4545,-3.7934) (-0.3939,-3.8448) (-0.3333,-3.8889) (-0.2727,-3.9256) (-0.2121,-3.955) (-0.1515,-3.977) (-0.0909,-3.9917) (-0.0303,-3.9991) (0.0303,-3.9991) (0.0909,-3.9917) (0.1515,-3.977) (0.2121,-3.955) (0.2727,-3.9256) (0.3333,-3.8889) (0.3939,-3.8448) (0.4545,-3.7934) (0.5152,-3.7346) (0.5758,-3.6685) (0.6364,-3.595) (0.697,-3.5142) (0.7576,-3.4261) (0.8182,-3.3306) (0.8788,-3.2277) (0.9394,-3.1175) (1,-3) (1.0606,-2.8751) (1.1212,-2.7429) (1.1818,-2.6033) (1.2424,-2.4564) (1.303,-2.3021) (1.3636,-2.1405) (1.4242,-1.9715) (1.4849,-1.7952) (1.5454,-1.6116) (1.6061,-1.4206) (1.6667,-1.2222) (1.7273,-1.0165) (1.7879,-0.8035) (1.8485,-0.5831) (1.9091,-0.3554) (1.9697,-0.1203) (2.0303,0.1221) (2.0909,0.3719) (2.1515,0.629) (2.2121,0.8935) (2.2727,1.1653) (2.3333,1.4444) (2.3939,1.7309) (2.4545,2.0248) (2.5152,2.326) (2.5758,2.6345) (2.6364,2.9504) (2.697,3.2736) (2.7576,3.6042) (2.8182,3.9421) (2.8788,4.2874) (2.9394,4.64) (3,5)};
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:3.2,7.04) {f'(x)};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+
+\rep{339pt}{$f'(x)$ est négative pour $|x|<2$ et positive pour
+$|x|>2$, donc $f(x)$ décroît puis croît, avec un minimum
+local en chacun de $x=\pm2$. Une antidérivée possible (en
+choisissant $C=0$) est $f(x)=\dfrac{x^3}{3}-4x$.\par
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,clip=true,clip mode=individual,xmin=-4,xmax=4,ymin=-7,ymax=7,grid=both,xlabel={x},ylabel={y},width=7.71cm,height=7.34cm]
+\ifenseignant
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:3.3,-2.021) {f(x)};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:-2,5.333) {(-2,5.33)};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:2,-5.333) {(2,-5.33)};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}}
+
+\Needspace{5\baselineskip}\num{5)} Bob suit un régime. Sa masse initiale était de 102 kg. Son régime
+lui permet de perdre de la masse de façon exponentielle, si bien que sa
+masse est modélisée par $W(t) = W_0e^{kt}$, où $W_0$ est sa
+masse initiale, $t$ est le temps en semaines, et $k$ est une
+constante. Après 3 semaines, sa masse est de 97 kg. \textbf{[4]}
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\textbf{a)} Déterminer la valeur de $k$ à cinq décimales près.\par $97 = 102e^{3k} \Rightarrow e^{3k} = \dfrac{97}{102}$\par $3k = \ln\left(\dfrac{97}{102}\right) \Rightarrow k = \dfrac{1}{3}\ln\left(\dfrac{97}{102}\right)$\par \rouge{$k \approx -0.01675$} & \textbf{b)} Après 10 semaines, à quel taux sa masse changera-t-elle ?\par \rouge{$W'(t) = W_0ke^{kt}$}\par $W'(10) = 102(-0.01675)e^{10(-0.01675)} \approx 102(-0.01675)(0.84575)$\par \rouge{$W'(10) \approx -1.446$ kg/semaine} \\\hline
+\end{tabular}\end{center}
+
+\partie{2}{Esquisse de courbes et optimisation [25]}
+
+\Needspace{5\baselineskip}\num{6)} La fonction $f(x) = x^3+bx^2+c$ a un point critique en
+$(-2,6)$ \textbf{[5]}
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\textbf{a)} Déterminer les constantes $b$ et $c$\par $f'(x) = 3x^2+2bx,\quad f'(-2) = 12-4b = 0 \Rightarrow b=3$\par $f(-2) = -8+4(3)+c = 6 \Rightarrow c=2$\par \rouge{$b=3,\ c=2$ (donc $f(x)=x^3+3x^2+2$)} & \textbf{b)} Déterminer TOUS les points critiques de $f(x)$ et les
+classifier à l'aide du critère de la dérivée seconde.\par $f'(x) = 3x^2+6x = 3x(x+2) = 0 \Rightarrow x=0,-2$\par $f''(x) = 6x+6$\par \rouge{$f''(-2) = -6 < 0 \Rightarrow$ maximum local en
+$(-2,6)$}\par \rouge{$f''(0) = 6 > 0 \Rightarrow$ minimum local en $(0,2)$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{7)} Pour la fonction $y = x^3(2)^x$, déterminer le(s) point(s)
+critique(s), puis utiliser un critère de la dérivée pour le(s) classifier
+comme maximum local, minimum local, ou ni l'un ni l'autre. \textbf{[4]}
+
+\rep{27pt}{Règle du produit, $u=x^3,\ v=2^x$ :}
+
+\blanc{14.0em}{$y' = 3x^2(2^x) + x^3(2^x)\ln2 = x^2(2^x)(3+x\ln2)$}
+
+\rep{73pt}{$y'=0$ lorsque $x=0$ (facteur double) ou $x=-\dfrac{3} {\ln2}\approx -4.328$\par
+En $x=0$ : puisque $x^2\ge0$ ne change jamais de signe et que
+$(3+x\ln2)>0$ près de ce point, $y'$ ne change pas de signe en
+$x=0$ -- \textbf{ni un maximum ni un minimum}.}
+
+\blanc{14.0em}{$\text{Pour } x<-4.328: y'<0;\quad \text{pour } -4.328<x<0: y'>0$}
+
+\rep{61pt}{$y'$ passe de négatif à positif, donc $x\approx-4.328$ est un
+\textbf{minimum local}, avec $y\approx(-4.328)^3(2^{-4.328})\approx -4.038$.}
+
+\Needspace{12\baselineskip}
+\num{8)} Esquisser une courbe continue $f(x)$ ayant les propriétés
+suivantes \textbf{[2]}
+
+\begin{itemize}[leftmargin=18pt,itemsep=2pt]
+\item $f(-2)=8,\ f(0)=4,\ f(2)=0$
+\item $f'(2)=f'(-2)=0$
+\item $f'(x)>0$ pour $x>2$ ou $x<-2$
+\item $f'(x)<0$ pour $-2<x<2$
+\item $f''(x)<0$ pour $x<0$
+\item $f''(x)>0$ pour $x>0$
+\end{itemize}
+
+\rep{61pt}{Maximum local en $(-2,8)$, minimum local en $(2,0)$, point
+d'inflexion en $(0,4)$. (Une cubique qui satisfait exactement
+toutes les conditions est $f(x)=\dfrac{x^3}{4}-3x+4$.)}
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,clip=true,clip mode=individual,xmin=-5,xmax=5,ymin=-2,ymax=10,grid=both,xlabel={x},ylabel={y},width=7.15cm,height=6.81cm]
+\ifenseignant
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:4.1,8.4302) {f(x)};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:-2,8) {(-2,8)};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:0,4) {(0,4)};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:2,0) {(2,0)};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}
+
+\Needspace{12\baselineskip}
+\num{9)} Une enceinte de filet pour pratiquer des coups de golf est
+ouverte à une extrémité, comme illustré. Déterminer les dimensions qui
+minimiseront la quantité de filet nécessaire et donneront un volume de
+144 $\text{m}^3$. Le filet n'est requis que sur les côtés, le
+dessus et l'extrémité éloignée (pas le fond ni l'avant). \textbf{[4]}
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,clip=true,clip mode=individual,xmin=-0.3,xmax=2.6,ymin=-0.3,ymax=2.4,xtick=\empty,ytick=\empty,hide axis,width=5.35cm,height=4.72cm]
+\draw[color={rgb,255:red,41;green,182;blue,216},line width=0.98pt,dashed] (axis cs:0,0) -- (axis cs:1.5,0);
+\draw[color={rgb,255:red,41;green,182;blue,216},line width=0.98pt,dashed] (axis cs:1.5,0) -- (axis cs:1.5,1.5);
+\draw[color={rgb,255:red,41;green,182;blue,216},line width=0.98pt,dashed] (axis cs:1.5,1.5) -- (axis cs:0,1.5);
+\draw[color={rgb,255:red,41;green,182;blue,216},line width=0.98pt,dashed] (axis cs:0,1.5) -- (axis cs:0,0);
+\draw[color={rgb,255:red,41;green,182;blue,216},line width=0.98pt,dashed] (axis cs:1.5,0) -- (axis cs:2.1,0.35);
+\draw[color={rgb,255:red,41;green,182;blue,216},line width=0.98pt,dashed] (axis cs:2.1,0.35) -- (axis cs:0.6,0.35);
+\draw[color={rgb,255:red,41;green,182;blue,216},line width=0.98pt,dashed] (axis cs:0.6,0.35) -- (axis cs:0,0);
+\draw[color={rgb,255:red,26;green,35;blue,126},line width=1.26pt] (axis cs:0,1.5) -- (axis cs:0.6,1.85);
+\draw[color={rgb,255:red,26;green,35;blue,126},line width=1.26pt] (axis cs:0.6,1.85) -- (axis cs:2.1,1.85);
+\draw[color={rgb,255:red,26;green,35;blue,126},line width=1.26pt] (axis cs:2.1,1.85) -- (axis cs:1.5,1.5);
+\draw[color={rgb,255:red,26;green,35;blue,126},line width=1.26pt] (axis cs:0.6,1.85) -- (axis cs:0.6,0.35);
+\draw[color={rgb,255:red,26;green,35;blue,126},line width=1.26pt] (axis cs:2.1,1.85) -- (axis cs:2.1,0.35);
+\node[anchor=west,inner sep=1pt,font=\small] at (axis cs:0.75,-0.17) {x};
+\node[anchor=west,inner sep=1pt,font=\small] at (axis cs:-0.18,0.75) {x};
+\node[anchor=west,inner sep=1pt,font=\small] at (axis cs:0.08,0.195) {y};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+
+\rep{44pt}{Aire du filet : deux côtés ($xy$ chacun), le dessus ($xy$),
+et l'extrémité éloignée ($x^2$) :}
+
+\blanc{5.0em}{$S = 3xy+x^2$}
+
+\rep{35pt}{Contrainte de volume : $x^2y=144 \Rightarrow y=\dfrac{144}{x^2}$}
+
+\blanc{14.0em}{$S(x) = 3x\left(\dfrac{144}{x^2}\right)+x^2 = \dfrac{432}{x}+x^2$}
+
+\blanc{14.0em}{$S'(x) = -\dfrac{432}{x^2}+2x = 0 \Rightarrow 2x^3=432 \Rightarrow x^3=216 \Rightarrow x=6$}
+
+\rep{35pt}{$S''(x) = \dfrac{864}{x^3}+2 > 0$ pour $x>0$, ce qui
+confirme un minimum.}
+
+\blanc{10.8em}{$y = \dfrac{144}{6^2} = 4$}
+
+\rep{27pt}{Dimensions : $x=6$ m, $y=4$ m (filet minimal $=108$
+$\text{m}^2$)}
+
+\Needspace{5\baselineskip}\num{10)} Utiliser l'algorithme pour l'esquisse de courbes afin d'esquisser
+le graphique de $f(x) = x^3+6x^2+9x = x(x+3)^2$. Identifier
+clairement les points clés. \textbf{[10]}
+
+\textbf{1) Asymptotes ou trous :}
+
+\rep{27pt}{Aucune -- $f(x)$ est un polynôme.}
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\textbf{2) Abscisses et ordonnée à l'origine :}\par $\text{abscisses à l'origine : } x(x+3)^2=0 \Rightarrow x=0,-3$\par \rouge{$\text{ordonnée à l'origine : } f(0)=0$} & ~ \\\hline
+\end{tabular}\end{center}
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\textbf{3) Points critiques :}\par $f'(x) = 3x^2+12x+9 = 3(x+1)(x+3) = 0 \Rightarrow x=-3,-1$\par $f(-3)=0,\ f(-1)=-1+6-9=-4$\par \rouge{$f''(x)=6x+12;\ f''(-3)=-6<0$ (maximum local
+$(-3,0)$); $f''(-1)=6>0$ (minimum local
+$(-1,-4)$)} & \textbf{4) Points d'inflexion :}\par $f''(x)=6x+12=0 \Rightarrow x=-2$\par $f(-2)=-8+24-18=-2$\par \rouge{Point d'inflexion en $(-2,-2)$; concave vers le bas pour
+$x<-2$, concave vers le haut pour $x>-2$} \\\hline
+\end{tabular}\end{center}
+
+\textbf{5/6/7) Tableau de signes :}
+
+\rep{69pt}{$f'>0$ sur $(-\infty,-3)$, $f'<0$ sur $(-3,-1)$,
+$f'>0$ sur $(-1,\infty)$\par
+$f''<0$ sur $(-\infty,-2)$, $f''>0$ sur
+$(-2,\infty)$\par
+Maximum local $(-3,0)$, minimum local $(-1,-4)$, point
+d'inflexion $(-2,-2)$}
+
+\Needspace{12\baselineskip}
+\textbf{8) Tracer le graphique de la fonction}
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,clip=true,clip mode=individual,xmin=-5,xmax=2,ymin=-10,ymax=30,grid=both,xlabel={x},ylabel={y},width=8.07cm,height=7.71cm]
+\ifenseignant
+\node[anchor=west,inner sep=1pt,text=reponse,font=\footnotesize] at (axis cs:-4.6,-8.776) {f(x)};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:-3,0) {(-3,0)};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:-2,-2) {(-2,-2)};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:-1,-4) {(-1,-4)};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:0,0) {(0,0)};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}
+
+\partie{3}{Vecteurs géométriques et algébriques [30]}
+
+\Needspace{5\baselineskip}\num{11)} Étant donné les vecteurs suivants, esquisser ce qui suit
+(valeurs illustratives utilisées ci-dessous : $\vec{a}=[-2,3]$,
+$\vec{b}=[0,-3]$, $\vec{c}=[3,0]$) \textbf{[3]}
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,clip=true,clip mode=individual,xmin=-2.5,xmax=9,ymin=-0.5,ymax=4,xtick=\empty,ytick=\empty,hide axis,width=6.60cm,height=4.09cm]
+\draw[-{Stealth[length=5pt]},color={rgb,255:red,26;green,35;blue,126},line width=1.40pt] (axis cs:1,0) -- (axis cs:-1,3);
+\draw[-{Stealth[length=5pt]},color={rgb,255:red,26;green,35;blue,126},line width=1.40pt] (axis cs:3,3) -- (axis cs:3,0);
+\draw[-{Stealth[length=5pt]},color={rgb,255:red,26;green,35;blue,126},line width=1.40pt] (axis cs:5,2) -- (axis cs:8,2);
+\node[anchor=west,inner sep=1pt,font=\small] at (axis cs:-1.1,1.7) {a};
+\node[anchor=west,inner sep=1pt,font=\small] at (axis cs:2.65,1.5) {b};
+\node[anchor=west,inner sep=1pt,font=\small] at (axis cs:6.4,2.25) {c};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.310\linewidth}|>{\raggedright\arraybackslash}p{0.310\linewidth}|>{\raggedright\arraybackslash}p{0.320\linewidth}|}\hline
+\textbf{a)} $\vec{a}+\vec{c}$\par \rouge{Méthode tête-à-queue : $[-2,3]+[3,0]=[1,3]$} & \textbf{b)} $\vec{b}-\vec{c}$\par \rouge{$[0,-3]-[3,0]=[-3,-3]$} & \textbf{c)} $-0.5\vec{c}+\vec{b}$\par \rouge{$-1.5[1,0]+[0,-3]=[-1.5,-3]$} \\\hline
+\end{tabular}\end{center}
+
+\rep{151pt}{\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,clip=true,clip mode=individual,xmin=-3.5,xmax=1.5,ymin=-0.5,ymax=3.5,xtick=\empty,ytick=\empty,hide axis,title={a + c},title style={font=\footnotesize},width=3.77cm,height=4.09cm,at={(0.00cm,0.00cm)}]
+\ifenseignant
+\draw[-{Stealth[length=5pt]},color={rgb,255:red,26;green,35;blue,126},line width=1.40pt] (axis cs:0,0) -- (axis cs:-2,3);
+\draw[-{Stealth[length=5pt]},color={rgb,255:red,26;green,35;blue,126},line width=1.40pt] (axis cs:-2,3) -- (axis cs:1,3);
+\draw[-{Stealth[length=5pt]},color={rgb,255:red,194;green,24;blue,91},line width=1.54pt] (axis cs:0,0) -- (axis cs:1,3);
+\node[anchor=west,inner sep=1pt,font=\small] at (axis cs:-1.35,1.35) {a};
+\node[anchor=west,inner sep=1pt,font=\small] at (axis cs:-0.4,3.3) {c};
+\node[anchor=west,inner sep=1pt,text={rgb,255:red,194;green,24;blue,91},font=\small] at (axis cs:0.4,1.6) {a+c};
+\fi
+\end{axis}
+\begin{axis}[mmeb,scale only axis,clip=true,clip mode=individual,xmin=-4.5,xmax=1,ymin=-3.5,ymax=0.5,xtick=\empty,ytick=\empty,hide axis,title={b - c},title style={font=\footnotesize},width=3.77cm,height=4.09cm,at={(4.39cm,0.00cm)}]
+\ifenseignant
+\draw[-{Stealth[length=5pt]},color={rgb,255:red,26;green,35;blue,126},line width=1.40pt] (axis cs:0,0) -- (axis cs:0,-3);
+\draw[-{Stealth[length=5pt]},color={rgb,255:red,26;green,35;blue,126},line width=1.40pt] (axis cs:0,-3) -- (axis cs:-3,-3);
+\draw[-{Stealth[length=5pt]},color={rgb,255:red,194;green,24;blue,91},line width=1.54pt] (axis cs:0,0) -- (axis cs:-3,-3);
+\node[anchor=west,inner sep=1pt,font=\small] at (axis cs:0.2,-1.5) {b};
+\node[anchor=west,inner sep=1pt,font=\small] at (axis cs:-1.5,-3.3) {-c};
+\node[anchor=west,inner sep=1pt,text={rgb,255:red,194;green,24;blue,91},font=\small] at (axis cs:-2,-1.3) {b-c};
+\fi
+\end{axis}
+\begin{axis}[mmeb,scale only axis,clip=true,clip mode=individual,xmin=-3,xmax=1,ymin=-3.5,ymax=0.5,xtick=\empty,ytick=\empty,hide axis,title={-0.5c + b},title style={font=\footnotesize},width=3.77cm,height=4.09cm,at={(8.78cm,0.00cm)}]
+\ifenseignant
+\draw[-{Stealth[length=5pt]},color={rgb,255:red,26;green,35;blue,126},line width=1.40pt] (axis cs:0,0) -- (axis cs:0,-3);
+\draw[-{Stealth[length=5pt]},color={rgb,255:red,26;green,35;blue,126},line width=1.40pt] (axis cs:0,-3) -- (axis cs:-1.5,-3);
+\draw[-{Stealth[length=5pt]},color={rgb,255:red,194;green,24;blue,91},line width=1.54pt] (axis cs:0,0) -- (axis cs:-1.5,-3);
+\node[anchor=west,inner sep=1pt,font=\small] at (axis cs:0.2,-1.5) {b};
+\node[anchor=west,inner sep=1pt,font=\small] at (axis cs:-1.4,-3.35) {-0.5c};
+\node[anchor=west,inner sep=1pt,text={rgb,255:red,194;green,24;blue,91},font=\small] at (axis cs:-1.4,-1.3) {-0.5c+b};
+\fi
+\end{axis}
+\end{tikzpicture}
+\end{center}}
+
+\Needspace{5\baselineskip}\num{12)} Dans l'hexagone ABCDEF, les côtés opposés sont parallèles et
+égaux, et $\vec{FC}=2\vec{AB}$. Soit $\vec{AB}=\vec{u}$ et
+$\vec{FA}=\vec{v}$. Exprimer chaque vecteur en fonction de
+$\vec{u}$ et $\vec{v}$. \textbf{[4]}
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,clip=true,clip mode=individual,xmin=-0.5,xmax=4,ymin=-0.5,ymax=1.5,xtick=\empty,ytick=\empty,hide axis,width=8.47cm,height=4.90cm]
+\draw[color={rgb,255:red,26;green,35;blue,126},line width=1.26pt] (axis cs:0,0.5) -- (axis cs:1,1);
+\draw[color={rgb,255:red,26;green,35;blue,126},line width=1.26pt] (axis cs:1,1) -- (axis cs:2.5,1);
+\draw[color={rgb,255:red,26;green,35;blue,126},line width=1.26pt] (axis cs:2.5,1) -- (axis cs:3.5,0.5);
+\draw[color={rgb,255:red,26;green,35;blue,126},line width=1.26pt] (axis cs:3.5,0.5) -- (axis cs:2.5,0);
+\draw[color={rgb,255:red,26;green,35;blue,126},line width=1.26pt] (axis cs:2.5,0) -- (axis cs:1,0);
+\draw[color={rgb,255:red,26;green,35;blue,126},line width=1.26pt] (axis cs:1,0) -- (axis cs:0,0.5);
+\node[anchor=west,inner sep=1pt,font=\small] at (axis cs:0.85,1.18) {A};
+\node[anchor=west,inner sep=1pt,font=\small] at (axis cs:2.45,1.18) {B};
+\node[anchor=west,inner sep=1pt,font=\small] at (axis cs:3.62,0.5) {C};
+\node[anchor=west,inner sep=1pt,font=\small] at (axis cs:2.45,-0.22) {D};
+\node[anchor=west,inner sep=1pt,font=\small] at (axis cs:0.85,-0.22) {E};
+\node[anchor=west,inner sep=1pt,font=\small] at (axis cs:-0.25,0.5) {F};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\textbf{a)} $\vec{CF}$\par \rouge{$\vec{CF}=-\vec{FC}=-2\vec{u}$} & \textbf{b)} $\vec{FB}$\par \rouge{$\vec{FB}=\vec{FA}+\vec{AB}=\vec{u}+\vec{v}$} \\\hline
+\textbf{c)} $\vec{BC}$\par \rouge{De $\vec{FC}=\vec{FA}+\vec{AB}+\vec{BC} \Rightarrow 2\vec{u}=\vec{v}+\vec{u}+\vec{BC} \Rightarrow \vec{BC}=\vec{u}-\vec{v}$} & \textbf{d)} $\vec{DA}$\par \rouge{Les côtés opposés donnent $\vec{CD}=-\vec{FA}=-\vec{v}$, et
+$\vec{AD}=\vec{AB}+\vec{BC}+\vec{CD} = \vec{u}+(\vec{u}-\vec{v})+(-\vec{v})=2\vec{u}-2\vec{v}$, donc
+$\vec{DA}=2\vec{v}-2\vec{u}$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{13)} Étant donné les vecteurs $\vec{a}=[4,-2,1]$,
+$\vec{b}=[1,5,4]$, et $\vec{c}=[-1,-3,0]$, calculer ce qui
+suit si possible. Si ce n'est pas possible, expliquer pourquoi. \textbf{[12]}
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\textbf{a)} $\vec{b}-2\vec{c}$\par $[1,5,4]-2[-1,-3,0]=[1,5,4]-[-2,-6,0]$\par \rouge{$=[3,11,4]$} & \textbf{b)} $|\text{proj}_{\vec{c}}\vec{b}|$\par $\vec{b}\cdot\vec{c}=(1)(-1)+(5)(-3)+(4)(0)=-16$\par \rouge{$|\text{proj}_{\vec{c}}\vec{b}| = \dfrac{|\vec{b}\cdot\vec{c}|}{|\vec{c}|} = \dfrac{16}{\sqrt{10}}\approx5.060$} \\\hline
+\textbf{c)} $\vec{a}\cdot\vec{c}$\par \rouge{$(4)(-1)+(-2)(-3)+(1)(0)=-4+6+0=2$} & \textbf{d)} $(\vec{a})^2+4\vec{b}$\par \rouge{$(\vec{a})^2=\vec{a}\cdot\vec{a}=|\vec{a}|^2=16+4+1=21$, un
+\textbf{scalaire} -- il ne peut pas être additionné au vecteur
+$4\vec{b}$, donc ceci est \textbf{impossible}.} \\\hline
+\textbf{e)} $\vec{a}\times\vec{c}$\par $\vec{a}\times\vec{c} = [(-2)(0)-(1)(-3),\ (1)(-1)-(4)(0),\ (4)(-3)-(-2)(-1)]$\par \rouge{$=[3,-1,-14]$} & \textbf{f)} D'après vos réponses précédentes, $\vec{a}$ et
+$\vec{c}$ forment-ils un angle droit ? Comment le
+savez-vous ?\par \rouge{\textbf{Non} -- d'après (c), $\vec{a}\cdot\vec{c}=2\ne0$, donc
+ils ne sont pas perpendiculaires.} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{14)} Étant donné le parallélogramme suivant $A(3,-1,2)$,
+$B(1,2,-4)$, $C(-1,1,2)$, $D(1,-2,8)$. \textbf{[6]}
+
+\begin{center}
+\begin{tikzpicture}
+\end{tikzpicture}
+\end{center}
+
+\Needspace{5\baselineskip}\textbf{a)} calculer $|\vec{AB}|$
+
+\blanc{14.0em}{$\vec{AB}=[1-3,2-(-1),-4-2]=[-2,3,-6]$}
+
+\rep{35pt}{$|\vec{AB}|=\sqrt{4+9+36}=\sqrt{49}=7$}
+
+\Needspace{5\baselineskip}\textbf{b)} Déterminer l'aire du parallélogramme.
+
+\blanc{14.0em}{$\vec{AD}=[1-3,-2-(-1),8-2]=[-2,-1,6]$}
+
+\blanc{14.0em}{$\vec{AB}\times\vec{AD}=[3(6)-(-6)(-1),\ (-6)(-2)-(-2)(6),\ (-2)(-1)-3(-2)]=[12,24,8]$}
+
+\rep{35pt}{Aire $=|\vec{AB}\times\vec{AD}|=\sqrt{144+576+64}=\sqrt{784}=28$
+unités carrées}
+
+\Needspace{5\baselineskip}\textbf{c)} Calculer la mesure de l'angle A en degrés.
+
+\blanc{14.0em}{$\vec{AB}\cdot\vec{AD}=(-2)(-2)+3(-1)+(-6)(6)=4-3-36=-35$}
+
+\blanc{14.0em}{$|\vec{AD}|=\sqrt{4+1+36}=\sqrt{41}$}
+
+\blanc{14.0em}{$\cos A = \dfrac{-35}{7\sqrt{41}}=-\dfrac{5}{\sqrt{41}}\approx -0.78087$}
+
+\rep{27pt}{$A \approx 141.343^{\circ}$}
+
+\Needspace{5\baselineskip}\num{15)} Une pilote vole selon un cap de $N10^{\circ}O$ avec une vitesse
+par rapport à l'air de 260 km/h. Sa vitesse par rapport au sol réelle est
+de 310 km/h selon un relèvement de $N20^{\circ}E$. Déterminer le module et
+la direction du vent. \textbf{[3]}
+
+\rep{44pt}{En posant que l'Est correspond à $x$ et le Nord à $y$ :
+vitesse par rapport à l'air
+$\vec{v}_{air}=[-260\sin10^{\circ},260\cos10^{\circ}]\approx[-45.149,256.050]$}
+
+\blanc{14.0em}{$\vec{v}_{ground}=[310\sin20^{\circ},310\cos20^{\circ}]\approx[106.026, 291.305]$}
+
+\rep{27pt}{Vent $=\vec{v}_{ground}-\vec{v}_{air}\approx[151.175,35.255]$}
+
+\blanc{14.0em}{$|\vec{v}_{wind}| \approx \sqrt{151.175^2+35.255^2}\approx155.233 \text{ km/h}$}
+
+\rep{56pt}{Relèvement $=\arctan\left(\dfrac{151.175}{35.255}\right)\approx 76.9^{\circ}$ à l'est du nord\par
+Le vent est d'environ \textbf{155.233 km/h selon un relèvement de}
+$N76.9^{\circ}E$}
+
+\Needspace{5\baselineskip}\num{16)} Étant donné que $|\vec{u}|=10$ et $|\vec{v}|=6$ et
+que l'angle entre $\vec{u}$ et $\vec{v}$ est de $40^{\circ}$,
+déterminer une expression pour un vecteur unitaire dans la direction de
+$\vec{u}+\vec{v}$ \textbf{[2]}
+
+\rep{44pt}{En plaçant $\vec{u}$ le long de l'axe des $x$ positif :
+$\vec{u}=[10,0]$, $\vec{v}=[6\cos40^{\circ},6\sin40^{\circ}]$}
+
+\blanc{14.0em}{$\vec{u}+\vec{v}=[10+6\cos40^{\circ},\ 6\sin40^{\circ}]\approx[14.596,3.857]$}
+
+\blanc{14.0em}{$|\vec{u}+\vec{v}|=\sqrt{|\vec{u}|^2+|\vec{v}|^2+2|\vec{u}||\vec{v}| \cos40^{\circ}}\approx15.097$}
+
+\rep{35pt}{Vecteur unitaire $\approx\dfrac{1}{15.097}[14.596,3.857]\approx [0.967,0.256]$}
+
+\partie{4}{Droites et plans [20]}
+
+\Needspace{5\baselineskip}\num{17)} Déterminer l'équation vectorielle de chacune des droites
+suivantes \textbf{[4]}
+
+\Needspace{5\baselineskip}\textbf{a)} la droite passant par les points $P(2,5,4)$ et
+$Q(-3,1,5)$
+
+\blanc{11.7em}{$\vec{m}=\vec{PQ}=[-5,-4,1]$}
+
+\rep{27pt}{$[x,y,z]=[2,5,4]+t[-5,-4,1]$}
+
+\Needspace{5\baselineskip}\textbf{b)} Ayant la même abscisse à l'origine que $[x,y,z] = [3,0,0]+t[4,-4,1]$ et la même cote à l'origine que $[x,y,z] = [6,-2,-3]+t[3,-1,8]$
+
+\rep{44pt}{L'abscisse à l'origine de la droite 1 : en posant $y=0 \Rightarrow t=0$, ce qui donne $(3,0,0)$ (le point donné lui-même).}
+
+\blanc{14.0em}{$\text{La cote à l'origine de la droite 2 : } x=0 \Rightarrow 6+3t=0 \Rightarrow t=-2;\ y=-2-(-2)=0\ \checkmark;\ z=-3+8(-2)=-19$}
+
+\rep{27pt}{Nouvelle droite passant par $(3,0,0)$ et $(0,0,-19)$ :
+$[x,y,z]=[3,0,0]+t[-3,0,-19]$}
+
+\Needspace{5\baselineskip}\num{18)} Déterminer l'équation vectorielle et l'équation scalaire de
+chacun des plans suivants \textbf{[4]}
+
+\Needspace{5\baselineskip}\textbf{a)} le plan passant par les points $P(4,-2,2)$,
+$Q(-1,6,8)$, et $R(-2,-2,14)$.
+
+\blanc{14.0em}{$\vec{PQ}=[-5,8,6],\quad \vec{PR}=[-6,0,12]$}
+
+\rep{27pt}{$[x,y,z]=[4,-2,2]+s[-5,8,6]+t[-6,0,12]$}
+
+\blanc{14.0em}{$\vec{n}=\vec{PQ}\times\vec{PR}=[96,24,48]=24[4,1,2]$}
+
+\blanc{14.0em}{$4x+y+2z+D=0,\ 4(4)-2+2(2)+D=0 \Rightarrow D=-18$}
+
+\rep{27pt}{$4x+y+2z-18=0$}
+
+\Needspace{5\baselineskip}\textbf{b)} le plan parallèle au plan $xy$ et passant par le point
+$P(4,-2,7)$.
+
+\rep{48pt}{$[x,y,z]=[4,-2,7]+s[1,0,0]+t[0,1,0]$\par
+$z-7=0$}
+
+\Needspace{5\baselineskip}\num{19)} Résoudre les systèmes d'équations suivants. S'il s'agit d'un
+système incompatible, en fournir la preuve et expliquer comment vous le
+savez.
+
+\Needspace{5\baselineskip}\textbf{a)} $\ell_1:[x,y,z]=[-2,0,-3]+s[5,1,3]$, $\ell_2:[x,y,z] = [5,8,-6]+t[-1,2,-3]$ \textbf{[4]}
+
+\blanc{14.0em}{$-2+5s=5-t,\quad s=8+2t,\quad -3+3s=-6-3t$}
+
+\rep{44pt}{À partir de la première et de la troisième équation : $5s+t=7$ et
+$s+t=-1$. En substituant $s=8+2t$ dans $s+t=-1$, on
+obtient $t=-3,\ s=2$, ce qui satisfait aussi $5s+t=7$.}
+
+\blanc{14.0em}{$x=-2+5(2)=8,\ y=0+2=2,\ z=-3+3(2)=3$}
+
+\rep{27pt}{Les droites \textbf{se croisent} (système compatible) en $(8,2,3)$.}
+
+\Needspace{5\baselineskip}\textbf{b)} $\pi_1: x-5y+2z-10=0$, $\pi_2: x+7y-2z+6=0$,
+$\pi_3: 8x+5y+z-20=0$ \textbf{[4]}
+
+\blanc{14.0em}{$\pi_1: x=10+5y-2z;\ \text{en substituant dans }\pi_2 \Rightarrow 12y-4z+16=0 \Rightarrow z=3y+4$}
+
+\rep{82pt}{$\text{en substituant les deux dans }\pi_3 \Rightarrow 60+45y-15z=0 \Rightarrow z=3y+4$ (identique à la relation ci-dessus)\par
+$\pi_3$ est dépendant de $\pi_1,\pi_2$ -- les trois plans
+partagent une \textbf{droite d'intersection}, et non un point unique.}
+
+\blanc{14.0em}{$\text{Soit } y=t:\ z=3t+4,\ x=10+5t-2(3t+4)=2-t$}
+
+\rep{27pt}{Droite d'intersection : $[x,y,z]=[2,0,4]+t[-1,1,3]$ (c'est un
+système \textbf{compatible})}
+
+\Needspace{5\baselineskip}\num{20)} Déterminer la distance entre le point $P(7,-3,2)$ et le
+plan $2x+4y-3z-9=0$. \textbf{[4]}
+
+\blanc{14.0em}{$d = \dfrac{|2(7)+4(-3)-3(2)-9|}{\sqrt{2^2+4^2+(-3)^2}} = \dfrac{|-13|}{\sqrt{29}}$}
+
+\rep{35pt}{$d = \dfrac{13}{\sqrt{29}} \approx 2.414$ unités}
+
+\soustitre{Corrigé}
+
+\textbf{1)a)} $12x^2+\dfrac{12}{x^2}$ \textbf{b)} $\dfrac{-3(2x^2+1)} {(2x^2+4x-1)^2}$ \textbf{c)} $(x-2)^2(x^2+9)^3(11x^2-16x+27)$ \textbf{d)}
+$\dfrac{3}{2\sqrt{3x+4}}$ \textbf{e)} $2(6^x)\ln6$ \textbf{f)}
+$3\sec^2x$ \textbf{g)} $e^{3x}[2\cos(2x)+3\sin(2x)]$ \textbf{h)}
+$-4\sin(8x)$
+\textbf{2)} $y=-\dfrac{4}{3}x+\dfrac{4}{3}$
+\textbf{3)} parabole passant par $(-3,0)$ et $(-1,0)$
+\textbf{4)} courbe cubique avec extremums locaux en $x=\pm2$
+\textbf{5)a)} $k\approx-0.01675$ \textbf{b)} $\approx-1.446$ kg/semaine
+\textbf{6)a)} $b=3,c=2$ \textbf{b)} maximum local $(-2,6)$, minimum
+local $(0,2)$
+\textbf{7)} $x=0$ ni l'un ni l'autre; $x\approx-4.328$ minimum
+local
+\textbf{8)} maximum local $(-2,8)$, inflexion $(0,4)$, minimum
+local $(2,0)$
+\textbf{9)} $x=6$ m, $y=4$ m
+\textbf{10)} maximum local $(-3,0)$, point d'inflexion $(-2,-2)$,
+minimum local $(-1,-4)$, abscisses/ordonnée à l'origine
+$(0,0),(-3,0)$
+\textbf{11)a)} $[1,3]$ \textbf{b)} $[-3,-3]$ \textbf{c)} $[-1.5,-3]$
+\textbf{12)a)} $-2\vec{u}$ \textbf{b)} $\vec{u}+\vec{v}$ \textbf{c)}
+$\vec{u}-\vec{v}$ \textbf{d)} $2\vec{v}-2\vec{u}$
+\textbf{13)a)} $[3,11,4]$ \textbf{b)} $\approx5.060$ \textbf{c)} $2$
+\textbf{d)} impossible (scalaire + vecteur) \textbf{e)} $[3,-1,-14]$ \textbf{f)}
+non
+\textbf{14)a)} $7$ \textbf{b)} $28$ unités carrées \textbf{c)}
+$\approx141.343^{\circ}$
+\textbf{15)} $\approx155.233$ km/h selon $N76.9^{\circ}E$
+\textbf{16)} $\approx[0.967,0.256]$
+\textbf{17)a)} $[x,y,z]=[2,5,4]+t[-5,-4,1]$ \textbf{b)}
+$[x,y,z]=[3,0,0]+t[-3,0,-19]$
+\textbf{18)a)} $4x+y+2z-18=0$ \textbf{b)} $z-7=0$
+\textbf{19)a)} se croisent en $(8,2,3)$ \textbf{b)} droite d'intersection
+$[x,y,z]=[2,0,4]+t[-1,1,3]$
+\textbf{20)} $\dfrac{13}{\sqrt{29}}\approx2.414$ unités
+
+\end{document}

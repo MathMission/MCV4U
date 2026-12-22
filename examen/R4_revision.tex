@@ -1,0 +1,241 @@
+\documentclass{mmebernatchez}
+\lecon{Révision}\titrelecon{Droites et plans}\typedoc{Révision d'examen}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\soustitre{Révision de l'examen de vecteurs -- Unité 6 : droites et plans}
+
+\Needspace{5\baselineskip}\num{1)} Écrire les équations vectorielle et paramétrique de chaque droite.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\textbf{a)} $\vec{m} = [3,5]$, $P(4,-5)$\par \rouge{$[x,y] = [4,-5] + t[3,5]$}\par \rouge{$\ell: \begin{cases} x = 4+3t \\ y = -5+5t \end{cases}$} & \textbf{b)} $\vec{m} = [3,7,-2]$, $P(-6,2,1)$\par \rouge{$[x,y,z] = [-6,2,1] + t[3,7,-2]$}\par \rouge{$\ell: \begin{cases} x = -6+3t \\ y = 2+7t \\ z = 1-2t \end{cases}$} \\\hline
+\textbf{c)} perpendiculaire au plan $yz$ et passant par $(0,1,2)$\par \rouge{Un vecteur perpendiculaire au plan $yz$ est parallèle à l'axe
+$x$ : $\vec{m} = [1,0,0]$}\par $[x,y,z] = [0,1,2] + t[1,0,0]$\par \rouge{$\ell: \begin{cases} x = t \\ y = 1 \\ z = 2 \end{cases}$} & \textbf{d)} passant par les points $A(4,-5,3)$ et $B(3,-7,1)$\par $\vec{m} = \vec{AB} = [-1,-2,-2] = -1[1,2,2]$\par \rouge{$[x,y,z] = [4,-5,3] + t[1,2,2]$}\par \rouge{$\ell: \begin{cases} x = 4+t \\ y = -5+2t \\ z = 3+2t \end{cases}$} \\\hline
+\textbf{e)} passant par les points $A(1,-3,2)$ et $B(9,2,0)$\par $\vec{m} = \vec{AB} = [8,5,-2]$\par \rouge{$[x,y,z] = [1,-3,2] + t[8,5,-2]$}\par \rouge{$\ell: \begin{cases} x = 1+8t \\ y = -3+5t \\ z = 2-2t \end{cases}$} & \textbf{f)} parallèle à l'axe $y$ et contenant le point $(1,3,5)$\par \rouge{$[x,y,z] = [1,3,5] + t[0,1,0]$}\par \rouge{$\ell: \begin{cases} x = 1 \\ y = 3+t \\ z = 5 \end{cases}$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{2)} Une droite est définie par l'équation $[x,y,z] = [-2,3,7] + t[3,-2,5]$. Écrire les équations
+paramétriques de la droite et déterminer si elle contient le point $(10,-5,22)$.
+
+\rep{27pt}{$\ell: \begin{cases} x = -2+3t \\ y = 3-2t \\ z = 7+5t \end{cases}$}
+
+\blanc{14.0em}{$10 = -2+3t \Rightarrow t=4,\quad -5 = 3-2t \Rightarrow t=4,\quad 22 = 7+5t \Rightarrow t=3$}
+
+\rep{44pt}{Les trois valeurs de $t$ ne concordent pas ($4,4,3$), donc le point n'est \textbf{PAS} sur la
+droite.}
+
+\Needspace{5\baselineskip}\num{3)} Quelle paire de droites représentées par des équations vectorielles sont confondues?
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\textbf{A} $[x,y] = [-2,5] + s[2,-1]$\par $\phantom{A}\ [x,y] = [12,-30] + t[5,-7]$ & \textbf{B} $[x,y] = [4,-1] + s[-3,5]$\par $\phantom{B}\ [x,y] = [-2,9] + t[-3,5]$ \\\hline
+\textbf{C} $[x,y] = [0,0] + s[1,1]$\par $\phantom{C}\ [x,y] = [-1,1] + t[1,-1]$ & \textbf{D} $[x,y] = [5,4] + s[2,-4]$\par $\phantom{D}\ [x,y] = [9,-8] + t[2,-4]$ \\\hline
+\end{tabular}\end{center}
+
+\rep{82pt}{Les options \textbf{B} et \textbf{D} ont toutes deux des vecteurs directeurs identiques dans leurs deux droites,
+donc les deux sont au moins parallèles.\par
+Vérifions \textbf{B} : le point $(4,-1)$ est-il sur la seconde droite, $[x,y] = [-2,9] + t[-3,5]$?}
+
+\blanc{14.0em}{$4 = -2-3t \Rightarrow t=-2,\quad -1 = 9+5t \Rightarrow t=-2$}
+
+\rep{103pt}{Les deux équations donnent $t=-2$, donc $(4,-1)$ est aussi sur la seconde droite, et les
+deux droites de \textbf{B} sont confondues.\par
+(Vérifier \textbf{D} de la même façon montrerait que les deux droites sont parallèles mais distinctes, pas
+confondues.)\par
+La réponse est \textbf{B}.}
+
+\Needspace{5\baselineskip}\num{4)} Une droite passe par le point $(4,-3)$ avec le vecteur directeur $\vec{m} = [1,5]$
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.310\linewidth}|>{\raggedright\arraybackslash}p{0.310\linewidth}|>{\raggedright\arraybackslash}p{0.320\linewidth}|}\hline
+\textbf{a)} Déterminer les équations paramétriques de la droite.\par \rouge{$\ell: \begin{cases} x = 4+t \\ y = -3+5t \end{cases}$} & \textbf{b)} Quel point de la droite correspond à la valeur du paramètre $t=2$?\par $x=4+2=6,\quad y=-3+5(2)=7$\par \rouge{$(6,7)$} & \textbf{c)} La droite contient-elle le point $P(3,-7)$?\par $3=4+t \Rightarrow t=-1,\quad -7=-3+5t \Rightarrow t=-\dfrac{4}{5}$\par \rouge{Les deux valeurs de $t$ ne concordent pas, donc \textbf{non}.} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{5)} Considérer les droites
+
+$\ell_1:[x,y] = [1,4] + t[-7,2]$
+
+$\ell_2:[x,y] = [-2,6] + t[a,9]$
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\textbf{a)} Pour quelle valeur de $a$ les droites sont-elles parallèles?\par \rouge{Parallèles si $\vec{m_1} = k\vec{m_2}$ pour un certain scalaire $k$ :}\par $2 = 9k \Rightarrow k = \dfrac{2}{9}$\par $-7 = ka = \dfrac{2}{9}a$\par \rouge{$a = -\dfrac{63}{2}$} & \textbf{b)} Pour quelle valeur de $a$ les droites sont-elles perpendiculaires?\par \rouge{Perpendiculaires si $\vec{m_1} \cdot \vec{m_2} = 0$ :}\par $-7a + 2(9) = 0$\par \rouge{$a = \dfrac{18}{7}$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{6)} Écrire une équation vectorielle de la droite passant par $P(9,-1)$ et perpendiculaire à
+$[x,y] = [1,-2] + t[6,-7]$
+
+\rep{65pt}{Un vecteur perpendiculaire à $[6,-7]$ (échanger les coordonnées, inverser un signe) est
+$\vec{n} = [7,6]$\par
+$[x,y] = [9,-1] + t[7,6]$}
+
+\Needspace{5\baselineskip}\num{7)} Écrire les équations vectorielle, paramétrique et scalaire de chaque plan.
+
+\Needspace{5\baselineskip}\textbf{a)} contient les points $D(1,7,2)$, $E(4,0,-1)$ et $F(1,2,3)$
+
+\blanc{14.0em}{$\vec{m_1} = \vec{DE} = [3,-7,-3],\quad \vec{m_2} = \vec{DF} = [0,-5,1]$}
+
+\rep{48pt}{$[x,y,z] = [1,7,2] + s[3,-7,-3] + t[0,-5,1]$\par
+$\pi: \begin{cases} x = 1+3s \\ y = 7-7s-5t \\ z = 2-3s+t \end{cases}$}
+
+\blanc{14.0em}{$\vec{n} = \vec{m_1} \times \vec{m_2} = [-22,-3,-15] = -1[22,3,15]$}
+
+\blanc{14.0em}{$22x+3y+15z+D=0,\quad 22(1)+3(7)+15(2)+D=0 \Rightarrow D=-73$}
+
+\rep{27pt}{$22x+3y+15z-73=0$}
+
+\Needspace{5\baselineskip}\textbf{b)} parallèle au plan $xz$ et passant par le point $Q(2,-3,4)$
+
+\rep{90pt}{Deux vecteurs directeurs dans le plan $xz$ : $\vec{m_1}=[1,0,0]$, $\vec{m_2}=[0,0,1]$\par
+$[x,y,z] = [2,-3,4] + s[1,0,0] + t[0,0,1]$\par
+$\pi: \begin{cases} x = 2+s \\ y = -3 \\ z = 4+t \end{cases}$\par
+$y = -3$}
+
+\Needspace{5\baselineskip}\textbf{c)} contient le point $(3,-5,1)$ et est parallèle à $[x,y,z] = [-5,2,-5] + t[3,-1,1] + s[1,1,1]$
+
+\rep{48pt}{$[x,y,z] = [3,-5,1] + s[3,-1,1] + t[1,1,1]$\par
+$\pi: \begin{cases} x = 3+3s+t \\ y = -5-s+t \\ z = 1+s+t \end{cases}$}
+
+\blanc{14.0em}{$\vec{n} = [3,-1,1] \times [1,1,1] = [-2,-2,4] = -2[1,1,-2]$}
+
+\blanc{14.0em}{$x+y-2z+D=0,\quad 3-5-2+D=0 \Rightarrow D=4$}
+
+\rep{27pt}{$x+y-2z+4=0$}
+
+\Needspace{5\baselineskip}\num{8)} Déterminer les abscisse, ordonnée et cote à l'origine de chaque plan
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\textbf{a)} $2x+4y-6z=24$\par $\text{abscisse à l'origine : } 2x=24 \Rightarrow x=12$\par $\text{ordonnée à l'origine : } 4y=24 \Rightarrow y=6$\par $\text{cote à l'origine : } -6z=24 \Rightarrow z=-4$\par \rouge{$(12,0,0),\ (0,6,0),\ (0,0,-4)$} & \textbf{b)} $[x,y,z] = [12,-9,4] + s[2,-1,-2] + t[3,-3,12]$\par $\vec{n} = [2,-1,-2]\times[3,-3,12] = [-18,-30,-3] = -3[6,10,1]$\par $6x+10y+z+D=0,\ 6(12)+10(-9)+4+D=0 \Rightarrow D=14$\par \rouge{$6x+10y+z+14=0$}\par $\text{abscisse à l'origine : } x=-\dfrac{7}{3};\quad \text{ordonnée à l'origine : } y=-\dfrac{7}{5};\quad \text{cote à l'origine : } z=-14$\par \rouge{$\left(-\dfrac{7}{3},0,0\right),\ \left(0,-\dfrac{7}{5},0\right),\ (0,0,-14)$} \\\hline
+\textbf{c)} $7x-3z+42=0$\par $\text{abscisse à l'origine : } 7x+42=0 \Rightarrow x=-6$\par \rouge{$\text{ordonnée à l'origine : aucune}$ (l'équation ne contient aucun terme en $y$)}\par $\text{cote à l'origine : } -3z+42=0 \Rightarrow z=14$\par \rouge{$(-6,0,0),\ \text{aucune},\ (0,0,14)$} & ~ \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{9)} Déterminer si le point $P(3,-6,-1)$ est contenu dans le plan $[x,y,z] = [2,1,-3] + s[5,3,1] + t[6,-4,3]$
+
+\blanc{14.0em}{$\vec{n} = [5,3,1]\times[6,-4,3] = [13,-9,-38]$}
+
+\blanc{14.0em}{$13x-9y-38z+D=0,\ 13(2)-9(1)-38(-3)+D=0 \Rightarrow D=-131$}
+
+\rep{27pt}{Équation scalaire : $13x-9y-38z-131=0$}
+
+\blanc{14.0em}{$\text{Vérification pour } P(3,-6,-1):\ 13(3)-9(-6)-38(-1)-131 = 39+54+38-131 = 0$}
+
+\rep{27pt}{\textbf{Oui}, $P$ est sur le plan.}
+
+\Needspace{5\baselineskip}\num{10)} Déterminer si le point $A(1,3,7)$ se trouve sur le plan $3x-2y+z=4$.
+
+\blanc{10.3em}{$3(1)-2(3)+7 = 3-6+7 = 4$}
+
+\rep{27pt}{$\text{MG} = \text{MD} = 4$, donc \textbf{oui}, $A$ est sur le plan.}
+
+\Needspace{5\baselineskip}\num{11)} Écrire l'équation scalaire du plan ayant $\vec{n} = [2,-4,3]$ et contenant le point
+$R(3,-5,1)$.
+
+\blanc{14.0em}{$2x-4y+3z+D=0,\ 2(3)-4(-5)+3(1)+D=0 \Rightarrow D=-29$}
+
+\rep{27pt}{$2x-4y+3z-29=0$}
+
+\Needspace{5\baselineskip}\num{12)} Écrire l'équation scalaire de ce plan $[x,y,z] = [2,1,4] + t[-2,5,3] + s[1,0,-5]$
+
+\blanc{14.0em}{$\vec{n} = [-2,5,3]\times[1,0,-5] = [-25,-7,-5] = -1[25,7,5]$}
+
+\blanc{14.0em}{$25x+7y+5z+D=0,\ 25(2)+7(1)+5(4)+D=0 \Rightarrow D=-77$}
+
+\rep{27pt}{$25x+7y+5z-77=0$}
+
+\Needspace{5\baselineskip}\num{13)} Écrire l'équation scalaire du plan qui contient les points $A(1,2,3)$, $B(2,3,4)$ et
+$C(4,5,5)$
+
+\blanc{14.0em}{$\vec{m_1} = \vec{AB} = [1,1,1],\quad \vec{m_2} = \vec{AC} = [3,3,2]$}
+
+\blanc{14.0em}{$\vec{n} = \vec{m_1}\times\vec{m_2} = [-1,1,0]$}
+
+\blanc{14.0em}{$x-y+D=0,\ 1-2+D=0 \Rightarrow D=1$}
+
+\rep{27pt}{$x-y+1=0$}
+
+\Needspace{5\baselineskip}\num{14)} Déterminer si les droites de chaque paire se croisent. Si elles se croisent, trouver le point
+d'intersection. Si ce n'est pas le cas, expliquer pourquoi.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\textbf{a)} $\ell_1: [x,y] = [-1,-4] + t[1,-1]$, $\ell_2: \begin{cases} x = 3-2s \\ y = -1+3s \end{cases}$\par \rouge{Non parallèles ($\vec{m_1} \ne k\vec{m_2}$), donc elles se croisent.}\par $-1+t=3-2s \Rightarrow t+2s=4$\par $-4-t=-1+3s \Rightarrow -t-3s=3$\par \rouge{En additionnant les deux équations : $-s=7 \Rightarrow s=-7$, puis $t=4-2(-7)=18$}\par $x=3-2(-7)=17,\quad y=-1+3(-7)=-22$\par \rouge{Point d'intersection : $(17,-22)$} & \textbf{b)} $\ell_1: [x,y,z] = [3,-2,3] + t[-1,1,2]$, $\ell_2: [x,y,z] = [1,-1,4] + s[1,1,4]$\par \rouge{Non parallèles, donc elles se croisent en un point ou sont gauches.}\par $3-t=1+s,\ -2+t=-1+s,\ 3+2t=4+4s$\par \rouge{En résolvant les deux premières équations, on obtient $t=\dfrac{3}{2}$, $s=\dfrac{1}{2}$,
+qui satisfont aussi la troisième équation.}\par $x=1+\dfrac{1}{2}=\dfrac{3}{2},\ y=-1+\dfrac{1}{2}=-\dfrac{1}{2},\ z=4+4\left(\dfrac{1}{2}\right)=6$\par \rouge{Point d'intersection : $\left(\dfrac{3}{2},-\dfrac{1}{2},6\right)$} \\\hline
+\textbf{c)} $\ell_1: [x,y,z] = [3,-3,0] + t[3,-1,1]$, $\ell_2: [x,y,z] = [4,0,4] + s[-1,1,1]$\par \rouge{Non parallèles. On égale : $3+3t=4-s$, $-3-t=s$, $t=4+s$}\par $3t+s=1,\ -t-s=3$\par \rouge{En additionnant : $2t=4 \Rightarrow t=2$, puis $s=-5$ à partir de la seconde équation}\par $\text{Vérification : } t-s = 2-(-5) = 7,\ \text{mais la troisième équation exige } t-s=4$\par \rouge{$7 \ne 4$, donc les droites sont \textbf{gauches}; il n'y a pas d'intersection.} & \textbf{d)} $\ell_1: x=1+3t,\ y=5t,\ z=4t-3$, $\ell_2: [x,y,z] = [0,-9,-1] + s[-1,2,-3]$\par \rouge{Non parallèles. On égale : $3t+s=-1$, $5t-2s=-9$, $4t+3s=2$}\par $2\times(3t+s=-1) \Rightarrow 6t+2s=-2;\ \text{additionner à } 5t-2s=-9 \Rightarrow 11t=-11 \Rightarrow t=-1$\par \rouge{Ensuite $s=2$ à partir de la première équation; en vérifiant la troisième équation,
+$4(-1)+3(2)=2$, ce qui concorde.}\par $x=-s=-2,\ y=-9+2s=-5,\ z=-1-3s=-7$\par \rouge{Point d'intersection : $(-2,-5,-7)$} \\\hline
+\textbf{e)} $\ell_1: [x,y,z] = [3,-3,0] + t[3,-1,1]$, $\ell_2: [x,y,z] = [6,-4,1] + s[6,-2,2]$\par \rouge{$\vec{m_2} = 2\vec{m_1}$, donc les droites sont parallèles. Vérifions si $(3,-3,0)$ est
+sur $\ell_2$ :}\par $6+6s=3,\ -4-2s=-3,\ 1+2s=0 \Rightarrow s=-\dfrac{1}{2}$ dans les trois équations\par \rouge{Puisque la même valeur de $s$ fonctionne dans les trois équations, les droites sont
+\textbf{parallèles et confondues} (infinité de solutions).} & ~ \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{15)} Déterminer si chaque droite croise le plan. Si oui, donner la solution.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\textbf{a)} $\ell: [x,y,z] = [8,-1,4] + t[3,0,-1]$, $\pi: x+y-z=6$\par $(8+3t)+(-1)-(4-t)=6 \Rightarrow 4t+3=6 \Rightarrow t=\dfrac{3}{4}$\par \rouge{$x=8+3\left(\dfrac{3}{4}\right)=\dfrac{41}{4},\ y=-1,\ z=4-\dfrac{3}{4}=\dfrac{13}{4}$}\par \rouge{Point d'intersection : $\left(\dfrac{41}{4},-1,\dfrac{13}{4}\right)$} & \textbf{b)} $\ell: [x,y,z] = [4,2,5] + t[-1,-2,-2]$, $\pi: 2x+3y-4z=-7$\par $2(4-t)+3(2-2t)-4(5-2t)=-7 \Rightarrow -6+0t=-7$\par \rouge{$0=-1$ n'est jamais vrai, donc la droite \textbf{ne} croise \textbf{pas} le plan; elle est parallèle
+et distincte.} \\\hline
+\textbf{c)} $\ell: [x,y,z] = [1,13,2] + t[1,1,-1]$, $\pi: 3x-y+2z+6=0$\par $3(1+t)-(13+t)+2(2-t)+6=0 \Rightarrow 0+0t=0$\par \rouge{Ceci est toujours vrai, donc il y a une \textbf{infinité d'intersections}; la droite est contenue dans
+le plan (parallèle et confondue).} & \textbf{d)} $\ell: x=3+2t,\ y=-3+3t,\ z=-3+2t$, $\pi: 4x-2y+z=19$\par $4(3+2t)-2(-3+3t)+(-3+2t)=19 \Rightarrow 15+4t=19 \Rightarrow t=1$\par \rouge{$x=3+2=5,\ y=-3+3=0,\ z=-3+2=-1$}\par \rouge{Point d'intersection : $(5,0,-1)$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{16)} Indiquer les intersections de chacun des systèmes d'équations suivants. S'il n'y a pas de
+solution, bien préciser comment on le sait et décrire le scénario qui conduit à l'absence de solution.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\textbf{a)} $\pi_1: 3x+2y+5z=4$, $\pi_2: 4x-3y+z=-1$\par \rouge{Les normales $[3,2,5]$ et $[4,-3,1]$ ne sont pas parallèles, donc les plans se
+croisent en une droite.}\par $5\times\pi_2: 20x-15y+5z=-5;\ \text{soustraire } \pi_1 \Rightarrow -17x+17y=9$\par \rouge{Soit $x=t$ : $y=\dfrac{9}{17}+t$, et en substituant de nouveau dans $\pi_1$, on
+obtient $z=\dfrac{10}{17}-t$.}\par \rouge{Droite d'intersection : $[x,y,z] = \left[\dfrac{10}{17},\dfrac{19}{17},0\right] + t[-1,-1,1]$} & \textbf{b)} $\pi_1: 3x+2y+5z=4$, $\pi_2: 6x+4y+10z=3$\par \rouge{La normale de $\pi_2$ est exactement $2\times$ la normale de $\pi_1$, donc les
+plans sont parallèles.}\par $2\times\pi_1 \Rightarrow 6x+4y+10z=8,\ \text{mais le membre de droite de } \pi_2 \text{ est } 3 \ne 8$\par \rouge{Les plans sont \textbf{parallèles et distincts}; il n'y a \textbf{aucune solution}.} \\\hline
+\textbf{c)} $\pi_1: 4x+2y+3z=5$, $\pi_2: x-6y+z=14$, $\pi_3: -5x-14y+2z=11$\par $3\times\pi_2: 3x-18y+3z=42;\ \pi_1 - (3\times\pi_2) \Rightarrow x+20y=-37$\par $2\times\pi_2: 2x-12y+2z=28;\ (2\times\pi_2)-\pi_3 \Rightarrow 7x+2y=17$\par \rouge{$7\times(x+20y=-37) \Rightarrow 7x+140y=-259$; en soustrayant $7x+2y=17$, on obtient
+$138y=-276 \Rightarrow y=-2$}\par $7x+2(-2)=17 \Rightarrow x=3$\par $4(3)+2(-2)+3z=5 \Rightarrow z=-1$\par \rouge{Point d'intersection : $(3,-2,-1)$} & \textbf{d)} $\pi_1: 2x+y-z=3$, $\pi_2: x+y=2$, $\pi_3: x-z=1$\par \rouge{À partir de $\pi_2$ : $y=2-x$; à partir de $\pi_3$ : $z=x-1$}\par $2x+(2-x)-(x-1)=3 \Rightarrow 0x+3=3$, toujours vrai\par \rouge{Les trois plans se croisent en une droite. Soit $x=1+t$ : $y=1-t$, $z=t$.}\par \rouge{Droite d'intersection : $[x,y,z] = [1,1,0] + t[1,-1,1]$} \\\hline
+\textbf{e)} $\pi_1: x+3y+3z=8$, $\pi_2: x-y+3z=4$, $\pi_3: 2x+6y+6z=16$\par \rouge{$\pi_3 = 2\times\pi_1$, donc $\pi_1$ et $\pi_3$ sont confondus; seuls
+$\pi_1$ et $\pi_2$ doivent être résolus.}\par $\pi_1 - \pi_2 \Rightarrow 4y=4 \Rightarrow y=1$\par \rouge{Soit $z=t$ : à partir de $\pi_1$, $x+3+3t=8 \Rightarrow x=5-3t$}\par \rouge{Droite d'intersection : $[x,y,z] = [5,1,0] + t[-3,0,1]$} & \textbf{f)} $\pi_1: 3x+5y-2z=8$, $\pi_2: -2x-3y+4z=2$, $\pi_3: 7x+11y-10z=21$\par $2\times\pi_1+\pi_2 \Rightarrow 4x+7y=18$\par $5\times\pi_1-\pi_3 \Rightarrow 8x+14y=19$\par \rouge{$2\times(4x+7y=18) \Rightarrow 8x+14y=36$, ce qui contredit $8x+14y=19$
+($0=17$).}\par \rouge{\textbf{Système incohérent}; les trois plans se croisent deux à deux (en trois droites distinctes)
+sans point commun.} \\\hline
+\textbf{g)} $\pi_1: x+3y-5z=-1$, $\pi_2: 3x+9y-15z=-3$, $\pi_3: 5x+15y-25z=5$\par \rouge{$\pi_2 = 3\times\pi_1$, donc $\pi_1$ et $\pi_2$ sont confondus.}\par \rouge{La normale de $\pi_3$ est aussi parallèle à celle de $\pi_1$ ($[5,15,-25]= 5[1,3,-5]$), mais $5\times(-1) = -5 \ne 5$, donc $\pi_3$ est parallèle et distinct de
+$\pi_1$/$\pi_2$.}\par \rouge{\textbf{Système incohérent}; les plans 1 et 2 sont confondus, mais le plan 3 est parallèle et
+distinct.} & ~ \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{17)} Trouver l'angle entre
+
+$\pi_1: 3x-6y-2z=15$
+
+$\pi_2: 2x+y-2z=5$
+
+\blanc{14.0em}{$\cos\theta = \dfrac{\vec{n_1}\cdot\vec{n_2}}{|\vec{n_1}||\vec{n_2}|} = \dfrac{3(2)+(-6)(1)+(-2)(-2)}{\sqrt{49}\sqrt{9}} = \dfrac{4}{21}$}
+
+\rep{27pt}{$\theta \approx 79^{\circ}$}
+
+\Needspace{5\baselineskip}\num{18)} Déterminer la plus courte distance entre le point $P(3,-4,6)$ et le plan $2x+3y-4z=8$
+
+\rep{27pt}{$\vec{n} = [2,3,-4]$. Choisissons un point sur le plan, par exemple $Q(0,0,-2)$.}
+
+\blanc{14.0em}{$\vec{PQ} = [0-3,0-(-4),-2-6] = [-3,4,-8]$}
+
+\blanc{14.0em}{$d = \dfrac{|\vec{PQ}\cdot\vec{n}|}{|\vec{n}|} = \dfrac{|-3(2)+4(3)+(-8)(-4)|}{\sqrt{29}}$}
+
+\rep{35pt}{$d = \dfrac{38}{\sqrt{29}}$ unités}
+
+\soustitre{Corrigé}
+
+\textbf{1)a)} $\ell: \begin{cases} x=4+3t \\ y=-5+5t \end{cases}$ \textbf{b)} $\ell: \begin{cases} x=-6+3t \\ y=2+7t \\ z=1-2t \end{cases}$ \textbf{c)} $\ell: \begin{cases} x=t \\ y=1 \\ z=2 \end{cases}$
+\textbf{d)} $\ell: \begin{cases} x=4+t \\ y=-5+2t \\ z=3+2t \end{cases}$ \textbf{e)} $\ell: \begin{cases} x=1+8t \\ y=-3+5t \\ z=2-2t \end{cases}$ \textbf{f)} $\ell: \begin{cases} x=1 \\ y=3+t \\ z=5 \end{cases}$
+\textbf{2)} $\ell: \begin{cases} x=-2+3t \\ y=3-2t \\ z=7+5t \end{cases}$; le point n'est \textbf{PAS} sur la
+droite
+\textbf{3)} \textbf{B}
+\textbf{4)a)} $\ell: \begin{cases} x=4+t \\ y=-3+5t \end{cases}$ \textbf{b)} $(6,7)$ \textbf{c)} non
+\textbf{5)a)} $a=-\dfrac{63}{2}$ \textbf{b)} $a=\dfrac{18}{7}$
+\textbf{6)} $[x,y] = [9,-1] + t[7,6]$
+\textbf{7)a)} $22x+3y+15z-73=0$ \textbf{b)} $y=-3$ \textbf{c)} $x+y-2z+4=0$
+\textbf{8)a)} $(12,0,0),(0,6,0),(0,0,-4)$ \textbf{b)} $\left(-\dfrac{7}{3},0,0\right), \left(0,-\dfrac{7}{5},0\right),(0,0,-14)$ \textbf{c)} $(-6,0,0),\text{aucune},(0,0,14)$
+\textbf{9)} Oui
+\textbf{10)} Oui
+\textbf{11)} $2x-4y+3z-29=0$
+\textbf{12)} $25x+7y+5z-77=0$
+\textbf{13)} $x-y+1=0$
+\textbf{14)a)} $(17,-22)$ \textbf{b)} $\left(\dfrac{3}{2},-\dfrac{1}{2},6\right)$ \textbf{c)} droites gauches,
+aucune intersection \textbf{d)} $(-2,-5,-7)$ \textbf{e)} une infinité de solutions; parallèles et confondues
+\textbf{15)a)} $\left(\dfrac{41}{4},-1,\dfrac{13}{4}\right)$ \textbf{b)} ne se croisent pas; parallèle et
+distincte \textbf{c)} une infinité d'intersections; parallèle et confondue \textbf{d)} $(5,0,-1)$
+\textbf{16)a)} $[x,y,z] = \left[\dfrac{10}{17},\dfrac{19}{17},0\right] + t[-1,-1,1]$ \textbf{b)} aucune
+solution; parallèles et distincts \textbf{c)} $(3,-2,-1)$ \textbf{d)} $[x,y,z] = [1,1,0] + t[1,-1,1]$
+\textbf{e)} $[x,y,z] = [5,1,0] + t[-3,0,1]$ \textbf{f)} système incohérent; se croisent deux à deux \textbf{g)}
+système incohérent; les plans 1 et 2 sont confondus mais le plan 3 est parallèle et distinct
+\textbf{17)} $79^{\circ}$
+\textbf{18)} $\dfrac{38}{\sqrt{29}}$ unités
+
+\end{document}

@@ -1,0 +1,329 @@
+\documentclass{mmebernatchez}
+\lecon{Révision}\titrelecon{Vecteurs algébriques}\typedoc{Révision d'examen}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\soustitre{Révision de l'examen de vecteurs -- Unité 5 : vecteurs cartésiens}
+
+\Needspace{5\baselineskip}\num{1)} Écrire les coordonnées de chaque vecteur cartésien. Déterminer ensuite sa norme.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,clip=true,clip mode=individual,xmin=-10.5,xmax=8.5,ymin=-10.5,ymax=10.5,xtick=\empty,ytick=\empty,hide axis,width=7.57cm,height=7.57cm]
+\draw[-{Stealth[length=5pt]},color=black,line width=0.84pt] (axis cs:-10.2,0) -- (axis cs:8.2,0);
+\draw[-{Stealth[length=5pt]},color=black,line width=0.84pt] (axis cs:0,-10.2) -- (axis cs:0,10.2);
+\draw[-{Stealth[length=5pt]},color={rgb,255:red,21;green,101;blue,192},line width=1.40pt] (axis cs:3,-4) -- (axis cs:6,-9);
+\draw[-{Stealth[length=5pt]},color={rgb,255:red,21;green,101;blue,192},line width=1.40pt] (axis cs:-2,2) -- (axis cs:7,9);
+\draw[-{Stealth[length=5pt]},color={rgb,255:red,21;green,101;blue,192},line width=1.40pt] (axis cs:-4,5) -- (axis cs:-9,9);
+\draw[-{Stealth[length=5pt]},color={rgb,255:red,21;green,101;blue,192},line width=1.40pt] (axis cs:0,-7) -- (axis cs:-9,-7);
+\draw[-{Stealth[length=5pt]},color={rgb,255:red,21;green,101;blue,192},line width=1.40pt] (axis cs:7,-6) -- (axis cs:7,3);
+\draw[-{Stealth[length=5pt]},color={rgb,255:red,21;green,101;blue,192},line width=1.40pt] (axis cs:-6,-1) -- (axis cs:2,-6);
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:8.2,-0.5) {x};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:-0.5,10.2) {y};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:2.4,-3.8) {A};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:6.2,-9.1) {B};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:-2.6,2.2) {C};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:7.2,9.2) {D};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:-3.7,4.6) {E};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:-9.6,9.2) {F};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:0.2,-6.6) {I};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:-9.3,-6.6) {J};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:7.3,-6.3) {K};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:7.3,3.2) {L};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:-6.6,-0.8) {M};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:2.3,-6.2) {N};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+
+\rep{166pt}{$\vec{AB} = [3,-5]$, $|\vec{AB}| = \sqrt{34}$\par
+$\vec{CD} = [9,7]$, $|\vec{CD}| = \sqrt{130}$\par
+$\vec{EF} = [-5,4]$, $|\vec{EF}| = \sqrt{41}$\par
+$\vec{IJ} = [-9,0]$, $|\vec{IJ}| = 9$\par
+$\vec{KL} = [0,9]$, $|\vec{KL}| = 9$\par
+$\vec{MN} = [8,-5]$, $|\vec{MN}| = \sqrt{89}$}
+
+\Needspace{5\baselineskip}\num{2)} Étant donné $\vec{u} = [2,-1]$ et $\vec{v} = [5,-7]$, évaluer chaque expression.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\textbf{a)} $2\vec{v}$\par $2\vec{v} = 2[5,-7]$\par \rouge{$2\vec{v} = [10,-14]$} & \textbf{b)} $\vec{u} - \vec{v}$\par $\vec{u} - \vec{v} = [2,-1] - [5,-7]$\par \rouge{$\vec{u} - \vec{v} = [-3,6]$} \\\hline
+\textbf{c)} $3\vec{u} + 5\vec{v}$\par $3\vec{u} + 5\vec{v} = 3[2,-1] + 5[5,-7]$\par $3\vec{u} + 5\vec{v} = [6,-3] + [25,-35]$\par \rouge{$3\vec{u} + 5\vec{v} = [31,-38]$} & \textbf{d)} $4\vec{u} - 2\vec{v}$\par $4\vec{u} - 2\vec{v} = 4[2,-1] - 2[5,-7]$\par $4\vec{u} - 2\vec{v} = [8,-4] - [10,-14]$\par \rouge{$4\vec{u} - 2\vec{v} = [-2,10]$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{3)} Considérer les points $A(2,-7)$, $B(-4,5)$ et $C(6,8)$.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.310\linewidth}|>{\raggedright\arraybackslash}p{0.310\linewidth}|>{\raggedright\arraybackslash}p{0.320\linewidth}|}\hline
+\textbf{a)} Déterminer $\vec{AC}$\par $\vec{AC} = [6-2,8-(-7)]$\par \rouge{$\vec{AC} = [4,15]$} & \textbf{b)} Déterminer $|\vec{AB}|$\par $\vec{AB} = [-4-2,5-(-7)] = [-6,12]$\par \rouge{$|\vec{AB}| = \sqrt{(-6)^2+12^2} = 6\sqrt{5}$ unités} & \textbf{c)} Déterminer le périmètre de $\triangle ABC$\par $|\vec{AC}| = \sqrt{4^2+15^2} = \sqrt{241}$\par $\vec{BC} = [10,3]$, $|\vec{BC}| = \sqrt{109}$\par \rouge{$\text{Périmètre} = 6\sqrt{5} + \sqrt{241} + \sqrt{109} \approx 39.4$ unités} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{4)} Déterminer la valeur de $k$ pour que les vecteurs de chaque paire soient colinéaires.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\textbf{a)} $\vec{u} = [2,k]$, $\vec{v} = [-12,30]$\par \rouge{S'ils sont colinéaires, $\vec{u} = a\vec{v}$ pour un certain scalaire $a$ :}\par $2 = -12a \Rightarrow a = -\dfrac{1}{6}$\par $k = 30a = 30\left(-\dfrac{1}{6}\right)$\par \rouge{$k = -5$} & \textbf{b)} $\vec{u} = [-4,6]$, $\vec{v} = [30,k]$\par \rouge{S'ils sont colinéaires, $\vec{u} = a\vec{v}$ pour un certain scalaire $a$ :}\par $-4 = 30a \Rightarrow a = -\dfrac{2}{15}$\par $6 = ka \Rightarrow k = \dfrac{6}{a} = 6\left(-\dfrac{15}{2}\right)$\par \rouge{$k = -45$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{5)} Calculer le produit scalaire de chaque paire de vecteurs.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\textbf{a)} $|\vec{u}| = 7$, $|\vec{v}| = 11$, angle entre eux $23^{\circ}$\par 
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,clip=true,clip mode=individual,xmin=-0.3,xmax=3.4,ymin=-0.3,ymax=1.6,xtick=\empty,ytick=\empty,hide axis,width=4.19cm,height=4.19cm]
+\draw[-{Stealth[length=5pt]},color={rgb,255:red,21;green,101;blue,192},line width=1.54pt] (axis cs:0,0) -- (axis cs:2.4,0);
+\draw[-{Stealth[length=5pt]},color={rgb,255:red,194;green,24;blue,91},line width=1.54pt] (axis cs:0,0) -- (axis cs:1.4728,0.6252);
+\node[anchor=west,inner sep=1pt,text={rgb,255:red,21;green,101;blue,192},font=\small] at (axis cs:1.1,-0.25) {|v| = 11};
+\node[anchor=west,inner sep=1pt,text={rgb,255:red,194;green,24;blue,91},font=\small] at (axis cs:0.5891,0.5751) {|u| = 7};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:0.55,0.15) {23°};
+\end{axis}
+\end{tikzpicture}
+\par $\vec{u} \cdot \vec{v} = |\vec{u}||\vec{v}|\cos\theta = 7(11)\cos(23^{\circ})$\par \rouge{$\vec{u} \cdot \vec{v} \approx 70.88$} & \textbf{b)} $|\vec{a}| = 250$, $|\vec{b}| = 185$, angle entre eux $127^{\circ}$\par 
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,clip=true,clip mode=individual,xmin=-2.4,xmax=2.4,ymin=-0.3,ymax=2,xtick=\empty,ytick=\empty,hide axis,width=4.61cm,height=4.61cm]
+\draw[-{Stealth[length=5pt]},color={rgb,255:red,194;green,24;blue,91},line width=1.54pt] (axis cs:0,0) -- (axis cs:-1.9053,1.1);
+\draw[-{Stealth[length=5pt]},color={rgb,255:red,21;green,101;blue,192},line width=1.54pt] (axis cs:0,0) -- (axis cs:1.6569,0.7033);
+\node[anchor=west,inner sep=1pt,text={rgb,255:red,194;green,24;blue,91},font=\small] at (axis cs:-2.2053,1.25) {|a| = 250};
+\node[anchor=west,inner sep=1pt,text={rgb,255:red,21;green,101;blue,192},font=\small] at (axis cs:1.7569,0.8033) {|b| = 185};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:-0.1,0.35) {127°};
+\end{axis}
+\end{tikzpicture}
+\par $\vec{a} \cdot \vec{b} = 250(185)\cos(127^{\circ})$\par \rouge{$\vec{a} \cdot \vec{b} \approx -27\,833.94$} \\\hline
+\textbf{c)} $\vec{u} = [-8,9]$ et $\vec{v} = [1,-7]$\par $\vec{u} \cdot \vec{v} = (-8)(1) + 9(-7)$\par \rouge{$\vec{u} \cdot \vec{v} = -71$} & \textbf{d)} $\vec{u} = -5\hat{\imath} + 11\hat{\jmath}$ et $\vec{v} = 7\hat{\imath} - 2\hat{\jmath}$\par $\vec{u} \cdot \vec{v} = (-5)(7) + 11(-2)$\par \rouge{$\vec{u} \cdot \vec{v} = -57$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{6)} Écrire une force de $250$ N appliquée à $60^{\circ}$ par rapport à l'horizontale sous forme de vecteur cartésien.
+
+\rep{86pt}{$F_x = 250\cos(60^{\circ}) = 125$\par
+$F_y = 250\sin(60^{\circ}) = 125\sqrt{3} \approx 216.5$\par
+$\vec{F} = [125, 125\sqrt{3}] \approx [125, 216.5]$}
+
+\Needspace{5\baselineskip}\num{7)} Évaluer, étant donné les vecteurs $\vec{u} = [2,-3]$ et $\vec{v} = [3,1]$.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.235\linewidth}|>{\raggedright\arraybackslash}p{0.235\linewidth}|}\hline
+\textbf{a)} $3\vec{u} + 2\vec{v}$\par $3\vec{u}+2\vec{v} = [6,-9]+[6,2]$\par \rouge{$3\vec{u}+2\vec{v} = [12,-7]$} & \textbf{b)} $|\vec{u}|$\par \rouge{$|\vec{u}| = \sqrt{2^2+(-3)^2} = \sqrt{13}$} & \textbf{c)} $\vec{u} \cdot \vec{v}$\par $\vec{u} \cdot \vec{v} = 2(3)+(-3)(1)$\par \rouge{$\vec{u} \cdot \vec{v} = 3$} & \textbf{d)} $|\vec{u} + \vec{v}|$\par $\vec{u}+\vec{v} = [5,-2]$\par \rouge{$|\vec{u}+\vec{v}| = \sqrt{29}$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{8)} Calculer l'angle $\theta$ entre les vecteurs.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\textbf{a)} $\vec{u} = [-1,8]$ et $\vec{v} = [3,-5]$\par $\cos\theta = \dfrac{(-1)(3)+8(-5)}{\sqrt{65}\sqrt{34}}$\par \rouge{$\theta \approx 156.2^{\circ}$} & \textbf{b)} $\vec{u} = [3,-7]$ et $\vec{v} = [6,-1]$\par $\cos\theta = \dfrac{3(6)+(-7)(-1)}{\sqrt{58}\sqrt{37}}$\par \rouge{$\theta \approx 57.3^{\circ}$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{9)} Déterminer la projection de $\vec{u}$ sur $\vec{v}$.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\textbf{a)} $|\vec{u}| = 95$ et $|\vec{v}| = 275$, et l'angle entre $\vec{u}$ et
+$\vec{v}$ est $13^{\circ}$.\par $\text{proj}_{\vec{v}}\vec{u} = |\vec{u}|\cos\theta\,\hat{v} = 95\cos(13^{\circ})\,\hat{v}$\par \rouge{$\text{proj}_{\vec{v}}\vec{u} \approx 92.57\,\hat{v}$} & \textbf{b)} $\vec{u} = [6,-5]$ et $\vec{v} = [7,-11]$\par $\text{proj}_{\vec{v}}\vec{u} = \dfrac{\vec{u}\cdot\vec{v}}{\vec{v}\cdot\vec{v}}\vec{v} = \dfrac{6(7)+(-5)(-11)}{7^2+(-11)^2}[7,-11]$\par \rouge{$\text{proj}_{\vec{v}}\vec{u} = \dfrac{97}{170}[7,-11]$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{10)} Pour les vecteurs $\vec{c} = [2,-7]$ et $\vec{d} = [9,12]$
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\textbf{a)} déterminer la norme de la projection de $\vec{c}$ sur $\vec{d}$\par $|\text{proj}_{\vec{d}}\vec{c}| = \dfrac{|\vec{c}\cdot\vec{d}|}{|\vec{d}|} = \dfrac{|2(9)+(-7)(12)|}{15}$\par \rouge{$|\text{proj}_{\vec{d}}\vec{c}| = \dfrac{66}{15} = 4.4$} & \textbf{b)} déterminer le vecteur projection de $\vec{c}$ sur $\vec{d}$\par $\text{proj}_{\vec{d}}\vec{c} = \dfrac{\vec{c}\cdot\vec{d}}{\vec{d}\cdot\vec{d}}\vec{d} = \dfrac{-66}{225}[9,12]$\par \rouge{$\text{proj}_{\vec{d}}\vec{c} = \left[-\dfrac{66}{25},-\dfrac{88}{25}\right]$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{11)} Déterminer le travail effectué par chaque $\vec{F}$, en newtons, pour un objet déplacé le long du
+vecteur $\vec{d}$, en mètres.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\textbf{a)} $\vec{F} = [18,23]$ et $\vec{d} = [9,12]$\par $W = \vec{F} \cdot \vec{d} = 18(9)+23(12)$\par \rouge{$W = 438$ J} & \textbf{b)} $|\vec{F}| = 45$, $|\vec{s}| = 23$, angle entre eux $37^{\circ}$\par 
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,clip=true,clip mode=individual,xmin=-0.3,xmax=2.4,ymin=-0.3,ymax=2.2,xtick=\empty,ytick=\empty,hide axis,width=4.61cm,height=4.61cm]
+\draw[-{Stealth[length=5pt]},color={rgb,255:red,194;green,24;blue,91},line width=1.54pt] (axis cs:0,0) -- (axis cs:-0.3473,1.9696);
+\draw[-{Stealth[length=5pt]},color={rgb,255:red,21;green,101;blue,192},line width=1.54pt] (axis cs:0,0) -- (axis cs:0.7718,1.5147);
+\node[anchor=west,inner sep=1pt,text={rgb,255:red,194;green,24;blue,91},font=\small] at (axis cs:-0.5473,2.1196) {|F| = 45};
+\node[anchor=west,inner sep=1pt,text={rgb,255:red,21;green,101;blue,192},font=\small] at (axis cs:0.8718,1.6147) {|s| = 23};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:0.55,0.9) {37°};
+\end{axis}
+\end{tikzpicture}
+\par $W = \vec{F} \cdot \vec{s} = |\vec{F}||\vec{s}|\cos\theta = 45(23)\cos(37^{\circ})$\par \rouge{$W \approx 826.59$ J} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{12)} Déterminer si le $\triangle PQR$ dont les sommets sont $P(-5,3)$, $Q(-7,8)$ et
+$R(3,12)$ est un triangle rectangle. Si oui, identifier l'angle droit.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,clip=true,clip mode=individual,xmin=-8.5,xmax=4.5,ymin=1.5,ymax=13.5,xtick=\empty,ytick=\empty,hide axis,width=6.68cm,height=6.68cm]
+\draw[color=black,line width=1.26pt] (axis cs:-5,3) -- (axis cs:-7,8);
+\draw[color=black,line width=1.26pt] (axis cs:-7,8) -- (axis cs:3,12);
+\draw[color=black,line width=1.26pt] (axis cs:3,12) -- (axis cs:-5,3);
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:-4.7,2.5) {P(-5, 3)};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:-9,8.2) {Q(-7, 8)};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:3.3,12.2) {R(3, 12)};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+
+\rep{35pt}{$\vec{PQ} = [-2,5], |\vec{PQ}| = \sqrt{29}$}
+
+\blanc{14.0em}{$\vec{PR} = [8,9], |\vec{PR}| = \sqrt{145}$}
+
+\blanc{14.0em}{$\vec{RQ} = [-10,-4], |\vec{RQ}| = \sqrt{116}$}
+
+\rep{27pt}{Vérifier le théorème de Pythagore avec le côté le plus long, $\vec{PR}$ :}
+
+\blanc{14.0em}{$\left(\sqrt{29}\right)^2 + \left(\sqrt{116}\right)^2 \overset{?}{=} \left(\sqrt{145}\right)^2$}
+
+\blanc{6.3em}{$29 + 116 = 145$}
+
+\rep{27pt}{$145 = 145$ donc le $\triangle PQR$ est un triangle rectangle, avec l'angle droit en $Q$.}
+
+\Needspace{5\baselineskip}\num{13)} Déterminer la norme exacte du vecteur $\vec{AB}$ reliant $A(3,8,-11)$ et $B(7,-3,15)$.
+
+\blanc{14.0em}{$\vec{AB} = [7-3,-3-8,15-(-11)] = [4,-11,26]$}
+
+\rep{35pt}{$|\vec{AB}| = \sqrt{4^2+(-11)^2+26^2} = \sqrt{813}$}
+
+\Needspace{5\baselineskip}\num{14)} Pour chacun des cas suivants, calculer l'angle entre les deux vecteurs.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\textbf{a)} $[0,1,-2]$ et $[-3,1,4]$\par $\cos\theta = \dfrac{0(-3)+1(1)+(-2)(4)}{\sqrt{5}\sqrt{26}}$\par \rouge{$\theta \approx 127.9^{\circ}$} & \textbf{b)} $[1.5,20,0]$ et $[-20,1,10]$\par $\cos\theta = \dfrac{1.5(-20)+20(1)+0(10)}{\sqrt{402.25}\sqrt{501}}$\par \rouge{$\theta \approx 91.3^{\circ}$} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{15)} Étant donné $\vec{c} = [-6,4,0]$, $\vec{d} = [0,-5,-7]$, et $\vec{e} = [3,1,2]$.
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\textbf{a)} $10\vec{c} - 10\vec{d}$\par $10\vec{c}-10\vec{d} = [-60,40,0]-[0,-50,-70]$\par \rouge{$10\vec{c}-10\vec{d} = [-60,90,70]$} & \textbf{b)} $2\vec{c} \cdot 3\vec{d} - 2\vec{c} \cdot 4\vec{e}$\par $= 6(\vec{c}\cdot\vec{d}) - 8(\vec{c}\cdot\vec{e}) = 6(-20) - 8(-14)$\par \rouge{$= -8$} \\\hline
+\textbf{c)} $(3\vec{d} - 4\vec{e}) \cdot 2\vec{c}$\par $\text{par la propriété distributive, } = 3\vec{d}\cdot 2\vec{c} - 4\vec{e}\cdot 2\vec{c}$\par \rouge{$= -8$ (même valeur qu'en b, le produit scalaire est commutatif)} & \textbf{d)} $\vec{c} \times \vec{d}$\par \rouge{$\vec{c} \times \vec{d} = [4(-7)-0(-5),\ 0(0)-(-6)(-7),\ (-6)(-5)-4(0)]$}\par \rouge{$\vec{c} \times \vec{d} = [-28,-42,30]$} \\\hline
+\textbf{e)} $\vec{d} \times \vec{e}$\par \rouge{$\vec{d} \times \vec{e} = [(-5)(2)-(-7)(1),\ (-7)(3)-0(2),\ 0(1)-(-5)(3)]$}\par \rouge{$\vec{d} \times \vec{e} = [-3,-21,15]$} & \textbf{f)} $\vec{c} \times \vec{c}$\par \rouge{Tous les vecteurs colinéaires ont un produit vectoriel égal à $\vec{0}$. Puisque $\vec{c}$ est
+colinéaire avec lui-même, $\vec{c} \times \vec{c} = \vec{0}$.} \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{16)} Si $\vec{u} = [5,7,9]$ est orthogonal à $\vec{v} = [1,t,1]$, déterminer $t$.
+
+\blanc{10.3em}{$\vec{u}\cdot\vec{v} = 0$}
+
+\blanc{7.2em}{$5(1)+7t+9(1) = 0$}
+
+\rep{48pt}{$7t = -14$\par
+$t = -2$}
+
+\Needspace{5\baselineskip}\num{17)} Déterminer l'aire du parallélogramme délimité par les vecteurs $\vec{a} = [7,11,4]$ et
+$\vec{b} = [3,-2,5]$.
+
+\blanc{14.0em}{$\vec{a} \times \vec{b} = [11(5)-4(-2),\ 4(3)-7(5),\ 7(-2)-11(3)]$}
+
+\blanc{14.0em}{$\vec{a} \times \vec{b} = [63,-23,-47]$}
+
+\rep{35pt}{$\text{Aire} = |\vec{a}\times\vec{b}| = \sqrt{63^2+23^2+47^2} = \sqrt{6707}$ unités\textsuperscript{2}}
+
+\Needspace{5\baselineskip}\num{18)} Un triangle a pour sommets $A(2,5,-1)$, $B(4,1,-3)$, et $C(-5,-6,4)$. Trouver l'aire du
+triangle.
+
+\blanc{14.0em}{$\vec{AB} = [2,-4,-2],\quad \vec{AC} = [-7,-11,5]$}
+
+\blanc{14.0em}{$\vec{AB} \times \vec{AC} = [(-4)(5)-(-2)(-11),\ (-2)(-7)-2(5),\ 2(-11)-(-4)(-7)]$}
+
+\blanc{14.0em}{$\vec{AB} \times \vec{AC} = [-42,4,-50]$}
+
+\rep{61pt}{$\text{Aire} = \dfrac{1}{2}|\vec{AB}\times\vec{AC}| = \dfrac{1}{2}\sqrt{4280} = \sqrt{1070}$ unités\textsuperscript{2}}
+
+\Needspace{5\baselineskip}\num{19)} Calculer l'aire du parallélogramme $ABCD$ où $A(4,6)$, $B(5,6)$, $C(11,15)$, et
+$D(-2,-3)$
+
+\rep{27pt}{$\vec{AB} = [1,0],\quad \vec{AD} = [-6,-9]$}
+
+\blanc{14.0em}{$\vec{AB} \times \vec{AD} = [0,0,\ 1(-9)-0(-6)] = [0,0,-9]$}
+
+\rep{27pt}{$\text{Aire} = |\vec{AB}\times\vec{AD}| = 9$ unités\textsuperscript{2}}
+
+\Needspace{5\baselineskip}\num{20)} Trouver le volume du parallélépipède défini par $\vec{a} = [1,0,-4]$, $\vec{b} = [8,-7,9]$,
+et $\vec{c} = [2,3,-4]$
+
+\blanc{14.0em}{$\vec{b} \times \vec{c} = [(-7)(-4)-9(3),\ 9(2)-8(-4),\ 8(3)-(-7)(2)]$}
+
+\rep{27pt}{$\vec{b} \times \vec{c} = [1,50,38]$}
+
+\blanc{14.0em}{$V = |\vec{a} \cdot (\vec{b}\times\vec{c})| = |1(1)+0(50)+(-4)(38)|$}
+
+\rep{27pt}{$V = |-151| = 151$ unités\textsuperscript{3}}
+
+\Needspace{5\baselineskip}\num{21)} Une force de $525$ N est appliquée à l'extrémité d'une clé de $130$ cm et forme un angle de
+$25^{\circ}$ avec le manche de la clé. Quel est le moment de force sur le boulon à l'autre extrémité de la clé si
+la force est appliquée dans le sens horaire ?
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[mmeb,scale only axis,clip=true,clip mode=individual,xmin=-0.5,xmax=6,ymin=-0.5,ymax=2.6,xtick=\empty,ytick=\empty,hide axis,width=5.79cm,height=5.79cm]
+\draw[color=black,line width=4.20pt] (axis cs:-0.3,0) -- (axis cs:0.3,0);
+\draw[color=black,line width=5.60pt] (axis cs:0,0) -- (axis cs:3.2,0);
+\draw[-{Stealth[length=5pt]},color={rgb,255:red,194;green,24;blue,91},line width=1.54pt] (axis cs:3.2,0) -- (axis cs:5.0126,0.8452);
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:-0.3,-0.35) {boulon};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:1.4,-0.3) {130 cm};
+\node[anchor=west,inner sep=1pt,text={rgb,255:red,194;green,24;blue,91},font=\small] at (axis cs:5.1626,0.8952) {525 N};
+\node[anchor=west,inner sep=1pt,font=\footnotesize] at (axis cs:2.75,0.35) {25°};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+
+\rep{27pt}{$|\vec{r}| = 1.3$ m (conversion de $130$ cm en mètres)}
+
+\blanc{14.0em}{$T = |\vec{r}||\vec{F}|\sin(25^{\circ}) = 1.3(525)\sin(25^{\circ})$}
+
+\rep{27pt}{$T \approx 288.44$ N·m, vers l'intérieur du matériau (le boulon se serre)}
+
+\Needspace{5\baselineskip}\num{22)} Trouver un vecteur unitaire parallèle à $\vec{p} = [-8,2,-3]$
+
+\blanc{14.0em}{$|\vec{p}| = \sqrt{(-8)^2+2^2+(-3)^2} = \sqrt{77}$}
+
+\rep{61pt}{$\hat{p} = \dfrac{1}{\sqrt{77}}[-8,2,-3] = \left[-\dfrac{8}{\sqrt{77}},\dfrac{2}{\sqrt{77}}, -\dfrac{3}{\sqrt{77}}\right]$}
+
+\Needspace{5\baselineskip}\num{23)} Étant donné $\vec{a} = [3,4,-2]$, $\vec{b} = [2,-7,1]$, et $\vec{c} = [-6,5,4]$, évaluer
+chaque expression
+
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|>{\raggedright\arraybackslash}p{0.470\linewidth}|>{\raggedright\arraybackslash}p{0.470\linewidth}|}\hline
+\textbf{a)} $\vec{a} + \vec{c} \times \vec{b}$\par $\vec{c}\times\vec{b} = [5(1)-4(-7),\ 4(2)-(-6)(1),\ (-6)(-7)-5(2)]$\par $\vec{c}\times\vec{b} = [33,14,32]$\par \rouge{$\vec{a} + \vec{c}\times\vec{b} = [3+33,4+14,-2+32] = [36,18,30]$} & \textbf{b)} $(\vec{a} + \vec{c}) \times \vec{b}$\par $\vec{a}+\vec{c} = [-3,9,2]$\par $(\vec{a}+\vec{c})\times\vec{b} = [9(1)-2(-7),\ 2(2)-(-3)(1),\ (-3)(-7)-9(2)]$\par \rouge{$(\vec{a}+\vec{c})\times\vec{b} = [23,7,3]$} \\\hline
+\textbf{c)} $|-2\vec{b} \times \vec{c}|$\par $-2\vec{b} = [-4,14,-2]$\par $-2\vec{b}\times\vec{c} = [14(4)-(-2)(5),\ (-2)(-6)-(-4)(4),\ (-4)(5)-14(-6)]$\par $-2\vec{b}\times\vec{c} = [66,28,64]$\par \rouge{$|-2\vec{b}\times\vec{c}| = \sqrt{66^2+28^2+64^2} = \sqrt{9236} = 2\sqrt{2309}$} & ~ \\\hline
+\end{tabular}\end{center}
+
+\Needspace{5\baselineskip}\num{24)} Une boîte de rangement est tirée sur $7$ m le long d'un plancher lisse et horizontal par une force
+de $43$ N, appliquée à $38^{\circ}$ par rapport au plancher. Elle est ensuite tirée sur $3.5$ m le
+long d'une rampe inclinée à $24^{\circ}$ par rapport à l'horizontale, en utilisant la même force. La boîte est
+ensuite tirée sur encore $6$ m le long d'une plateforme horizontale en utilisant encore la même force.
+Déterminer le travail total effectué pour déplacer la boîte.
+
+\rep{61pt}{Sur le plancher horizontal et sur la plateforme horizontale, l'angle entre la force et la direction du
+mouvement reste à $38^{\circ}$. Sur la rampe, l'angle entre la force et la direction du mouvement (le long de la
+rampe) est de $38^{\circ} - 24^{\circ} = 14^{\circ}$ :}
+
+\blanc{14.0em}{$W = 7(43)\cos(38^{\circ}) + 3.5(43)\cos(14^{\circ}) + 6(43)\cos(38^{\circ})$}
+
+\rep{27pt}{$W \approx 586.5$ J}
+
+\Needspace{5\baselineskip}\num{25)} Un grimpeur se hisse sur $21$ m le long d'une paroi rocheuse avec une force de $5.2$ N, à un
+angle de $11.2^{\circ}$ par rapport à la verticale. Quel est le travail effectué ?
+
+\blanc{14.0em}{$W = \vec{F} \cdot \vec{d} = 5.2(21)\cos(11.2^{\circ})$}
+
+\rep{27pt}{$W \approx 107.1$ J}
+
+\soustitre{Corrigé}
+
+\num{1)} $\vec{AB}=[3,-5]$, $|\vec{AB}|=\sqrt{34}$; $\vec{CD}=[9,7]$, $|\vec{CD}|=\sqrt{130}$;
+$\vec{EF}=[-5,4]$, $|\vec{EF}|=\sqrt{41}$; $\vec{IJ}=[-9,0]$, $|\vec{IJ}|=9$;
+$\vec{KL}=[0,9]$, $|\vec{KL}|=9$; $\vec{MN}=[8,-5]$, $|\vec{MN}|=\sqrt{89}$
+\textbf{2)a)} $[10,-14]$ \textbf{b)} $[-3,6]$ \textbf{c)} $[31,-38]$ \textbf{d)} $[-2,10]$
+\textbf{3)a)} $[4,15]$ \textbf{b)} $6\sqrt{5}$ unités \textbf{c)} $\approx 39.4$ unités
+\textbf{4)a)} $-5$ \textbf{b)} $-45$
+\textbf{5)a)} $\approx 70.88$ \textbf{b)} $\approx -27\,833.94$ \textbf{c)} $-71$ \textbf{d)} $-57$
+\textbf{6)} $[125, 216.5]$
+\textbf{7)a)} $[12,-7]$ \textbf{b)} $\sqrt{13}$ \textbf{c)} $3$ \textbf{d)} $\sqrt{29}$
+\textbf{8)a)} $\theta \approx 156.2^{\circ}$ \textbf{b)} $\theta \approx 57.3^{\circ}$
+\textbf{9)a)} $\approx 92.57\,\hat{v}$ \textbf{b)} $\dfrac{97}{170}[7,-11]$
+\textbf{10)a)} $4.4$ \textbf{b)} $\left[-\dfrac{66}{25},-\dfrac{88}{25}\right]$
+\textbf{11)a)} $438$ J \textbf{b)} $\approx 826.59$ J
+\textbf{12)} Oui; l'angle droit est en $Q$
+\textbf{13)} $\sqrt{813}$
+\textbf{14)a)} $\approx 127.9^{\circ}$ \textbf{b)} $\approx 91.3^{\circ}$
+\textbf{15)a)} $[-60,90,70]$ \textbf{b)} $-8$ \textbf{c)} $-8$ \textbf{d)} $[-28,-42,30]$ \textbf{e)}
+$[-3,-21,15]$ \textbf{f)} $\vec{0}$
+\textbf{16)} $t = -2$
+\textbf{17)} $\sqrt{6707}$ unités\textsuperscript{2}
+\textbf{18)} $\sqrt{1070}$ unités\textsuperscript{2}
+\textbf{19)} $9$ unités\textsuperscript{2}
+\textbf{20)} $151$ unités\textsuperscript{3}
+\textbf{21)} $\approx 288.4$ N·m, vers l'intérieur du matériau (le boulon se serre)
+\textbf{22)} $\left[-\dfrac{8}{\sqrt{77}},\dfrac{2}{\sqrt{77}},-\dfrac{3}{\sqrt{77}}\right]$
+\textbf{23)a)} $[36,18,30]$ \textbf{b)} $[23,7,3]$ \textbf{c)} $2\sqrt{2309}$
+\textbf{24)} $\approx 586.5$ J
+\textbf{25)} $\approx 107.1$ J
+
+\end{document}
